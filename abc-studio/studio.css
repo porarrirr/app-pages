@@ -4,7 +4,7 @@
   --color-ink-secondary: #394f49;
   --color-accent: #006554;
   --color-wash: #f4f1e5;
-  --sky: #faf2e4;
+  --sky: #faf9f5;
   --ember: #de5128;
   --rule: #163e3825;
   --display: Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
@@ -96,6 +96,7 @@ body {
   content: "";
   position: absolute;
   z-index: -1;
+  opacity: .32;
   inset: auto 0 0;
   height: min(100%, 54vw, 750px);
   background: url("mountains.webp") right bottom / auto 100% no-repeat;
@@ -126,7 +127,7 @@ body {
   text-wrap: balance;
 }
 #hero-title:lang(ja) {
-  font-size: min(5.25vw, 76px);
+  font-size: min(3.5vw, 48px);
   font-weight: 600;
   letter-spacing: .015em;
   line-height: 1.26;
@@ -191,7 +192,7 @@ body {
   box-shadow:
     inset 0 0 0 1px #151614, inset 0 0 1px 3px #8d8c83, inset 0 0 0 4px #272c2b,
     2px 2px 0 1px #393831, 6px 14px 24px #3a32193d, 12px 36px 50px #192d2442;
-  transform: rotate(7deg);
+  transform: rotate(2deg);
 }
 .phone img { width: 100%; border-radius: 14.1% / 6.5%; }
 .phone::before {
@@ -365,7 +366,7 @@ body {
   .platform { font-size: 13px; }
   .platform svg { width: 25px; }
   #hero-title { font-size: clamp(33px, 9vw, 46px); margin-block: 14px 16px; }
-  #hero-title:lang(ja) { font-size: min(11vw, 54px); margin-inline-start: .56em; }
+  #hero-title:lang(ja) { font-size: min(7.4vw, 40px); margin-inline-start: 0; }
   #hero-title:lang(en) { font-size: min(10.4vw, 53px); }
   .intro p { margin-inline: auto; font-size: 15px; }
   .intro p:lang(ja) { font-size: min(3.7vw, 16px); line-height: 1.8; text-wrap: balance; }
