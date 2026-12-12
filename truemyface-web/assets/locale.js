@@ -154,11 +154,8 @@
     function updateSwitcher(locale) {
         var switcher = document.querySelector(".locale-switcher");
         if (!switcher) return;
-        switcher.querySelectorAll("[data-locale]").forEach(function (button) {
-            var active = button.getAttribute("data-locale") === locale;
-            button.classList.toggle("active", active);
-            button.setAttribute("aria-pressed", active ? "true" : "false");
-        });
+        switcher.value = locale;
+        switcher.setAttribute("aria-label", localeText("shared.locale.group_label", locale) || "Language");
     }
 
     function persistLocale(locale) {
@@ -179,6 +176,9 @@
     function applyLocale(locale) {
         applyShared(locale);
         applyMain(locale);
+        var hero = document.querySelector("main .hero");
+        var storeLink = document.querySelector(".cta-wrap .cta-button");
+        if (hero && storeLink) hero.appendChild(storeLink.cloneNode(true));
         updateDocumentMeta(locale);
         updateSwitcher(locale);
         persistLocale(locale);
@@ -188,23 +188,16 @@
         var header = document.querySelector(".header-inner");
         if (!header || !strings) return;
 
-        var switcher = document.createElement("div");
+        var switcher = document.createElement("select");
         switcher.className = "locale-switcher";
-        switcher.setAttribute("role", "group");
-        switcher.setAttribute("aria-label", localeText("shared.locale.group_label", detectLocale()) || "Language");
-
         LOCALES.forEach(function (locale) {
-            var button = document.createElement("button");
-            button.type = "button";
-            button.className = "locale-button";
-            button.setAttribute("data-locale", locale);
-            button.textContent = strings.localeLabels[locale] || locale;
-            button.addEventListener("click", function () {
-                applyLocale(locale);
-            });
-            switcher.appendChild(button);
+            var option = new Option(strings.localeLabels[locale] || locale, locale);
+            option.lang = locale;
+            switcher.add(option);
         });
-
+        switcher.addEventListener("change", function () {
+            applyLocale(switcher.value);
+        });
         header.appendChild(switcher);
     }
 

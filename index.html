@@ -1,9 +1,153 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>アプリ一覧</title><style>body{font:16px system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;line-height:1.7}li{margin:.5rem 0}</style></head><body><h1>アプリ一覧</h1><ul>
-<li><a href="abc-studio/">ABC Studio</a></li><li><a href="yamabikochat/">YamabikoChat</a></li><li><a href="gaien/">StudyTrail</a></li><li><a href="truemyface-web/">kaosuke</a></li><li><a href="offline-whisper-transcriber-ios/">Whisper: Offline Transcription</a></li><li><a href="sumaho-hikaku/">スマホセンサー比較</a></li><li><a href="musiv-pages/">Musiv</a></li><li><a href="onsei-pages/">NagiVoice</a></li><li><a href="soniclens-pages/">MusicAnalysis</a></li>
-<li><a href="voicewake/">VoiceWake</a></li>
-<li><a href="video-compress/">Video Compress(動画圧縮)</a></li>
-<li><a href="otonuki/">OtoNuki（オトヌキ）</a></li>
-<li><a href="shashinseiri/">写真整理 (Photo Cleanup)</a></li>
-<li><a href="gifrivet/">GifRivet</a></li>
-</ul></body></html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>アプリ一覧</title>
+  <meta name="description" content="音楽、音声、写真・動画、学習・AI、カメラ・3Dのアプリを用途別に探せます。各アプリの紹介、サポート、プライバシー情報はこちらから。">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      padding: clamp(32px, 5vw, 76px) 5vw;
+      max-width: 1440px;
+      background: #fbf8f1;
+      color: #163931;
+      font: 16px/1.7 system-ui, sans-serif;
+    }
+    header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    header { justify-content: space-between; padding-bottom: 24px; border-bottom: 1px solid #16393150; gap: 22px; }
+    h1 { font: bold clamp(36px, 4vw, 60px)/1.2 "Hiragino Mincho ProN", "Yu Mincho", serif; margin: 0; }
+    button {
+      font: 600 14px/1.5 system-ui, sans-serif;
+      padding: 10px 18px;
+      border: 1px solid #16393140;
+      border-radius: 30px;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+    }
+    button:hover { border-color: currentColor; }
+    button[aria-pressed=true] { background: #163931; color: white; }
+    :focus-visible { outline: 3px solid #bd4e21; outline-offset: 4px; }
+    [hidden] { display: none; }
+    main {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 305px), 1fr));
+      gap: 44px 28px;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; height: auto; border-radius: 12px; }
+    h2 { margin: 16px 0 4px; font-size: 21px; line-height: 1.4; display: flex; justify-content: space-between; gap: 10px; }
+    span { font-weight: 400; }
+    a:hover h2 { color: #ab4116; }
+    p { margin: 0; font-size: 15px; color: #4b5d55; }
+    @media (max-width: 640px) {
+      nav { gap: 8px; }
+      button { font-size: 13px; padding: 9px 12px; }
+      main { gap: 32px; margin-top: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>アプリ一覧</h1>
+    <nav aria-label="用途で絞り込む" hidden>
+      <button aria-pressed="true">すべて</button>
+      <button aria-pressed="false">音楽</button>
+      <button aria-pressed="false">音声</button>
+      <button aria-pressed="false">写真・動画</button>
+      <button aria-pressed="false">学習・AI</button>
+      <button aria-pressed="false">カメラ・3D</button>
+    </nav>
+  </header>
+  <main>
+    <a href="abc-studio/" data-category="音楽">
+      <img src="gallery/abc-studio.webp" alt="" width="800" height="480">
+      <h2>ABC Studio<span aria-hidden="true">↗</span></h2>
+      <p>ABC記譜法やMusicXMLの楽譜を表示・再生・編集。</p>
+    </a>
+    <a href="gaien/" data-category="学習・AI">
+      <img src="gallery/gaien.webp" alt="" width="800" height="480">
+      <h2>StudyTrail<span aria-hidden="true">↗</span></h2>
+      <p>勉強時間と教材の進み具合を記録し、復習を管理。</p>
+    </a>
+    <a href="video-compress/" data-category="写真・動画">
+      <img src="gallery/video-compress.webp" alt="" width="800" height="480">
+      <h2>Video Compress（動画圧縮）<span aria-hidden="true">↗</span></h2>
+      <p>送信先のサイズ制限に合わせて動画を圧縮。</p>
+    </a>
+    <a href="yamabikochat/" data-category="学習・AI">
+      <img src="gallery/yamabikochat.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>YamabikoChat<span aria-hidden="true">↗</span></h2>
+      <p>自分のAPIキーで複数のAIの回答を比較。</p>
+    </a>
+    <a href="musiv-pages/" data-category="音楽">
+      <img src="gallery/musiv-pages.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>Musiv<span aria-hidden="true">↗</span></h2>
+      <p>届いた曲のリンクを愛用の音楽サービスで開く。</p>
+    </a>
+    <a href="offline-whisper-transcriber-ios/" data-category="音声">
+      <img src="gallery/offline-whisper-transcriber-ios.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>Whisper: Offline Transcription<span aria-hidden="true">↗</span></h2>
+      <p>録音した会話や動画の音声を、端末内で文字に。</p>
+    </a>
+    <a href="shashinseiri/" data-category="写真・動画">
+      <img src="gallery/shashinseiri.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>写真整理（Photo Cleanup）<span aria-hidden="true">↗</span></h2>
+      <p>似た写真を並べて、残したい一枚を選ぶ。</p>
+    </a>
+    <a href="onsei-pages/" data-category="音声">
+      <img src="gallery/onsei-pages.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>NagiVoice<span aria-hidden="true">↗</span></h2>
+      <p>テキストから読み上げ音声や複数人の会話を作成。</p>
+    </a>
+    <a href="soniclens-pages/" data-category="音楽">
+      <img src="gallery/soniclens-pages.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>MusicAnalysis<span aria-hidden="true">↗</span></h2>
+      <p>曲のテンポ、キー、構成を解析。</p>
+    </a>
+    <a href="gifrivet/" data-category="写真・動画">
+      <img src="gallery/gifrivet.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>GifRivet<span aria-hidden="true">↗</span></h2>
+      <p>GIFアニメの作成、背景透過やファイルの圧縮。</p>
+    </a>
+    <a href="voicewake/" data-category="音声">
+      <img src="gallery/voicewake.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>VoiceWake<span aria-hidden="true">↗</span></h2>
+      <p>楽曲からボーカルや楽器を分離し、会話の雑音を軽減。</p>
+    </a>
+    <a href="sumaho-hikaku/" data-category="カメラ・3D">
+      <img src="gallery/sumaho-hikaku.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>スマホセンサー比較<span aria-hidden="true">↗</span></h2>
+      <p>スマホカメラのセンサーや集光力を比較。</p>
+    </a>
+    <a href="otonuki/" data-category="音声">
+      <img src="gallery/otonuki.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>OtoNuki（オトヌキ）<span aria-hidden="true">↗</span></h2>
+      <p>動画から音声を取り出して、切り取りや結合、形式変換。</p>
+    </a>
+    <a href="truemyface-web/" data-category="カメラ・3D">
+      <img src="gallery/truemyface-web.webp" alt="" width="800" height="480" loading="lazy">
+      <h2>kaosuke<span aria-hidden="true">↗</span></h2>
+      <p>顔を3Dスキャンして、印象の変化をシミュレーション。</p>
+    </a>
+  </main>
+  <script>
+    const filters = document.querySelectorAll("nav button");
+    const cards = document.querySelectorAll("main a");
+    for (const filter of filters) {
+      filter.addEventListener("click", () => {
+        for (const button of filters) {
+          button.setAttribute("aria-pressed", button === filter);
+        }
+        for (const card of cards) {
+          card.hidden = filter !== filters[0] && card.dataset.category !== filter.textContent;
+        }
+      });
+    }
+    document.querySelector("nav").hidden = false;
+  </script>
+</body>
+</html>
