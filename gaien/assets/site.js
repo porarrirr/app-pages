@@ -152,12 +152,9 @@
     const key = active.dataset.heroTab;
     img.setAttribute('src', screenPath(key, currentLang));
     const alt = t(`alt.tab.${key}`);
-    if (alt) img.setAttribute('alt', alt);
+    img.alt = alt ?? active.textContent.trim();
     const cap = document.querySelector('[data-hero-caption]');
-    if (cap) {
-      const capText = t(`cap.${key}`);
-      if (capText !== undefined) cap.textContent = capText;
-    }
+    if (cap) cap.textContent = t(`cap.${key}`) ?? img.alt;
   }
 
   function syncScreenAlts() {
@@ -253,11 +250,6 @@
         btn.classList.toggle('dark:bg-[#202A27]', !isCurrent);
         btn.classList.toggle('dark:text-[#B4C5BC]', !isCurrent);
       });
-
-      const key = tab.dataset.heroTab;
-      img.setAttribute('src', screenPath(key, currentLang));
-      const alt = t(`alt.tab.${key}`);
-      if (alt) img.setAttribute('alt', alt);
 
       if (animate) {
         img.classList.remove('screen-fade-enter');
@@ -433,6 +425,7 @@
 
   document.addEventListener('DOMContentLoaded', async () => {
     applyTheme(getPreferredTheme(), false);
+    initHeroShowcase();
 
     try {
       const res = await fetch('assets/i18n/locales.json');
@@ -455,7 +448,6 @@
     });
 
     initMobileMenu();
-    initHeroShowcase();
     initReveal();
     initSupportFaq();
     initCopyButtons();
