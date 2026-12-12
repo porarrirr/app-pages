@@ -158,19 +158,54 @@ section:nth-of-type(even) { background: var(--bg-2); }
   border: 1px solid var(--line-strong); border-radius: 999px; padding: 5px 12px;
   background: var(--panel);
 }
-.hero-visual { position: relative; display: flex; justify-content: center; gap: 18px; min-height: 520px; }
-.hero-visual .phone:nth-child(1) { transform: translateY(36px) rotate(-3deg); }
-.hero-visual .phone:nth-child(2) { transform: translateY(-12px) rotate(2.5deg); }
+.hero-visual { display: flex; justify-content: center; align-items: center; gap: 22px; }
+.transcription-steps { display: grid; max-width: 40%; }
+.transcription-steps button {
+  position: relative;
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 17px 0;
+  padding-inline-start: 21px;
+  text-align: start;
+  cursor: pointer;
+}
+.transcription-steps button::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 4px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--line-strong);
+}
+.transcription-steps button:first-child::before { top: 50%; }
+.transcription-steps button:last-child::before { bottom: 50%; }
+.transcription-steps button::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: calc(50% - 5px);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.transcription-steps button[aria-pressed=true] { color: var(--accent); }
+.transcription-steps button:hover { text-decoration: underline; }
 @media (max-width: 920px) {
-  .hero .wrap { grid-template-columns: 1fr; }
-  .hero-visual { min-height: 0; margin-top: 12px; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 30px; }
+  .hero { padding-block: 36px; }
 }
-@media (max-width: 520px) {
-  .hero-visual { gap: 10px; }
-  .hero-visual .phone { width: 42vw; border-radius: 26px; padding: 6px; }
+@media (max-width: 540px) {
+  .hero-visual { gap: 12px; }
+  .hero-visual .phone { width: 52vw; padding: 6px; border-radius: 26px; }
   .hero-visual .phone img { border-radius: 21px; }
+  .transcription-steps button { font-size: 14px; padding-block: 14px; }
 }
-
 
 .phone {
   width: min(250px, 44vw);

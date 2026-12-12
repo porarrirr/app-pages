@@ -7,3 +7,23 @@ html[dir="rtl"] #support-search-clear{right:auto;left:0.625rem}
 html[dir="rtl"] [data-lang-select]{padding-right:0.125rem;padding-left:1.25rem}
 html[dir="rtl"] [data-lang-select] + i.ri-arrow-down-s-line{right:auto;left:0.625rem}
 html[dir="rtl"] table.text-left{text-align:right}
+
+.study-tools { margin-top: 28px; border-top: 1px solid #7c958d55; padding-top: 22px; }
+.study-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.study-steps [role="tab"] {
+  min-width: 0;
+  border-radius: 9px;
+  padding: 12px 8px;
+  justify-content: start;
+  text-align: start;
+  font-size: 14px;
+}
+.study-steps [role="tab"] i { font-size: 18px; }
+.study-tools p { text-align: start; font-size: 14px; line-height: 1.6; min-height: 3.2em; }
+@media (max-width: 560px) {
+  .study-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

@@ -138,3 +138,53 @@ section h2 { font-size: 1.15rem; margin-bottom: 0.5rem; }
   filter: brightness(1.08);
   text-decoration: none;
 }
+
+/* Use the sharing screen as a worked example of a music link. */
+[data-showcase=musiv] .hero {
+  display: grid;
+  grid-template-columns: 1fr minmax(235px, 36%);
+  align-items: center;
+  gap: 36px;
+}
+.link-copy { display: grid; gap: 20px; }
+.link-copy > * { margin: 0; }
+[data-showcase=musiv] .hero .store-link { justify-self: start; }
+.link-example {
+  grid-area: 1 / 2;
+  padding: 24px 0;
+  text-align: center;
+  border-radius: 22px;
+  background: linear-gradient(140deg, #f4eeff, #ded4ef);
+  overflow: hidden;
+  align-self: center;
+}
+.link-example img {
+  display: block;
+  width: 78%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 20px;
+  box-shadow: 0 5px 36px #35205833;
+}
+@media (max-width: 680px) {
+  [data-showcase=musiv] .hero { display: flex; flex-direction: column; align-items: start; }
+  .link-example { order: 1; width: 100%; }
+  .link-example img { width: min(80%, 260px); margin-bottom: 0; }
+}
+
+.link-route {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  color: #45246b;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+.link-route span {
+  background: white;
+  padding: 5px 8px;
+  border-radius: 7px;
+}

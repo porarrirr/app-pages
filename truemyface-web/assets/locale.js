@@ -178,7 +178,9 @@
         applyMain(locale);
         var hero = document.querySelector("main .hero");
         var storeLink = document.querySelector(".cta-wrap .cta-button");
-        if (hero && storeLink) hero.appendChild(storeLink.cloneNode(true));
+        if (hero && storeLink && !hero.querySelector(".cta-button")) {
+            hero.appendChild(storeLink.cloneNode(true));
+        }
         updateDocumentMeta(locale);
         updateSwitcher(locale);
         persistLocale(locale);

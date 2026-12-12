@@ -1,0 +1,8 @@
+[data-instrument-stage].paused [class*="anim-"] { animation-play-state: paused; }
+.play-toggle, [data-instrument-stage] .frame {
+  cursor: pointer;
+  min-height: 34px;
+  min-width: 0;
+}
+.play-toggle { width: 34px; color: #ff8654; background: #292926; margin-inline-end: 6px; }
+[data-instrument-stage] .frame:hover, .play-toggle:hover { color: #fff; background: #45362e; }

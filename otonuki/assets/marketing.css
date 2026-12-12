@@ -27,13 +27,6 @@
   text-decoration: none;
 }
 .action:hover { background: #ff7b48; }
-.conversion { min-width: 0; padding: clamp(.95rem, 3vw, 1.7rem); background: var(--card); border: 1px solid var(--line); border-radius: 1.25rem; }
-.sources { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
-.source-tile { display: grid; justify-items: center; gap: .5rem; border-radius: .9rem; padding: .9rem .45rem; background: var(--field); text-align: center; }
-.tile-icon { position: relative; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: .7rem; background: var(--ink); color: var(--paper); font-size: 1.4rem; }
-.camera::before { content: ""; width: 1.02rem; height: .68rem; border: 2px solid currentColor; border-radius: .2rem; margin-inline-end: .25rem; }
-.camera::after { content: ""; position: absolute; inset-inline-end: .44rem; border: .26rem solid transparent; border-inline-end-color: currentColor; }
-.conversion-line { width: 2px; height: 1.25rem; margin-inline: auto; background: var(--accent); }
 .outputs { border-radius: .9rem; padding: .9rem; background: var(--ink); color: var(--paper); }
 .outputs h2 { font-size: 1rem; margin-block-end: .65rem; }
 .outputs ul { margin: 0; }
@@ -53,9 +46,17 @@
 .privacy-callout p { max-width: 48rem; }
 @media (max-width: 49rem) {
   .landing { grid-template-columns: 1fr; }
-  .conversion { width: min(100%, 39rem); }
 }
 @media (max-width: 40rem) {
   .marketing .wrap { width: calc(100% - 2rem); }
   .features-grid, .formats dl { grid-template-columns: 1fr; }
 }
+
+.editor { display: grid; justify-items: center; gap: 18px; }
+.editor img { width: min(100%, 330px); height: auto; border-radius: 15px; box-shadow: 0 5px 22px #30241418; }
+.editor .outputs { width: min(100%, 370px); text-align: center; }
+.editor ul { justify-content: center; }
+.editor a { color: inherit; font-size: .9rem; text-underline-offset: 3px; }
+.formats dl div { scroll-margin-top: 5rem; }
+.formats dl div:target { outline: 3px solid var(--accent); }
+.pitch .text-link { padding: .7rem 1rem; }

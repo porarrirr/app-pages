@@ -221,3 +221,25 @@ li:last-child { margin-bottom: 0; }
     color: var(--text-secondary);
     font-size: 14px;
 }
+
+[data-showcase=face] .hero::before {
+    content: "";
+    display: block;
+    width: min(100%, 354px);
+    aspect-ratio: 1.05;
+    background: url("profiles.webp") center / contain no-repeat;
+    margin: auto;
+}
+@media (min-width: 720px) {
+    [data-showcase=face] .hero {
+        display: grid;
+        grid-template-columns: 1fr 46%;
+        text-align: start;
+        align-content: center;
+        column-gap: 25px;
+        justify-items: start;
+    }
+    [data-showcase=face] .hero::before { grid-area: 1 / 2 / 5; }
+    [data-showcase=face] .hero h1 { align-self: end; }
+    [data-showcase=face] .hero .cta-button { align-self: start; }
+}

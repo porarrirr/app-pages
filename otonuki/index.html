@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="assets/marketing.css">
-  <script type="module" src="assets/site.js?v=3"></script>
+  <script type="module" src="assets/site.js?v=4"></script>
 <link rel="stylesheet" href="../showcase.css">
 </head>
 <body data-showcase="oto" data-page="home" class="marketing">
@@ -43,25 +43,20 @@
           <li data-text="deviceLabel">端末の中だけで処理</li>
         </ul>
         <p data-text="requirements" class="platform">iPhone・iPad対応（iOS・iPadOS 17以降）</p>
-        <a data-text="howLink" class="action" href="#how">使い方を見る</a>
+        <a class="action" href="https://apps.apple.com/app/id6837592040">App Store</a>
+        <a data-text="howLink" class="text-link" href="#how">使い方を見る</a>
       </div>
-      <section class="conversion">
-        <div class="sources">
-          <div class="source-tile">
-            <span class="tile-icon camera" aria-hidden="true"></span>
-            <strong data-text="videoLabel">動画</strong>
-          </div>
-          <div class="source-tile">
-            <span class="tile-icon sound" aria-hidden="true">♪</span>
-            <strong data-text="audioLabel">音声</strong>
-          </div>
-        </div>
-        <div class="conversion-line" aria-hidden="true"></div>
+      <div class="editor">
+        <img src="assets/trim-ja.webp" alt="OtoNuki" width="585" height="796">
         <div class="outputs">
           <h2 data-text="formatsTitle">保存できる形式</h2>
-          <ul><li>M4A (AAC)</li><li>Opus (CAF)</li><li>WAV</li></ul>
+          <ul>
+            <li><a href="#aac">M4A (AAC)</a></li>
+            <li><a href="#opus">Opus (CAF)</a></li>
+            <li><a href="#wav">WAV</a></li>
+          </ul>
         </div>
-      </section>
+      </div>
     </section>
     <section class="workflows" aria-labelledby="features">
       <h2 data-text="featuresTitle" id="features">できること</h2>
@@ -91,9 +86,9 @@
     <section class="formats" aria-labelledby="formats">
       <h2 data-text="formatsTitle" id="formats">保存できる形式</h2>
       <dl>
-        <div><dt>M4A (AAC)</dt><dd><span data-text="m4aUse">ファイルの容量を抑えられます</span></dd></div>
-        <div><dt>Opus (CAF)</dt><dd>.caf</dd></div>
-        <div><dt>WAV</dt><dd><span data-text="wavUse">編集向けの非圧縮音声</span></dd></div>
+        <div id="aac"><dt>M4A (AAC)</dt><dd><span data-text="m4aUse">ファイルの容量を抑えられます</span></dd></div>
+        <div id="opus"><dt>Opus (CAF)</dt><dd>.caf</dd></div>
+        <div id="wav"><dt>WAV</dt><dd><span data-text="wavUse">編集向けの非圧縮音声</span></dd></div>
       </dl>
     </section>
     <section class="privacy-callout" aria-labelledby="privacy-heading">

@@ -105,6 +105,22 @@
       .replace(/\{updated\}/g, UPDATED);
   }
 
+  const result = document.querySelector("#result");
+  const charts = document.querySelectorAll("[data-chart]");
+  function showChart(selected) {
+    const japanese = document.documentElement.lang === "ja";
+    const labels = japanese
+      ? ["BPM・キー", "曲の構成", "ラウドネス", "楽器の出現"]
+      : ["BPM / Key", "Timeline", "LUFS", "Tracks"];
+    charts.forEach((button, index) => {
+      button.textContent = labels[index];
+      button.setAttribute("aria-pressed", button === selected);
+    });
+    result.src = "assets/" + selected.dataset.chart + (japanese ? "-ja.webp" : "-en.webp");
+    result.alt = selected.textContent;
+  }
+  charts.forEach(button => button.addEventListener("click", () => showChart(button)));
+
   function render(dict, code) {
     var strings = {};
     if (dict.shared) {
@@ -114,6 +130,8 @@
 
     document.documentElement.lang = LANG_ATTR[code] || code;
     document.documentElement.dir = RTL_LOCALES[code.toLowerCase()] ? "rtl" : "ltr";
+
+    if (result) showChart(document.querySelector('[data-chart][aria-pressed="true"]'));
 
     if (typeof strings.pageTitle === "string" && strings.pageTitle) {
       document.title = strings.pageTitle;

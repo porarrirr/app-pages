@@ -1,0 +1,27 @@
+[data-showcase=nagi] main > section:first-child .studio-panel-elevated { max-width: 266px; }
+/* Keep the native carousel controls and expose each voice tool's localized name. */
+[data-showcase=nagi] main > section:first-child .studio-panel-elevated > div:has(button[aria-label="Previous screenshot"]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+[data-showcase=nagi] main > section:first-child button[aria-label="Next screenshot"] { justify-self: end; }
+[data-showcase=nagi] main > section:first-child div:has(> button[aria-label^="01 "]) {
+  grid-area: 1 / 1 / 2 / 3;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+[data-showcase=nagi] main > section:first-child button[aria-label*=" · "] {
+  width: auto;
+  height: auto;
+  min-height: 34px;
+  padding: 5px 7px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 8px;
+}
+[data-showcase=nagi] main > section:first-child button[aria-label*=" · "]::after {
+  content: attr(aria-label);
+}
+[data-showcase=nagi] main { display: flex; flex-direction: column; }
+[data-showcase=nagi] main > section:first-child { order: -2; }
+[data-showcase=nagi] #emojis { order: -1; }

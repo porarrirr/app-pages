@@ -683,3 +683,47 @@ main {
     padding: 24px;
   }
 }
+
+[data-showcase=video] .hero {
+  display: grid;
+  gap: 32px;
+  max-width: 1024px;
+  align-items: center;
+}
+.result-shot {
+  border-radius: 28px;
+  background: linear-gradient(#1a344a, #196386 50%, #bbe6ef);
+  padding: 24px;
+}
+.result-shot img {
+  display: block;
+  width: min(100%, 201px);
+  height: auto;
+  border-radius: 11% / 5%;
+  margin: auto;
+  box-shadow: 0 10px 30px #072f4980;
+}
+@media (min-width: 820px) {
+  [data-showcase=video] .hero { grid-template-columns: 1fr 36%; text-align: start; }
+  .purpose :is(.badges, .actions) { justify-content: start; }
+}
+
+.size-example {
+  width: min(100%, 270px);
+  margin: 0 auto 20px;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+}
+.size-example div { display: flex; gap: 14px; align-items: center; margin-block: 6px; }
+.size-example div::before {
+  content: "";
+  width: calc(100% - 85px);
+  height: 10px;
+  background: #c7deef;
+  border-radius: 5px;
+}
+.size-example div:last-child::before {
+  background: #64ffca;
+  width: calc((100% - 85px) * 160 / 3000);
+}

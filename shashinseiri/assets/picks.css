@@ -1,0 +1,26 @@
+.picks { width: 100%; max-width: 370px; margin-block: 20px; }
+.picks legend { margin-bottom: 6px; font-weight: 700; font-size: 14px; }
+.picks div { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.picks button {
+  position: relative;
+  color: #201f1b;
+  cursor: pointer;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.picks img { width: 100%; }
+.picks button[aria-pressed=true] img { filter: grayscale(1) brightness(.5); }
+.picks span {
+  position: absolute;
+  inset-inline-start: 6px;
+  bottom: 6px;
+  max-width: calc(100% - 12px);
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: #fffcf4;
+}
+.picks span::before { content: "○ "; color: #b63222; }
+.picks button[aria-pressed=true] span { background: #ac281b; color: #fff; }
+.picks button[aria-pressed=true] span::before { content: "× "; color: inherit; }

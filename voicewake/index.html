@@ -5,7 +5,30 @@
 <main><section class="hero">
   <h1>音源分離・ノイズ除去</h1>
   <p>VoiceWake は、iPhone・iPadで使える音源分離・ノイズ除去アプリです。楽曲からボーカルや楽器の音を取り出したり、録音した会話の雑音を抑えたりできます。</p>
-  <a href="#specs" class="action">機能と対応環境 ↓</a>
+  <div class="listen">
+    <h2>パートごとに聴き比べる</h2>
+    <p>試聴用に作った16秒の曲です。パートを選ぶと曲の先頭から再生します。</p>
+    <div role="group" aria-label="試聴するパート">
+      <button data-part="mix" aria-pressed="true">全パート</button>
+      <button data-part="drums" aria-pressed="false">ドラム</button>
+      <button data-part="bass" aria-pressed="false">ベース</button>
+      <button data-part="keys" aria-pressed="false">キーボード</button>
+    </div>
+    <audio controls preload="metadata" src="mix.mp3" aria-label="試聴用の曲"></audio>
+    <small>各パートは作曲時の個別音源です。実際の分離結果は音源によって変わります。</small>
+  </div>
+  <script>
+    const audio = document.querySelector(".listen audio");
+    const parts = document.querySelectorAll("[data-part]");
+    for (const part of parts) {
+      part.addEventListener("click", () => {
+        for (const item of parts) item.setAttribute("aria-pressed", item === part);
+        audio.src = part.dataset.part + ".mp3";
+        audio.setAttribute("aria-label", part.textContent);
+        audio.play().catch(() => { /* Playback can also be started from the native controls. */ });
+      });
+    }
+  </script>
 </section>
 <h2 id="specs">機能と対応環境</h2><section><dl class="spec"><dt>対応端末</dt><dd>iPhone / iPad、iOS・iPadOS 18以降</dd><dt>音源分離</dt><dd>ボーカル、カラオケ、ドラム、ベース、その他</dd><dt>会話の処理</dt><dd>ノイズ除去、風切り音軽減</dd><dt>再生</dt><dd>0.5〜2倍速、A–B区間再生</dd><dt>書き出し</dt><dd>選択したトラック全体のWAV出力</dd><dt>処理場所</dt><dd>端末内。分離モデルはアプリに同梱</dd></dl></section>
 <section><h2>対応ファイル</h2><p>「ファイル」から音声・動画を選択。WAV、MP3、M4A、MP4など、端末で読み込み可能な形式が対象です。動画からの出力も音声WAVとなります。</p></section>

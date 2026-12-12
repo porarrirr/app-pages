@@ -240,6 +240,7 @@
     function activate(tab, animate = true) {
       tabs.forEach((btn) => {
         const isCurrent = btn === tab;
+        btn.tabIndex = isCurrent ? 0 : -1;
         btn.setAttribute('aria-selected', String(isCurrent));
         btn.classList.toggle('bg-forest-800', isCurrent);
         btn.classList.toggle('text-white', isCurrent);
@@ -269,6 +270,21 @@
 
     tabs.forEach((tab) => {
       tab.addEventListener('click', () => activate(tab, true));
+      tab.addEventListener('keydown', (event) => {
+        const step = document.documentElement.dir === 'rtl' ? -1 : 1;
+        const index = tabs.indexOf(tab);
+        const destinations = {
+          ArrowRight: index + step,
+          ArrowLeft: index - step,
+          Home: 0,
+          End: tabs.length - 1
+        };
+        if (destinations[event.key] === undefined) return;
+        event.preventDefault();
+        const next = tabs[(destinations[event.key] + tabs.length) % tabs.length];
+        next.focus();
+        activate(next);
+      });
     });
 
     const initial = tabs.find((b) => b.getAttribute('aria-selected') === 'true') || tabs[0];

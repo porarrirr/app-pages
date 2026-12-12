@@ -1,6 +1,6 @@
 // Keep the current screenshot and translated description when the user switches tabs.
 const screenshots = document.querySelectorAll(
-  "main > section:first-of-type :is(figure, .device-iphone-screen) img, .feature-media .phone img"
+  "main > section:first-of-type :is(figure, .device-iphone-screen, .hero-visual .phone) img, .feature-media .phone img"
 );
 if (typeof HTMLDialogElement !== "undefined" && screenshots.length) {
   const dialog = document.createElement("dialog");

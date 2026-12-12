@@ -155,33 +155,50 @@
           </p>
 
 
-          <div class="mt-8 grid grid-cols-3 gap-3">
-            <div class="st-card px-4 py-3.5">
-              <div class="tabular-nums-clean text-xl font-extrabold text-forest-800 dark:text-forest-300 sm:text-2xl">0<span class="ml-0.5 text-xs font-semibold text-[#64756F] dark:text-[#90A49B]" data-i18n="s028">広告</span></div>
-              <p class="mt-0.5 text-[11px] font-medium text-[#5C6B65] dark:text-[#9CB0A6]">
-                <span data-i18n="s029">登録なしですぐ開始</span>
+            <div class="study-tools">
+              <div class="study-steps" role="tablist" aria-label="App screen preview" data-i18n-aria="aria.tabs">
+                <button type="button" role="tab" aria-controls="study-screen" aria-selected="true"
+                  data-hero-tab="home"
+                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-forest-800 px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm transition">
+                  <i class="ri-home-5-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s034">ホーム</span>                </button>
+                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
+                  data-hero-tab="timer"
+                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
+                  <i class="ri-timer-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s035">タイマー</span>                </button>
+                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
+                  data-hero-tab="problem-grid"
+                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
+                  <i class="ri-grid-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s036">問題集</span>                </button>
+                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
+                  data-hero-tab="calendar"
+                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
+                  <i class="ri-calendar-check-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s037">カレンダー</span>                </button>
+                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
+                  data-hero-tab="reports"
+                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
+                  <i class="ri-bar-chart-grouped-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s038">レポート</span>                </button>
+                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
+                  data-hero-tab="timetable"
+                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
+                  <i class="ri-table-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s039">時間割</span>                </button>
+              </div>
+              <p class="mt-2.5 text-center text-xs font-medium text-[#5C6B65] dark:text-[#9CB0A6]">
+                <span data-hero-caption aria-live="polite">ホーム：今日の学習進捗と「次の一歩」の自動復習を一目で把握</span>
                               </p>
             </div>
-            <div class="st-card px-4 py-3.5">
-              <div class="tabular-nums-clean text-xl font-extrabold text-forest-800 dark:text-forest-300 sm:text-2xl">9<span class="ml-0.5 text-xs font-semibold text-[#64756F] dark:text-[#90A49B]" data-i18n="s030">種類</span></div>
-              <p class="mt-0.5 text-[11px] font-medium text-[#5C6B65] dark:text-[#9CB0A6]">
-                <span data-i18n="s031">ホーム・ロック画面対応</span>
-                              </p>
-            </div>
-            <div class="st-card px-4 py-3.5">
-              <div class="tabular-nums-clean text-xl font-extrabold text-forest-800 dark:text-forest-300 sm:text-2xl">50<span class="ml-0.5 text-xs font-semibold text-[#64756F] dark:text-[#90A49B]" data-i18n="s032">言語</span></div>
-              <p class="mt-0.5 text-[11px] font-medium text-[#5C6B65] dark:text-[#9CB0A6]">
-                <span data-i18n="s033">ネイティブ多言語対応</span>
-                              </p>
-            </div>
-          </div>
         </div>
 
 
         <div class="lg:col-span-6">
           <div class="relative mx-auto flex max-w-[440px] flex-col items-center">
 
-            <div class="device-iphone w-[278px] sm:w-[308px]">
+            <div id="study-screen" role="tabpanel" class="device-iphone w-[278px] sm:w-[308px]">
               <div class="device-iphone-screen">
                 <img
                   data-hero-screen
@@ -196,43 +213,6 @@
             </div>
 
 
-            <div class="mt-5 w-full" role="tablist" aria-label="App screen preview" data-i18n-aria="aria.tabs">
-              <div class="no-scrollbar flex items-center justify-start gap-1.5 overflow-x-auto pb-1 sm:justify-center sm:flex-wrap">
-                <button type="button" role="tab" aria-selected="true"
-                  data-hero-tab="home"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-forest-800 px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm transition">
-                  <i class="ri-home-5-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s034">ホーム</span>                </button>
-                <button type="button" role="tab" aria-selected="false"
-                  data-hero-tab="timer"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-timer-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s035">タイマー</span>                </button>
-                <button type="button" role="tab" aria-selected="false"
-                  data-hero-tab="problem-grid"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-grid-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s036">問題集</span>                </button>
-                <button type="button" role="tab" aria-selected="false"
-                  data-hero-tab="calendar"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-calendar-check-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s037">カレンダー</span>                </button>
-                <button type="button" role="tab" aria-selected="false"
-                  data-hero-tab="reports"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-bar-chart-grouped-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s038">レポート</span>                </button>
-                <button type="button" role="tab" aria-selected="false"
-                  data-hero-tab="timetable"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-table-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s039">時間割</span>                </button>
-              </div>
-              <p class="mt-2.5 text-center text-xs font-medium text-[#5C6B65] dark:text-[#9CB0A6]">
-                <span data-hero-caption>ホーム：今日の学習進捗と「次の一歩」の自動復習を一目で把握</span>
-                              </p>
-            </div>
           </div>
         </div>
       </div>

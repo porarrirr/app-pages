@@ -32,12 +32,23 @@
     </div>
 
     <section class="hero">
+      <div class="analysis-copy">
       <p class="hero-eyebrow" data-i18n="eyebrow"></p>
       <h1 data-i18n="title"></h1>
       <p class="hero-lead" data-i18n="lead"></p>
       <p style="margin-top:20px">
         <a class="btn" data-i18n="storeLabel" href="https://apps.apple.com/app/id6811630829" rel="noopener">App Store</a>
       </p>
+      </div>
+      <div class="analyzer" dir="ltr">
+        <img id="result" src="assets/tempo-ja.webp" alt="BPM / Key" width="565" height="1200">
+        <div class="metrics" role="group" aria-label="MusicAnalysis">
+          <button data-chart="tempo" aria-pressed="true">BPM / Key</button>
+          <button data-chart="timeline" aria-pressed="false">Timeline</button>
+          <button data-chart="loudness" aria-pressed="false">LUFS</button>
+          <button data-chart="tracks" aria-pressed="false">Tracks</button>
+        </div>
+      </div>
     </section>
 
     <section class="card">

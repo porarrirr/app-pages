@@ -23,7 +23,6 @@
 [data-showcase=voice] .hero { margin-block: 20px 40px; }
 [data-showcase=voice] .hero h1 { font-size: clamp(26px, 4vw, 36px); margin: 0; }
 [data-showcase=voice] .hero p { max-width: 44em; }
-[data-showcase=voice] .hero a { margin-top: 18px; font-size: 15px; }
 [data-showcase=voice] #specs + section { margin-top: 0; }
 [data-showcase=voice] .spec dt { font-weight: 600; }
 
@@ -102,3 +101,32 @@
   cursor: pointer;
 }
 html:has(.screen-view[open]) { overflow: hidden; }
+
+[data-showcase=sensor] main { max-width: 1100px; }
+[data-showcase=sensor] header { display: grid; align-items: center; gap: 36px; }
+[data-showcase=sensor] .panel h2 { margin-top: 0; }
+.lens-comparison {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4%;
+  max-width: 470px;
+  margin: auto;
+}
+.lens-comparison img {
+  width: 100%;
+  height: auto;
+  border-radius: 12% / 6%;
+  box-shadow: 0 5px 28px #1d34571a;
+}
+@media (min-width: 900px) {
+  [data-showcase=sensor] header { grid-template-columns: 1fr 46%; }
+}
+
+.chat-screens { display: grid; justify-items: center; min-width: 0; width: 100%; gap: 14px; }
+.chat-screens [hidden] { display: none; }
+.device-switch { display: inline-flex; padding: 4px; border-radius: 8px; background: #ffffff12; }
+.device-switch button { cursor: pointer; color: #c5cede; font-weight: 600; padding: 8px 24px; border-radius: 6px; }
+.device-switch [aria-pressed=true] { background: #b6f737; color: #0e1426; }
+.chat-screens .ipad-preview { width: min(100%, 407px); padding: 8px; background: #080c15; border-radius: 15px; }

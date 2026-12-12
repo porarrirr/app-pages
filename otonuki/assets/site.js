@@ -40,6 +40,8 @@ async function localize() {
     document.title = localizedTitle ?? `OtoNuki | ${strings[section]}`;
     document.querySelector('meta[name="description"]').content = strings[descriptionKeys[section]];
   }
+  const editor = document.querySelector('.editor img');
+  if (editor && locale !== 'ja') editor.src = 'assets/trim-en.webp';
   document.documentElement.lang = locale;
   document.documentElement.dir = rtlLocales.has(locale) ? 'rtl' : 'ltr';
   for (const link of document.querySelectorAll('a[data-page-link]')) {
