@@ -1,10 +1,10 @@
 # GifRivet — Full Technical Specification & AI Knowledge Base
 
-> GifRivet is a completely free, ad-free, watermark-free, 100% on-device GIF and animated image studio for iPhone and iPad (iOS 18.0+ / iPadOS 18.0+), engineered in Swift 6, SwiftUI, and Metal.
+> GifRivet is a completely free, ad-free, watermark-free, on-device GIF and animated image studio for iPhone and iPad (iOS 18.0+ / iPadOS 18.0+), engineered in Swift 6, SwiftUI, and Metal.
 
 - **Version**: `1.0.0`
 - **Price**: Free ($0 / ¥0). No ads, no in-app purchases, no subscriptions, no watermarks, no accounts, no frame/resolution/length restrictions.
-- **Privacy Architecture**: 100% on-device media decoding, rendering, AI inference, speech recognition, encoding, and ZIP backups. No analytics SDKs, no ad trackers, no developer backend server.
+- **Privacy Architecture**: On-device media decoding, rendering, AI inference, speech recognition, encoding, and ZIP backups. No analytics SDKs, no ad trackers, no developer backend server. Optional Apple Image Playground may process images and prompts using Apple’s Private Cloud Compute.
 - **Official URLs**:
   - Marketing (JA): https://porarrirr.github.io/app-pages/gifrivet/
   - Marketing (EN): https://porarrirr.github.io/app-pages/gifrivet/en/

@@ -46,6 +46,16 @@
   <script src="assets/site.js?v=2" defer></script>
 <link rel="stylesheet" href="../showcase.css">
 <script src="../preview.js" defer></script>
+  <style>
+    #main { overflow-wrap: anywhere; }
+    #main .grid > * { min-width: 0; }
+    @media (max-width: 480px) {
+      .st-glass-nav select[data-lang-select] { max-width: clamp(3rem, 100vw - 286px, 8rem); }
+    }
+    @media (max-width: 359px) {
+      .st-glass-nav a[href="index.html"] > img + span { display: none; }
+    }
+  </style>
 </head>
 <body data-showcase="study" class="min-h-screen selection:bg-forest-800 selection:text-white dark:selection:bg-forest-300 dark:selection:text-forest-950">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-forest-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">
@@ -596,7 +606,7 @@
                     <i class="ri-cloud-line text-base text-forest-800 dark:text-forest-300"></i>
                     <span data-i18n="s113">任意の Firebase 差分同期</span>
                                       </div>
-                  <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s114">複数端末で必要なときだけ同期。競合解決UIとアプリ内アカウント完全削除にも対応。</p>
+                  <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s114">複数端末で必要なときに同期。競合の解決やアカウント削除もアプリ内で行えます。</p>
                                   </div>
                 <div class="rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
                   <div class="flex items-center gap-2 text-xs font-bold text-[#111815] dark:text-white">
@@ -741,7 +751,7 @@
             <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
               <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s158">完全ローカルファースト（ログイン不要・広告なし）</span></li>
               <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s159">任意の Firebase 差分同期＆競合解決UI</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s160">アプリ内からのアカウント・全データ完全削除</span></li>
+              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s160">アプリ内からのアカウント・同期データ削除</span></li>
               <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s161">JSON バックアップ復元＆CSV 書き出し</span></li>
               <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s162">iPad 大画面・Split View・サイドバー対応</span></li>
               <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s163">ライト／ダーク／システムテーマ＆50言語対応</span></li>

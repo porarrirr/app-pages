@@ -1,6 +1,6 @@
 # GifRivet
 
-> Completely free, ad-free, watermark-free, 100% on-device GIF and animated image studio for iPhone and iPad (iOS 18+ / iPadOS 18+), built in Swift 6, SwiftUI, and Metal.
+> Completely free, ad-free, watermark-free, on-device GIF and animated image studio for iPhone and iPad (iOS 18+ / iPadOS 18+), built in Swift 6, SwiftUI, and Metal.
 
 GifRivet converts videos, photos, Live Photos, Burst sequences, screen recordings, sprite sheets, and SVGs into high-efficiency GIF, Animated WebP, APNG, MP4, HEVC with Alpha, Apple Live Photos, Sprite Sheet PNG + JSON Atlas, and frame sequences — with zero subscriptions, zero ads, zero watermarks, zero account sign-in, and zero cloud uploads.
 
@@ -16,7 +16,7 @@ GifRivet converts videos, photos, Live Photos, Burst sequences, screen recording
 ## Key Facts
 - **Price**: 100% Free — no ads, no in-app purchases, no subscriptions, no watermarks, no frame/resolution/length caps.
 - **Platforms**: Universal iPhone & iPad app (iOS 18.0+ / iPadOS 18.0+), including dedicated iPad Pro 3-pane NLE workspace with keyboard shortcuts and Apple Pencil pressure/tilt support.
-- **Privacy**: 100% on-device media processing, AI inference, speech recognition (`requiresOnDeviceRecognition = true`), and ZIP backups. No analytics, no ad SDKs, no developer backend server.
+- **Privacy**: On-device media processing, AI inference, speech recognition (`requiresOnDeviceRecognition = true`), and ZIP backups. No analytics, no ad SDKs, no developer backend server. Optional Apple Image Playground may process images and prompts using Apple’s Private Cloud Compute.
 - **Native Engine**: Swift 6 + Metal compute shaders + Apple Vision + VideoToolbox ML + Google `libwebp`.
 - **15 Export Formats**: GIF, Animated WebP, APNG, MP4 (H.264), MP4 (HEVC), MOV, HEVC with Alpha, Apple Live Photo, Sprite Sheet PNG + JSON Atlas, PNG Sequence ZIP, JPEG Sequence ZIP, Still PNG, Still JPEG, Still WebP, Still AVIF.
 - **Target File Size Auto-Optimizer**: Real-encode binary/Pareto search verifying exact output bytes (`<= targetBytes`) for Slack (≤ 128 KB), Telegram (≤ 256 KB), LINE Animated APNG (≤ 300 KB), WhatsApp (≤ 500 KB), Discord (≤ 512 KB), GitHub (≤ 5 MB), or any custom KB target.

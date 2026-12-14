@@ -43,6 +43,16 @@
     })();
   </script>
   <script src="assets/site.js" defer></script>
+  <style>
+    #main { overflow-wrap: anywhere; }
+    #main .grid > * { min-width: 0; }
+    @media (max-width: 480px) {
+      .st-glass-nav select[data-lang-select] { max-width: clamp(3rem, 100vw - 286px, 8rem); }
+    }
+    @media (max-width: 359px) {
+      .st-glass-nav a[href="index.html"] > img + span { display: none; }
+    }
+  </style>
 </head>
 <body class="min-h-screen selection:bg-forest-800 selection:text-white dark:selection:bg-forest-300 dark:selection:text-forest-950">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-forest-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">
@@ -424,7 +434,7 @@
                                     <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
                 </summary>
                 <div class="px-5 pb-5 space-y-2 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s308">サインインした状態で設定を開き、「クラウド同期」の「アカウントを削除」を選びます。確認画面で現在のパスワードを入力すると、クラウド同期アカウント・クラウド上の同期データ・この端末の学習データが完全に削除されます。残したい記録は事前に JSON で書き出してください。</p>
+                  <p data-i18n="s308">必要な記録を先にJSONで書き出してください。サインインして設定の「クラウド同期」から「アカウントを削除」を選び、求められた場合は現在のパスワードを入力します。アカウント、同期データとこの端末の学習データが削除対象になります。AI連携は設定から解除できます。解除後の新規アクセス停止と保存済みデータの消去は別です。同期の反映、バックアップや処理記録の消去には時間がかかる場合があります。送信済みの会話はChatGPT側で管理・削除してください。 設定で連携を解除しても、すでに共有したデータはChatGPT側に残る場合があります。</p>
                                     <p data-i18n="s309">アプリから手続きできない場合は、<a href="#contact" class="font-semibold text-forest-800 underline underline-offset-4 dark:text-forest-300">お問い合わせ窓口</a>へご連絡ください。</p>
                                   </div>
               </details>

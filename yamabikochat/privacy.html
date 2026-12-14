@@ -26,7 +26,7 @@
       プライバシーポリシー
     </h1>
     <p class="max-w-[690px] mt-[14px] mb-0 text-muted text-[13px]">
-      YamabikoChatが端末に保存する情報、選択したサービスへ送信する情報と、その取り扱いについて説明します。最終更新: 2026年5月21日
+      YamabikoChatが端末に保存する情報、選択したサービスへ送信する情報と、その取り扱いについて説明します。最終更新: 2026年12月14日
     </p>
     <nav class="flex flex-wrap gap-2 mt-[22px]" aria-label="言語を選択">
       <a class="px-[11px] py-[6px] border border-line rounded-[4px] text-ink no-underline text-[11px] hover:border-lime hover:text-lime" href="#ja">日本語</a><a class="px-[11px] py-[6px] border border-line rounded-[4px] text-ink no-underline text-[11px] hover:border-lime hover:text-lime" href="#en">English</a><a class="px-[11px] py-[6px] border border-line rounded-[4px] text-ink no-underline text-[11px] hover:border-lime hover:text-lime" href="#es">Español</a><a class="px-[11px] py-[6px] border border-line rounded-[4px] text-ink no-underline text-[11px] hover:border-lime hover:text-lime" href="#zh-hans">简体中文</a>
@@ -42,7 +42,7 @@
       </div><div class="px-[19px] py-[17px] bg-charcoal max-mobile:px-[15px] max-mobile:py-3">
         <b class="block text-lime text-[11px] max-mobile:inline">選んだ接続先へ送信</b>
         <span class="block mt-1 text-[#D4D5DA] text-[11px] max-mobile:inline max-mobile:mt-0 max-mobile:ml-2">
-          プロンプト・添付ファイル
+          会話・添付・連携したデータ
         </span>
       </div><div class="px-[19px] py-[17px] bg-charcoal max-mobile:px-[15px] max-mobile:py-3">
         <b class="block text-lime text-[11px] max-mobile:inline">認証情報を保護</b>
@@ -67,13 +67,10 @@
       </ul>
       <h2>第三者へ送信する情報</h2>
       <ul>
-        <li>メッセージ送信時、ユーザーが選択したプロバイダーへプロンプト、モデル設定、添付を送信します。</li>
-        <li>
-          リモート MCP、検索、コード実行などのオプション機能は既定で無効です。有効化した場合、ユーザーが設定した
-          HTTPS エンドポイントまたは選択プロバイダーへ関連情報が送信されます。
-        </li>
-        <li>iOSのクライアントWeb検索を有効にすると、検索語をBing、日本語検索ではYahoo! JAPANにも送信します。取得できない場合はDuckDuckGoを使用します。出典の閲覧時にはそのWebサイトへリクエストを送信します。検索APIキーやアカウントは不要です。</li>
-        <li>Share Extension は共有テキストまたは URL をアプリグループに保存し、本体アプリで下書き会話を開きます。</li>
+        <li>回答生成のため、選んだAIサービスやカスタム接続先に、質問、会話の文脈、モデル設定、添付、ツールの結果を送ります。比較・自動会話・サブエージェントでは、複数の接続先に送られる場合があります。リモートMCPでは設定したサーバーに処理に必要な引数を送ります。端末内のPython実行結果も回答生成に使用される場合があります。</li>
+        <li>iOSのクライアントWeb検索では、検索語をBing、日本語検索ではYahoo! JAPANにも送り、取得できない場合はDuckDuckGoを使います。出典を開くとそのサイトに接続します。共有拡張はテキストやURLを下書き用に端末の共有領域に保存します。</li>
+        <li>対応版のiPhone連携は初期状態でオフです。許可した予定、リマインダー、連絡先の検索結果や天気の情報は、選んだAIに届きます。天気では概略位置または地名をAppleのWeatherKitやマップに送ります。予定・リマインダーの追加、編集、削除と連絡先の追加・編集は、YOLOモードでは個別確認を省きます。メールは下書きを確認して自分で送信します。他の方の情報は共有する権限がある場合に限り扱ってください。</li>
+        <li>ヘルスケア連携を許可すると、歩数、距離、消費エネルギー、心拍数、安静時心拍数、体重、体脂肪率、睡眠、運動のうち、要求された項目の集計を選択中のAIに送信できます。履歴に含まれる集計も対象です。通常は送信ごとに確認します。YOLOモードでは、同じ送信先・モデルで許可した項目は別期間も確認なしで送信され得ます。送信先の変更やアプリの再起動で許可はリセットされます。健康・フィットネスサービスとしての適格性や利用目的を確認できない相手への送信は許可しないでください。</li>
       </ul>
       <h2>行わないこと</h2>
       <ul>
@@ -85,27 +82,19 @@
       <ul>
         <li>写真: 会話への添付のための読み取り専用アクセス</li>
         <li>マイク・音声認識: 音声入力（任意）のみ</li>
+        <li>カレンダー・リマインダー: 該当する iPhone 連携を有効にした場合のみ、予定・リマインダーの確認と編集に使用</li>
+        <li>連絡先は許可した範囲で検索・追加・編集に使います。ヘルスケアは許可した項目を読み取り、健康情報の集計に使います。</li>
+        <li>位置情報（使用中のみ）: 天気連携で現在地の天気を取得する場合のみ、おおよその位置を使用</li>
       </ul>
-      <h2>免責（データ・セキュリティ）</h2>
-      <ul>
-        <li>
-          本アプリは端末内保存およびユーザー選択の送信先への通信を前提としますが、完全な安全性、漏えい防止、データ復旧を保証しません。
-        </li>
-        <li>
-          会話履歴・設定・診断ログのバックアップ、削除、端末紛失時の対応はユーザーの責任です。
-        </li>
-        <li>
-          ユーザーが診断ログをコピー・共有した場合、その内容と共有先の管理はユーザーの責任です。
-        </li>
-        <li>
-          接続先プロバイダー、カスタム API、リモート MCP 等の第三者によるデータ取扱いについて、開発者は管理・保証せず、それらのプライバシー慣行に関する責任を負いません。
-        </li>
-      </ul>
+      <h2>保存・解除・削除</h2>
+      <p>アプリの設定で連携をオフにし、端末の設定やヘルスケアで権限を取り消せます。会話やログは端末内で削除し、不要な認証情報は接続設定と発行元で削除・失効させてください。連携解除だけでは履歴は消えません。すでに送信した情報は国外で処理される場合があり、保存期間・削除は各接続先の規定と設定に従います。</p>
       <p>
         本ポリシーはデータの取扱いを説明するものであり、本アプリの利用に関する責任制限は
         <a href="terms.html">利用規約</a>に従います。
       </p>
       <h2>お問い合わせ</h2>
+      <p>非公開の相談・削除依頼 · <a href="mailto:privacy@rarari.org">privacy@rarari.org</a></p>
+      <p>問い合わせのメールは対応・調査に必要な期間に限り扱います。認証情報・健康情報は送らず、公開Issueには個人情報を載せないでください。</p>
       <p>
         <a href="https://github.com/porarrirr/yamabikochat-public/issues">GitHub Issues</a>
         または <a href="support.html">サポートページ</a>
@@ -126,19 +115,10 @@
       </ul>
       <h2>Sent to third parties</h2>
       <ul>
-        <li>
-          When you send a message, your prompt, model settings, and attachments go only to the provider
-          you selected (for example OpenAI, Google Gemini, OpenRouter, or a custom endpoint you configure).
-        </li>
-        <li>
-          Optional tools (remote MCP, search, code execution, and similar features) are off by default.
-          When enabled, related requests are sent to the provider or HTTPS endpoint you configure.
-        </li>
-        <li>On iOS, enabled client web search sends queries to Bing and, for Japanese searches, Yahoo! JAPAN. DuckDuckGo is used when those searches are unavailable. Reading a source sends a request to that website. No search API key or account is required.</li>
-        <li>
-          The Share Extension stores shared text or a URL in the app group so the main app can open a
-          draft conversation.
-        </li>
+        <li>To generate answers, the app sends prompts, conversation context, settings, attachments and tool results to the AI providers or custom endpoints you select. Comparison, automatic conversations and subagents can involve multiple providers. Remote MCP servers receive tool arguments. Local Python results may be included in requests.</li>
+        <li>Client web search sends queries to Bing and, for Japanese searches, Yahoo! JAPAN, with DuckDuckGo as a fallback. Opening a source contacts that site. The Share Extension stores shared text or URLs locally for drafts.</li>
+        <li>On supported versions, iPhone connectors start off. When enabled, results from your calendar, reminders, contacts and weather may go to the chosen AI. Weather sends an approximate location or place name to Apple WeatherKit or Maps. YOLO mode can create, edit or delete events and reminders and add or edit contacts without asking each time. You review and send email yourself. Only share other people’s information if authorized.</li>
+        <li>HealthKit can share requested summaries of steps, distance, energy, heart rate, resting heart rate, weight, body fat, sleep or workouts with the selected AI, including summaries in history. Normally you confirm each transmission. In YOLO mode approval for a metric can cover other periods for the same destination and model. Switching destinations or restarting resets approval. Do not authorize sharing unless you can verify that the recipient provides an appropriate health or fitness service and the purpose is permitted.</li>
       </ul>
       <h2>What we do not do</h2>
       <ul>
@@ -150,30 +130,19 @@
       <ul>
         <li>Photos: read-only access to attach recent images</li>
         <li>Microphone and speech recognition: optional voice dictation only</li>
+        <li>Calendars and reminders: only when you enable the matching iPhone connector, to view and edit events and reminders</li>
+        <li>Contacts access is for searches, additions and edits within your permissions. HealthKit read access is for summaries of the types you allow.</li>
+        <li>Location (while using the app): approximate location, only for current-location weather in the Weather connector</li>
       </ul>
-      <h2>Disclaimer (data and security)</h2>
-      <ul>
-        <li>
-          The App is designed for on-device storage and user-selected destinations, but does not
-          guarantee complete security, prevention of leaks, or data recovery.
-        </li>
-        <li>
-          You are responsible for backing up, deleting, and protecting conversation history, settings,
-          and diagnostic logs, including if your device is lost.
-        </li>
-        <li>
-          If you copy or share diagnostic logs, you are responsible for their contents and recipients.
-        </li>
-        <li>
-          The developers do not control or guarantee how third-party providers, custom APIs, or remote
-          MCP servers handle your data.
-        </li>
-      </ul>
+      <h2>Storage, withdrawal and deletion</h2>
+      <p>Disable connectors in the app and revoke permissions in Settings or Health. Delete local conversations and logs separately. Remove credentials in settings and revoke them with the issuer. Disconnection does not erase history. Providers may process data abroad and apply their own retention and deletion policies to copies already sent.</p>
       <p>
         This policy explains data practices. Limitations of liability for use of the App are set out in
         the <a href="terms.html">Terms of Use</a>.
       </p>
       <h2>Contact</h2>
+      <p>Private inquiries and deletion requests · <a href="mailto:privacy@rarari.org">privacy@rarari.org</a></p>
+      <p>We use correspondence only as needed to respond and investigate. Never send credentials or health data. Keep personal data out of public issues.</p>
       <p>
         <a href="https://github.com/porarrirr/yamabikochat-public/issues">GitHub Issues</a> or the
         <a href="support.html">support page</a>.
@@ -195,20 +164,10 @@
       </ul>
       <h2>Datos enviados a terceros</h2>
       <ul>
-        <li>
-          Al enviar un mensaje, el prompt, la configuración del modelo y los adjuntos se envían solo al
-          proveedor que usted seleccione (por ejemplo OpenAI, Google Gemini, OpenRouter o un endpoint
-          personalizado).
-        </li>
-        <li>
-          Las herramientas opcionales (MCP remoto, búsqueda, ejecución de código, etc.) están desactivadas
-          por defecto. Si las activa, las solicitudes relacionadas se envían al proveedor o al endpoint HTTPS
-          que configure.
-        </li>
-        <li>
-          La extensión Compartir guarda texto o una URL en el grupo de la app para abrir un borrador en la
-          app principal.
-        </li>
+        <li>Para generar respuestas se envían preguntas, contexto, ajustes, adjuntos y resultados de herramientas a los proveedores o servidores que elijas. La comparación, el diálogo automático y los subagentes pueden usar varios proveedores. Los servidores MCP reciben argumentos. Las solicitudes pueden incluir resultados locales de Python.</li>
+        <li>La búsqueda web del cliente envía consultas a Bing y, en japonés, también a Yahoo! JAPAN. Si fallan, usa DuckDuckGo. Abrir una fuente contacta con ese sitio. La extensión guarda localmente texto o enlaces para borradores.</li>
+        <li>Las conexiones del iPhone son opcionales y están desactivadas al inicio. Pueden enviar a la IA resultados de calendarios, recordatorios, contactos y tiempo. Para el tiempo se envía la ubicación aproximada o el lugar a Apple WeatherKit o Mapas. El modo YOLO permite crear, editar o borrar eventos y recordatorios y añadir o editar contactos sin confirmación individual. Tú revisas y envías los correos. Comparte datos ajenos solo con autorización.</li>
+        <li>HealthKit permite enviar a la IA resúmenes de pasos, distancia, energía, frecuencia cardiaca normal y en reposo, peso, grasa corporal, sueño o entrenamientos, incluso del historial. Normalmente confirmas cada envío. En modo YOLO, la autorización de una métrica abarca otros periodos con el mismo destino y modelo. Se reinicia al cambiar de destino o reiniciar la app. No autorices el envío sin verificar que el destinatario presta un servicio adecuado de salud o actividad física y que el fin está permitido.</li>
       </ul>
       <h2>Lo que no hacemos</h2>
       <ul>
@@ -220,30 +179,19 @@
       <ul>
         <li>Fotos: acceso de solo lectura para adjuntar imágenes recientes</li>
         <li>Micrófono y reconocimiento de voz: solo para dictado por voz (opcional)</li>
+        <li>Calendarios y recordatorios: solo si activa el conector del iPhone correspondiente, para ver y editar eventos y recordatorios</li>
+        <li>El acceso autorizado a contactos permite buscar, añadir y editar. El acceso de lectura a HealthKit permite resumir las categorías autorizadas.</li>
+        <li>Ubicación (mientras se usa la app): ubicación aproximada, solo para el tiempo de la ubicación actual en el conector del Tiempo</li>
       </ul>
-      <h2>Exención de responsabilidad (datos y seguridad)</h2>
-      <ul>
-        <li>
-          La App está pensada para almacenamiento en el dispositivo y destinos elegidos por el usuario, pero
-          no garantiza seguridad total, prevención de fugas ni recuperación de datos.
-        </li>
-        <li>
-          Usted es responsable de las copias de seguridad, la eliminación y la protección del historial, los
-          ajustes y los registros de diagnóstico, incluso si pierde el dispositivo.
-        </li>
-        <li>
-          Si copia o comparte registros de diagnóstico, es responsable de su contenido y de los destinatarios.
-        </li>
-        <li>
-          Los desarrolladores no controlan ni garantizan cómo los proveedores externos, las API personalizadas
-          o los servidores MCP remotos tratan sus datos.
-        </li>
-      </ul>
+      <h2>Conservación, retirada y eliminación</h2>
+      <p>Desactiva las conexiones en la app y revoca permisos en Ajustes o Salud. Borra por separado conversaciones y registros. Elimina credenciales y revócalas con el emisor. Desconectar no borra el historial. Los proveedores pueden tratar datos en el extranjero y aplican sus normas de conservación y eliminación a las copias recibidas.</p>
       <p>
         Esta política describe las prácticas de datos. Las limitaciones de responsabilidad por el uso de la
         App figuran en los <a href="terms.html">Términos de uso</a>.
       </p>
       <h2>Contacto</h2>
+      <p>Consultas privadas y eliminación · <a href="mailto:privacy@rarari.org">privacy@rarari.org</a></p>
+      <p>Usamos los mensajes solo mientras sean necesarios para responder e investigar. No envíes credenciales ni datos de salud. No publiques datos personales en incidencias públicas.</p>
       <p>
         <a href="https://github.com/porarrirr/yamabikochat-public/issues">GitHub Issues</a> o la
         <a href="support.html">página de soporte</a>.
@@ -264,15 +212,10 @@
       </ul>
       <h2>发送给第三方的信息</h2>
       <ul>
-        <li>
-          发送消息时，您的提示词、模型设置和附件仅会发送到您为该对话选择的提供商（例如 OpenAI、Google
-          Gemini、OpenRouter 或您配置的自定义 API 端点）。
-        </li>
-        <li>
-          远程 MCP、搜索、代码执行等可选工具默认关闭。启用后，相关请求会发送到您配置的提供商或 HTTPS
-          端点。
-        </li>
-        <li>共享扩展将共享的文本或 URL 保存在应用组中，供主应用打开草稿对话。</li>
+        <li>为生成回答，应用将问题、对话上下文、设置、附件及工具结果发送给你选择的 AI 服务或自定义端点。对比、自动对话和子智能体可能使用多个服务。远程 MCP 服务器接收工具参数。请求可能包括本地 Python 的执行结果。</li>
+        <li>客户端网页搜索会把关键词发给 Bing，日语搜索还会发给 Yahoo! JAPAN，无法获取结果时使用 DuckDuckGo。打开来源会访问相应网站。共享扩展在本地保存文字或网址以生成草稿。</li>
+        <li>支持的版本默认关闭 iPhone 联动。开启后，日历、提醒事项、通讯录查询结果及天气可能发送至所选 AI。查询天气会向 Apple WeatherKit 或地图发送大致位置或地名。YOLO 模式可免逐次确认新增、编辑、删除日程和提醒，以及新增或编辑联系人。邮件由你核对后自行发送。请仅在有权分享时提供他人资料。</li>
+        <li>经许可，HealthKit 可将所请求的步数、距离、能量、心率、静息心率、体重、体脂率、睡眠或锻炼汇总发送至所选 AI，包括历史记录中的汇总。一般每次发送均需确认。YOLO 模式下，对同一接收方和模型已批准的项目，其他时段也可免确认发送。更换接收方或重启应用会重置许可。若无法确认对方提供合适的健康或健身服务且用途符合要求，请勿授权。</li>
       </ul>
       <h2>我们不会做的事</h2>
       <ul>
@@ -284,18 +227,18 @@
       <ul>
         <li>照片：只读访问，用于将最近的照片附加到对话</li>
         <li>麦克风和语音识别：仅用于可选的语音听写输入</li>
+        <li>日历和提醒事项：仅在启用相应的 iPhone 连接器时，用于查看和编辑日程与提醒事项</li>
+        <li>通讯录权限用于在授权范围内查询、添加和编辑。健康数据读取权限用于汇总获准读取的 HealthKit 项目。</li>
+        <li>位置（使用期间）：仅在天气连接器查询当前位置天气时使用大致位置</li>
       </ul>
-      <h2>免责声明（数据与安全）</h2>
-      <ul>
-        <li>本应用以设备本地存储和用户选择的传输目标为前提，但不保证绝对安全、防泄露或数据恢复。</li>
-        <li>您须自行负责对话记录、设置和诊断日志的备份、删除与保护，包括设备丢失的情况。</li>
-        <li>若您复制或分享诊断日志，须自行对其内容及接收方负责。</li>
-        <li>开发者不控制也不保证第三方提供商、自定义 API 或远程 MCP 服务器如何处理您的数据。</li>
-      </ul>
+      <h2>保存、撤销与删除</h2>
+      <p>可在应用中关闭联动，并在系统设置或健康中撤销权限。请另行删除本地会话和日志、移除凭据并向签发方撤销凭据。断开连接不会删除历史记录。已发送的资料可能在境外处理，保存与删除依接收方政策办理。</p>
       <p>
         本政策说明数据处理方式。有关应用使用的责任限制，请参阅<a href="terms.html">使用条款</a>。
       </p>
       <h2>联系</h2>
+      <p>私下咨询及删除申请 · <a href="mailto:privacy@rarari.org">privacy@rarari.org</a></p>
+      <p>邮件仅在答复和调查所需期间使用。请勿发送凭据或健康信息，也不要在公开问题中提供个人资料。</p>
       <p>
         <a href="https://github.com/porarrirr/yamabikochat-public/issues">GitHub Issues</a> 或
         <a href="support.html">支持页面</a>。

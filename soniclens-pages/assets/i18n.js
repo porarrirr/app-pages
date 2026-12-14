@@ -2,7 +2,7 @@
   "use strict";
 
   var PAGE = document.body.getAttribute("data-page") || "index";
-  var UPDATED = "2026-09-14";
+  var UPDATED = PAGE === "privacy" ? "2026-12-14" : "2026-09-14";
   var CONTACT_EMAIL = "musicbunseiki@rarari.org";
   var STORAGE_KEY = "soniclens-lang";
   var DEFAULT_LOCALE = "ja";
