@@ -24,29 +24,41 @@
 <main>
   <nav><a href="../"><img src="../icon.webp" width="42" height="42" alt="">いくどき</a></nav>
   <h1>プライバシーポリシー</h1>
-  <time datetime="2026-12-14">制定日　2026年12月14日</time>
-  <p class="lead">位置情報を許可しなくても、散歩の時間を計れます。距離や道のりの記録、天気の取得などには位置情報を使います。天気や標高を調べるときは、対象地点の座標が外部サービスに送られることがあります。</p>
-  <p>いくどきの開発者は、iPhone・Apple Watch向けアプリとこのサイトで情報を次のように扱います。利用できる機能は端末、バージョン、地域、設定によって異なります。</p>
-  <h2>散歩の記録と写真</h2>
-  <p>計測や日記の表示、庭の成長のため、日時、種目、時間、距離、歩数、選んだ写真、メモ、設定などを端末に保存します。GPS計測では移動経路を記録し、計測中は画面を閉じても位置情報を利用することがあります。Apple Watchの記録はペアリングしたiPhoneに転送します。</p>
-  <h2>地図・天気のために送信する情報</h2>
+  <time datetime="2026-12-15">改定日　2026年12月15日</time> · <a href="#english" lang="en">English</a>
+  <p class="lead">位置情報を許可しなくても時間を計れます。GPSの道のりや天気、ヘルスケア、同期は使いたい機能に合わせて選べます。広告や行動追跡のためにデータを利用したり、販売したりしません。</p>
+  <h2>端末に残るもの</h2>
+  <p>いくどきは計測、日記、庭の成長のために、日時、種目、時間、距離、歩数、GPS軌跡、写真、メモ、設定を端末に保存します。計測中は画面を閉じても位置を記録することがあります。Watchの記録はペアリングしたiPhoneに転送します。ウィジェットやロック画面には記録や予報の一部が表示されます。許可したカレンダーの予定は空き時間の判定に、モーションは歩数の計測に利用します。</p>
+  <h2>地図・天気と外部サービス</h2>
   <ul>
-    <li><strong>天気予報</strong>　現在地やコース上の地点を使います。Cloudflareを経由する場合、緯度経度を小数第3位に丸めた1地点または3地点、一時的な識別子、画面操作かバックグラウンド処理かの区別、坂道の有無などを送ります。IPアドレスは利用制限にも使われます。AppleのWeatherKitには対象地点を含む約500m四方の区画の中心を照会します。端末から直接Appleに問い合わせる構成もあります。</li>
-    <li><strong>更新と一時保存</strong>　通知や計測の設定に応じ、アプリを開いていない間も予報を更新する場合があります。天気の中継サービスでは、近くの地域で予報を再利用するため、区画別の予報を一時保存します。再利用の目安は最長2時間です。利用量の集計を別に記録します。</li>
-    <li><strong>空気質・標高</strong>　Open-Meteoに、空気質の対象地点や、標高を調べるために経路から抽出した複数地点の緯度経度を送ります。天気予報より細かい位置が分かる場合があります。</li>
-    <li><strong>地図・雨雲・市町村</strong>　経路検索などでAppleの地図サービスに地点情報を送り、雨雲表示時にはRainViewerに表示範囲の地図画像を要求します。記録から街を受け取る際は、選んだ記録の中央のGPS地点をAppleに送り、国や市を調べます。</li>
-    <li><strong>任意の急変通知</strong>　対応版で外部の通知先を設定し登録すると、そのサーバーに通知用端末トークン、対象コースの識別子・名前・中間地点、降水確率や風速の条件を送ります。信頼できる送信先だけを指定し、コース名に自宅や勤務先などの個人情報を含めないでください。通知の停止とサーバー上の登録削除は別です。</li>
+    <li><strong>天気</strong>　現行版は端末で緯度0.04度・経度0.05度の区画を計算し、区画番号、予報の種類、画面操作か背景更新かの区別をCloudflare経由で処理します。Apple Weatherには区画の中心を照会します。区画は南北約4.4kmで、東西の幅は緯度によって変わります。旧版はより細かな座標を送る場合があります。</li>
+    <li><strong>更新と保持</strong>　通知や計測に応じて背景でも更新します。中継サービスはIPを利用制限に使い、地域ごとの予報を最長2時間再利用します。利用回数を集計し、個人別の移動履歴は作成しません。</li>
+    <li><strong>空気質と標高</strong>　Open-Meteoには空気質のため区画中心を送ります。標高取得をオンにすると、コースごとに最大20地点の正確な座標も送ります。</li>
+    <li><strong>地図と雨雲</strong>　地図利用を許可すると、現在地、地点、検索語や表示範囲をAppleに送ります。旅の景色を調べる際は区画中心を使います。雨雲の表示範囲はRainViewerにも伝わります。</li>
   </ul>
-  <p>これらの通信では、各サービスがIPアドレスや接続日時等を国内外で処理する場合があります。各社の保存・削除方針は、<a href="https://www.apple.com/jp/legal/privacy/">Apple</a>、<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>、<a href="https://open-meteo.com/en/terms">Open-Meteo</a>、<a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a>およびご指定の送信先でご確認ください。</p>
-  <h2>ヘルスケアと同期</h2>
-  <p>ヘルスケア連携は任意です。許可された範囲で、運動の履歴や活動量の表示、歩数に応じた庭の成長などに、ワークアウト、歩数、歩行・走行・自転車の距離、消費エネルギー、心拍数、最大酸素摂取量などを利用します。運動の保存時には、許可に応じてワークアウトや経路、距離、消費エネルギーをヘルスケアに記録します。健康情報は広告や販売には使いません。</p>
-  <p>iCloud同期を有効にすると、同じApple Accountの端末間で日記、写真、装備やうさぎの設定などが同期されます。ヘルスケアから取り込んだ記録は日記の同期対象外です。同期中は削除も他の端末に反映されるため、残したい記録は事前にご確認ください。</p>
-  <h2>保存・削除と許可の取り消し</h2>
-  <p>記録や写真は削除するまで保存されます。不要な記録やコースはアプリで削除し、位置情報や通知は端末の設定から、健康情報へのアクセスはヘルスケアから取り消せます。許可の取り消しだけで過去の記録は消えません。ヘルスケア、iCloud、端末のバックアップや共有先のコピーは各保存先で管理してください。</p>
-  <h2>このサイトとお問い合わせ</h2>
-  <p>サイトの体験デモは現在地を取得せず、散歩の記録も保存しません。配信元の<a href="https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>は安全管理のため訪問者のIPアドレスを記録します。</p>
-  <p>お問い合わせ先は <a href="mailto:support@rarari.org?subject=Ikudoki">support@rarari.org</a> です。送信元、本文、添付資料は回答・調査に必要な期間に限って扱います。経路、住所や健康記録を送らずにご相談ください。開示や削除の申出にもこの窓口で対応します。重要な変更は内容と適用日を事前に掲載し、必要な同意を別途求めます。</p>
-  <a href="../">いくどきに戻る</a>
+  <p>接続先にはIPアドレスや時刻が伝わり、地域が推測される場合があります。各社が国内外で処理する情報と保護措置は <a href="https://www.apple.com/legal/privacy/">Apple</a>、<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>、<a href="https://open-meteo.com/en/terms">Open-Meteo</a>、<a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> の案内をご確認ください。データの提供先には本方針と同等の保護を求めます。</p>
+  <h2>ヘルスケアとiCloud</h2>
+  <p>許可した範囲でワークアウト、歩数、距離、消費エネルギー、心拍数、最大酸素摂取量を表示や庭の成長に使います。運動の保存時には距離や消費エネルギーもヘルスケアに記録できます。GPS経路の追加は個別に選べます。</p>
+  <p>コース・設定と日記の同期は別々に選べ、初期状態ではオフです。有効にするとApple Accountの非公開CloudKitデータベースを使用します。コースは名前、経由地、時刻など、日記は日時、種目、時間、距離、経路、写真、メモ、ギア、庭などを含みます。Watchの計測、ヘルスケアから取り込んだ記録、心拍を含む記録、歩数や消費エネルギーは日記同期に含めません。メモや写真に健康情報を入れないでください。</p>
+  <h2>保管、共有と削除</h2>
+  <p>記録は削除するまで保持します。記録フォルダは端末バックアップから初期状態で除外されます。同期中にアプリで削除すると他の端末にも反映され、再登録を防ぐため削除済みの識別子が残ります。同期をオフにしても既存のコピーは消えません。設定から外部連携を停止でき、位置情報や通知、カレンダーは端末の設定、健康情報はヘルスケアから許可を取り消せます。復旧用ファイルや既存バックアップ、ヘルスケア、iCloudのコピーは別に残ることがあります。端末内の復旧用ファイルはアプリの削除で消去できます。共有先には正確な座標が渡る場合があります。</p>
+  <h2>サイトとお問い合わせ</h2>
+  <p>GitHub Pagesは安全管理のため訪問者のIPを記録します。お問い合わせは <a href="mailto:support@rarari.org">support@rarari.org</a> へ。開示や削除の申出も受け付けます。連絡内容は回答や調査に必要な期間のみ扱います。住所、経路や健康情報の送信はお控えください。重要な変更はこのページで事前にお知らせし、必要な同意を改めて求めます。</p>
+  <section id="english" lang="en">
+  <h1>Ikudoki Privacy Policy</h1>
+  <time datetime="2026-12-15">Updated December 15, 2026</time>
+  <p class="lead">You can time a walk without location access. We do not sell data or use it for ads or tracking.</p>
+  <h2>On your devices</h2>
+  <p>Ikudoki stores your activity dates, type, time, distance, steps, GPS trail, photos, notes and settings to record outings, show your journal and grow your garden. Location may be recorded in the background during workouts. Watch workouts transfer to your paired iPhone. Widgets and the Lock Screen can show summaries. With permission we use calendar events to find free time and Motion to count steps.</p>
+  <h2>Weather and maps</h2>
+  <p>For forecasts, the current version sends a grid cell (0.04° latitude by 0.05° longitude), request type and background status through Cloudflare. Apple Weather receives the cell center. Older versions may send more precise coordinates. Background updates may run for notifications and workouts. We use IP addresses for rate limits, cache regional forecasts for up to two hours and count requests without creating personal travel histories.</p>
+  <p>Open-Meteo receives the cell center for air quality. Optional elevation requests include up to 20 precise points per route. With maps enabled, Apple can receive your position, route points, searches and map area. Travel scenes use a cell center. RainViewer receives radar map areas. Providers can process IP addresses and request times internationally and infer your area. We require equivalent protection from our providers. See the provider policies linked above.</p>
+  <h2>Health and sync</h2>
+  <p>With permission we use workouts, steps, distance, active energy, heart rate and VO₂ max for activity summaries and garden progress. We can save workouts, distance and energy to Apple Health. Saving GPS routes is a separate choice. Route and journal sync are independently opt-in. Your private CloudKit database may store routes, names, points, schedules and settings, or journal dates, activity types, duration, distance, trails, photos, notes, gear and garden details. Journal sync excludes Watch workouts, Health imports, records with heart rate, steps and energy metrics. Keep personal health information out of notes and photos.</p>
+  <h2>Control and retention</h2>
+  <p>Records remain until deleted. The records folder is excluded from device backups by default. Delete items while sync is on to propagate deletions. Deleted IDs may remain to prevent restoration. Turning off sync leaves existing copies. Revoke access in the app, system settings or Health. Manage backups, iCloud and Health copies separately. Local recovery copies may remain until you delete the app. Sharing can disclose exact coordinates.</p>
+  <p>GitHub Pages logs visitor IP addresses for security. For access, deletion or questions, email <a href="mailto:support@rarari.org">support@rarari.org</a> without sending routes or health data. We retain correspondence only as long as needed to investigate and reply. We announce material changes here and request renewed consent when necessary.</p>
+  </section>
+  <a href="../support/">サポート・Support</a>
 </main>
 </body>
 </html>
