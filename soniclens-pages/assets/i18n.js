@@ -76,6 +76,9 @@
   }
 
   function localeName(code) {
+    if (code === "or-IN") return "ଓଡ଼ିଆ";
+    if (code === "zh") return "简体中文";
+    if (code === "zh-Hant") return "繁體中文";
     try {
       var names = new Intl.DisplayNames([code], { type: "language" });
       return names.of(code) || code;
@@ -109,11 +112,7 @@
   const charts = document.querySelectorAll("[data-chart]");
   function showChart(selected) {
     const japanese = document.documentElement.lang === "ja";
-    const labels = japanese
-      ? ["BPM・キー", "曲の構成", "ラウドネス", "楽器の出現"]
-      : ["BPM / Key", "Timeline", "LUFS", "Tracks"];
-    charts.forEach((button, index) => {
-      button.textContent = labels[index];
+    charts.forEach((button) => {
       button.setAttribute("aria-pressed", button === selected);
     });
     result.src = "assets/" + selected.dataset.chart + (japanese ? "-ja.webp" : "-en.webp");
@@ -131,8 +130,6 @@
     document.documentElement.lang = LANG_ATTR[code] || code;
     document.documentElement.dir = RTL_LOCALES[code.toLowerCase()] ? "rtl" : "ltr";
 
-    if (result) showChart(document.querySelector('[data-chart][aria-pressed="true"]'));
-
     if (typeof strings.pageTitle === "string" && strings.pageTitle) {
       document.title = strings.pageTitle;
     }
@@ -148,6 +145,8 @@
         el.textContent = fillPlaceholders(value);
       }
     });
+
+    if (result) showChart(document.querySelector('[data-chart][aria-pressed="true"]'));
 
     if (PAGE === "support" && Array.isArray(strings.faq)) {
       var faqList = document.getElementById("faqList");

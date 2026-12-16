@@ -9,6 +9,10 @@
     "langLabel": "Taal"
   },
   "index": {
+    "chartTempo": "Tempo & toonsoort",
+    "chartStructure": "Structuur",
+    "chartLoudness": "Luidheid",
+    "chartInstruments": "Instrumenten",
     "eyebrow": "MusicAnalysis voor iPhone",
     "title": "Ontcijfer de muziek.",
     "lead": "Tempo, toonsoort en songstructuur.\nKies een track en kijk in het geluid.\nAnalyse en opslag blijven op dit apparaat.",

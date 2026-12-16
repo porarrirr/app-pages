@@ -9,6 +9,10 @@
     "langLabel": "שפה"
   },
   "index": {
+    "chartTempo": "קצב וסולם",
+    "chartStructure": "מבנה",
+    "chartLoudness": "עוצמה",
+    "chartInstruments": "כלים",
     "eyebrow": "MusicAnalysis ל־iPhone",
     "title": "חשוף את המוזיקה.",
     "lead": "טמפו, טונליות ומבנה השיר.\nבחר רצועה והציץ לתוך הצליל.\nהניתוח והאחסון נשארים במכשיר זה.",

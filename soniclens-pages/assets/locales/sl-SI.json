@@ -9,6 +9,10 @@
     "langLabel": "Jezik"
   },
   "index": {
+    "chartTempo": "Tempo in tonalitet",
+    "chartStructure": "Struktura",
+    "chartLoudness": "Glasnost",
+    "chartInstruments": "Instrumenti",
     "eyebrow": "MusicAnalysis za iPhone",
     "title": "Preberite glasbo.",
     "lead": "Tempo, tonacija in struktura skladbe.\nIzberite skladbo in poglejte v zvok.\nAnaliza in shranjevanje ostajata v tej napravi.",

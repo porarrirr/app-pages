@@ -1,0 +1,70 @@
+select[data-languages] {
+  box-sizing: border-box;
+  flex: none;
+  max-inline-size: min(36vw, 10.75rem);
+  min-block-size: 38px;
+  margin: 0;
+  border: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 26%, transparent);
+  border-radius: 9px;
+  padding-inline: 8px;
+  font: 500 14px/1.45 system-ui, sans-serif;
+  color: inherit;
+  background: transparent;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+select[data-languages] option { background: Canvas; color: CanvasText; }
+select[data-languages]:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+html[data-product] body { overflow-wrap: anywhere; }
+html[data-product] :is(h1, h2, h3) { text-wrap: balance; }
+html[data-product][dir=rtl] :is(h1,h2,h3,p,a,button,summary) { letter-spacing: normal; }
+[data-product=facecover] .intro { position: relative; }
+[data-product=facecover] select { position: absolute; inset-block-start: 16px; inset-inline-end: 0; }
+[data-product=facecover] .copy { min-width: 0; }
+[data-product=facecover] .intro { padding-top: 72px; }
+[data-product=ikudoki] header { flex-wrap: wrap; gap: 12px; }
+[data-product=ikudoki] .start { flex-wrap: wrap; }
+[data-product=ikudoki] .start .cta { white-space: normal; }
+[data-product=ikudoki] .hours { direction: ltr; }
+[data-product=ikudoki] .hour { min-width: 0; }
+[data-product=ikudoki]:not(:lang(ja)) h1 { font-size: clamp(30px, 4.25vw, 59px); }
+[data-product=sleepmonitor] header { flex-wrap: wrap; }
+[data-product=sleepmonitor] header nav { flex-wrap: wrap; gap: 10px 16px; }
+[data-product=sleepmonitor] header nav a { overflow-wrap: normal; }
+[data-product=sleepmonitor] .brand { margin-inline: 0 auto; }
+[data-product=sleepmonitor] .actions { flex-wrap: wrap; }
+[data-product=sleepmonitor]:not(:lang(ja)) h1 { font-size: clamp(36px, 5vw, 70px); line-height: 1.2; }
+[data-product=tvrimo] .hero h1 { white-space: normal; }
+[data-product=tvrimo]:not(:lang(ja), :lang(en)) .hero h1 { font-size: clamp(38px, 5vw, 70px); line-height: 1.15; }
+[data-product=tvrimo] .segments button { min-width: 0; white-space: normal; }
+[data-product=gifrivet] [data-instrument-stage] { direction: ltr; }
+[data-product=gifrivet] [data-stage-tab] { min-width: 0; }
+[data-product=gifrivet] header > div { flex-wrap: wrap; height: auto; }
+[data-product=gifrivet] header nav a { white-space: normal; }
+[data-product=gifrivet] header nav.grid a { padding-inline: 5px; align-content: center; }
+[data-product=gifrivet] [data-languages], [data-product=tvrimo] [data-languages] {
+  max-inline-size: min(26vw, 8rem);
+}
+@media (max-width: 640px) {
+  [data-product=ikudoki] header a { order: 1; flex-basis: 100%; }
+  [data-product=ikudoki] .weather div { min-width: 0; }
+  [data-product=ikudoki] .weather img { max-width: 18%; }
+  [data-product=ikudoki] footer { flex-wrap: wrap; gap: 14px; }
+  [data-product=sleepmonitor] header { gap: 8px; }
+  [data-product=sleepmonitor] header nav { justify-content: center; }
+  [data-product=sleepmonitor] header select { max-inline-size: 29vw; margin-inline-start: auto; }
+  [data-product=gifrivet] header > div { gap: 6px; }
+}
+/* Allow long translated section titles and their annotations to share a row. */
+[data-product=gifrivet] h2.instrument-label,
+[data-product=gifrivet] h2.instrument-label ~ .readout {
+  flex-shrink: 1;
+  min-width: 0;
+  white-space: normal;
+}
+@media (max-width: 700px) {
+  [data-product=gifrivet] div:has(> h2.instrument-label) { flex-wrap: wrap; }
+  [data-product=gifrivet] h2.instrument-label { flex: 1 1 75%; }
+  [data-product=gifrivet] h2.instrument-label ~ .readout { flex-basis: 100%; }
+}

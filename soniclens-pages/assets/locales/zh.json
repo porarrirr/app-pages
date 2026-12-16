@@ -9,6 +9,10 @@
     "langLabel": "语言"
   },
   "index": {
+    "chartTempo": "速度与调性",
+    "chartStructure": "结构",
+    "chartLoudness": "响度",
+    "chartInstruments": "乐器",
     "eyebrow": "MusicAnalysis for iPhone",
     "title": "读懂音乐。",
     "lead": "速度、调性、歌曲结构。\n选一首歌，看看声音的内部。\n分析与保存都只在这台设备上。",

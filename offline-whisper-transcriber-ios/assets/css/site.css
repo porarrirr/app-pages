@@ -341,6 +341,15 @@ td:first-child { color: var(--text); font-weight: 600; }
 
 
 .lang-switch { position: relative; }
+@media (min-width: 1121px) {
+  .lang-switch ul {
+    max-height: calc(100vh - 90px);
+    max-height: calc(100dvh - 90px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  html[dir="rtl"] .lang-switch ul { left: 0; right: auto; }
+}
 .lang-switch summary { list-style: none; display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 14px; font-weight: 600; padding: 8px 10px; border-radius: 10px; cursor: pointer; user-select: none; white-space: nowrap; }
 .lang-switch summary::-webkit-details-marker { display: none; }
 .lang-switch summary:hover, .lang-switch[open] summary { color: var(--text); background: var(--panel-inset); }
@@ -350,7 +359,20 @@ td:first-child { color: var(--text); font-weight: 600; }
 .nav .lang-switch a:hover { background: var(--panel-inset); }
 .nav .lang-switch a[aria-current="page"] { color: var(--accent); font-weight: 700; }
 @media (max-width: 1120px) {
+  .nav.open {
+    max-height: calc(100vh - 64px);
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .nav.open > * { flex-shrink: 0; }
+  .nav .lang-switch a { white-space: normal; overflow-wrap: anywhere; }
   .lang-switch { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 6px; }
   .lang-switch summary { padding: 12px; font-size: 15px; }
   .lang-switch ul { position: static; min-width: 0; box-shadow: none; border: 0; background: transparent; padding: 0 0 4px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Keep letters joined in right-to-left scripts. */
+html[dir="rtl"] :is(.eyebrow, .free-chip, h1, h2, h3, summary, button, a) {
+  letter-spacing: normal;
 }

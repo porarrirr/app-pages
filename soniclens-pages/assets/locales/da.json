@@ -9,6 +9,10 @@
     "langLabel": "Sprog"
   },
   "index": {
+    "chartTempo": "Tempo og toneart",
+    "chartStructure": "Struktur",
+    "chartLoudness": "Lydstyrke",
+    "chartInstruments": "Instrumenter",
     "eyebrow": "MusicAnalysis til iPhone",
     "title": "Afdæk musikken.",
     "lead": "Tempo, toneart og sangstruktur.\nVælg et nummer og kig ind i lyden.\nAnalyse og lagring bliver på denne enhed.",

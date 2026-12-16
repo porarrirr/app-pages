@@ -9,6 +9,10 @@
     "langLabel": "Jazyk"
   },
   "index": {
+    "chartTempo": "Tempo a tónina",
+    "chartStructure": "Struktura",
+    "chartLoudness": "Hlasitost",
+    "chartInstruments": "Nástroje",
     "eyebrow": "MusicAnalysis pro iPhone",
     "title": "Rozluštěte hudbu.",
     "lead": "Tempo, tonalita a struktura skladby.\nVyberte skladbu a nahlédněte do zvuku.\nAnalýza i ukládání zůstávají v tomto zařízení.",

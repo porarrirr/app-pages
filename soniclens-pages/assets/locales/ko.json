@@ -9,6 +9,10 @@
     "langLabel": "언어"
   },
   "index": {
+    "chartTempo": "템포와 키",
+    "chartStructure": "구성",
+    "chartLoudness": "라우드니스",
+    "chartInstruments": "악기",
     "eyebrow": "iPhone용 MusicAnalysis",
     "title": "음악을 읽어내세요.",
     "lead": "템포, 조성, 곡 구조.\n트랙을 선택하고 사운드 안을 들여다보세요.\n분석과 저장은 이 기기에 머뭅니다.",

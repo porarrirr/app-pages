@@ -22,7 +22,7 @@
   });
 
 
-  if (document.documentElement.lang !== "en") return;
+  if (document.documentElement.lang !== "en" || new URLSearchParams(location.search).get("lang") === "en") return;
   var stored = null;
   try {
     stored = localStorage.getItem(STORAGE_KEY);

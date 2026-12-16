@@ -9,6 +9,10 @@
     "langLabel": "Language"
   },
   "index": {
+    "chartTempo": "Tempo & key",
+    "chartStructure": "Structure",
+    "chartLoudness": "Loudness",
+    "chartInstruments": "Instruments",
     "eyebrow": "MusicAnalysis for iPhone",
     "title": "Decode the music.",
     "lead": "Tempo, key, and song structure.\nPick a track and look inside the sound.\nAnalysis and storage stay on this device.",

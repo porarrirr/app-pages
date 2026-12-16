@@ -9,6 +9,10 @@
     "langLabel": "भाषा"
   },
   "index": {
+    "chartTempo": "टेम्पो आणि की",
+    "chartStructure": "रचना",
+    "chartLoudness": "लाउडनेस",
+    "chartInstruments": "वाद्ये",
     "eyebrow": "iPhone साठी MusicAnalysis",
     "title": "संगीताचा आतील भाग उघडा.",
     "lead": "टेम्पो, टोनॅलिटी आणि गाण्याची रचना।\nएक ट्रॅक निवडा आणि आवाजाच्या आत झाकून पहा.\nविश्लेषण आणि साठवण याच डिव्हाइसवर राहतात.",

@@ -170,13 +170,19 @@
     root.dataset.lang = normalized;
     root.lang = normalized;
     root.dir = RTL_LOCALES.has(normalized) ? 'rtl' : 'ltr';
-    if (persist) localStorage.setItem(LANG_KEY, normalized);
+    if (persist) {
+      localStorage.setItem(LANG_KEY, normalized);
+      const url = new URL(location.href);
+      url.searchParams.set('lang', normalized);
+      history.replaceState(null, '', url);
+    }
 
     const [dict, en, ja] = await Promise.all([
       fetchDict(normalized),
       fetchDict('en-US'),
       fetchDict('ja'),
     ]);
+    if (currentLang !== normalized) return;
     enDict = en;
     jaDict = ja;
     if (normalized === 'en-US' && dict) enDict = dict;

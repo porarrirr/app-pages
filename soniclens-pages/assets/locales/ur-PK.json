@@ -9,6 +9,10 @@
     "langLabel": "زبان"
   },
   "index": {
+    "chartTempo": "ٹیمپو اور کی",
+    "chartStructure": "ساخت",
+    "chartLoudness": "لاؤڈنیس",
+    "chartInstruments": "آلات",
     "eyebrow": "iPhone کے لیے MusicAnalysis",
     "title": "موسیقی کو اندر سے دیکھیں۔",
     "lead": "ٹیمپو، ٹونلٹی اور گانے کا ڈھانچہ۔\nایک ٹریک منتخب کریں اور آواز کے اندر جھانکیں۔\nتجزیہ اور ذخیرہ اسی ڈیوائس پر رہتے ہیں۔",

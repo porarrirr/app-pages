@@ -5,167 +5,156 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>アプリ一覧</title>
   <meta name="description" content="音楽、音声、写真・動画、学習・AI、カメラ・3D、健康、暮らしのアプリを用途別に探せます。各アプリの紹介、サポート、プライバシー情報はこちらから。">
-  <style>
-    * { box-sizing: border-box; }
-    :root {
-      color-scheme: light dark;
-      --ink: #202628;
-      --muted: #586269;
-      --line: #e5e8ea;
-      --accent: #076c5b;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root { --ink: #f0f2f2; --muted: #b6bfc4; --line: #353c40; --accent: #77d6bf; }
-    }
-    body {
-      margin: auto;
-      max-width: 960px;
-      padding: clamp(28px, 5vw, 64px) 5vw;
-      color: var(--ink);
-      font: 16px/1.6 system-ui, sans-serif;
-    }
-    h1 { margin: 0 0 16px; font-size: 28px; }
-    nav { display: flex; flex-wrap: wrap; gap: 0 20px; margin-bottom: 12px; }
-    button {
-      padding: 10px 0;
-      background: transparent;
-      border: none;
-      border-bottom: 2px solid transparent;
-      color: var(--muted);
-      font: 500 14px/1.5 system-ui, sans-serif;
-      cursor: pointer;
-    }
-    button[aria-pressed=true] { border-color: currentColor; color: var(--accent); }
-    [hidden] { display: none; }
-    a {
-      display: grid;
-      grid-template-columns: 34% 1fr auto;
-      align-items: center;
-      gap: 16px;
-      color: inherit;
-      text-decoration: none;
-      padding: 18px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    h2 { margin: 0; font-size: 16px; font-weight: 600; }
-    p { margin: 0; font-size: 14px; color: var(--muted); }
-    a::after { content: "›"; color: var(--muted); font-size: 20px; }
-    a:hover h2, button:hover { color: var(--accent); }
-    @media (max-width: 480px) {
-      nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 8px; }
-    }
-    @media (max-width: 720px) {
-      a { grid-template-columns: 1fr auto; gap: 4px 12px; padding: 15px 0; }
-      a::after { grid-area: 1 / 2 / 3; }
-    }
-  </style>
+  <link rel="stylesheet" href="catalog.css">
+<link rel="alternate" hreflang="ja" title="日本語" href="./">
+<link rel="alternate" hreflang="en" title="English (US)" href="catalog/en/">
+<link rel="alternate" hreflang="en-GB" title="English (UK)" href="catalog/en-gb/">
+<link rel="alternate" hreflang="en-AU" title="English (Australia)" href="catalog/en-au/">
+<link rel="alternate" hreflang="en-CA" title="English (Canada)" href="catalog/en-ca/">
+<link rel="alternate" hreflang="ar" title="العربية" href="catalog/ar/">
+<link rel="alternate" hreflang="bn" title="বাংলা" href="catalog/bn/">
+<link rel="alternate" hreflang="ca" title="Català" href="catalog/ca/">
+<link rel="alternate" hreflang="cs" title="Čeština" href="catalog/cs/">
+<link rel="alternate" hreflang="da" title="Dansk" href="catalog/da/">
+<link rel="alternate" hreflang="de" title="Deutsch" href="catalog/de/">
+<link rel="alternate" hreflang="el" title="Ελληνικά" href="catalog/el/">
+<link rel="alternate" hreflang="es" title="Español (España)" href="catalog/es/">
+<link rel="alternate" hreflang="es-MX" title="Español (México)" href="catalog/es-mx/">
+<link rel="alternate" hreflang="fi" title="Suomi" href="catalog/fi/">
+<link rel="alternate" hreflang="fr" title="Français" href="catalog/fr/">
+<link rel="alternate" hreflang="fr-CA" title="Français (Canada)" href="catalog/fr-ca/">
+<link rel="alternate" hreflang="gu" title="ગુજરાતી" href="catalog/gu/">
+<link rel="alternate" hreflang="he" title="עברית" href="catalog/he/">
+<link rel="alternate" hreflang="hi" title="हिन्दी" href="catalog/hi/">
+<link rel="alternate" hreflang="hr" title="Hrvatski" href="catalog/hr/">
+<link rel="alternate" hreflang="hu" title="Magyar" href="catalog/hu/">
+<link rel="alternate" hreflang="id" title="Bahasa Indonesia" href="catalog/id/">
+<link rel="alternate" hreflang="it" title="Italiano" href="catalog/it/">
+<link rel="alternate" hreflang="kn" title="ಕನ್ನಡ" href="catalog/kn/">
+<link rel="alternate" hreflang="ko" title="한국어" href="catalog/ko/">
+<link rel="alternate" hreflang="ml" title="മലയാളം" href="catalog/ml/">
+<link rel="alternate" hreflang="mr" title="मराठी" href="catalog/mr/">
+<link rel="alternate" hreflang="ms" title="Bahasa Melayu" href="catalog/ms/">
+<link rel="alternate" hreflang="nl" title="Nederlands" href="catalog/nl/">
+<link rel="alternate" hreflang="nb" title="Norsk" href="catalog/nb/">
+<link rel="alternate" hreflang="or" title="ଓଡ଼ିଆ" href="catalog/or/">
+<link rel="alternate" hreflang="pa" title="ਪੰਜਾਬੀ" href="catalog/pa/">
+<link rel="alternate" hreflang="pl" title="Polski" href="catalog/pl/">
+<link rel="alternate" hreflang="pt-BR" title="Português (Brasil)" href="catalog/pt-br/">
+<link rel="alternate" hreflang="pt-PT" title="Português (Portugal)" href="catalog/pt-pt/">
+<link rel="alternate" hreflang="ro" title="Română" href="catalog/ro/">
+<link rel="alternate" hreflang="ru" title="Русский" href="catalog/ru/">
+<link rel="alternate" hreflang="sk" title="Slovenčina" href="catalog/sk/">
+<link rel="alternate" hreflang="sl" title="Slovenščina" href="catalog/sl/">
+<link rel="alternate" hreflang="sv" title="Svenska" href="catalog/sv/">
+<link rel="alternate" hreflang="ta" title="தமிழ்" href="catalog/ta/">
+<link rel="alternate" hreflang="te" title="తెలుగు" href="catalog/te/">
+<link rel="alternate" hreflang="th" title="ไทย" href="catalog/th/">
+<link rel="alternate" hreflang="tr" title="Türkçe" href="catalog/tr/">
+<link rel="alternate" hreflang="uk" title="Українська" href="catalog/uk/">
+<link rel="alternate" hreflang="ur" title="اردو" href="catalog/ur/">
+<link rel="alternate" hreflang="vi" title="Tiếng Việt" href="catalog/vi/">
+<link rel="alternate" hreflang="zh-Hans" title="简体中文" href="catalog/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" title="繁體中文" href="catalog/zh-hant/">
+<link rel="alternate" hreflang="ne" title="नेपाली" href="catalog/ne/">
+<link rel="alternate" hreflang="mai" title="मैथिली" href="catalog/mai/">
+<link rel="alternate" hreflang="ks" title="کٲشُر" href="catalog/ks/">
+<link rel="alternate" hreflang="x-default" href="./">
+<link rel="stylesheet" href="languages.css">
+<script defer src="languages.js"></script>
 </head>
 <body>
   <header>
-    <h1>アプリ一覧</h1>
+    <div class="heading"><h1>アプリ一覧</h1><select data-languages hidden aria-label="言語"></select></div>
     <nav aria-label="用途で絞り込む" hidden>
-      <button aria-pressed="true">すべて</button>
-      <button aria-pressed="false">音楽</button>
-      <button aria-pressed="false">音声</button>
-      <button aria-pressed="false">写真・動画</button>
-      <button aria-pressed="false">学習・AI</button>
-      <button aria-pressed="false">カメラ・3D</button>
-      <button aria-pressed="false">健康</button>
-      <button aria-pressed="false">暮らし</button>
+      <button data-category="all" aria-pressed="true">すべて</button>
+      <button data-category="music" aria-pressed="false">音楽</button>
+      <button data-category="audio" aria-pressed="false">音声</button>
+      <button data-category="photos" aria-pressed="false">写真・動画</button>
+      <button data-category="study" aria-pressed="false">学習・AI</button>
+      <button data-category="camera" aria-pressed="false">カメラ・3D</button>
+      <button data-category="health" aria-pressed="false">健康</button>
+      <button data-category="daily" aria-pressed="false">暮らし</button>
     </nav>
   </header>
   <main>
-    <a href="abc-studio/" data-category="音楽">
+    <a href="abc-studio/" data-category="music">
       <h2>ABC Studio</h2>
       <p>ABC記譜法とMusicXMLの楽譜に対応。</p>
     </a>
-    <a href="gaien/" data-category="学習・AI">
+    <a href="gaien/?lang=ja" data-category="study">
       <h2>StudyTrail</h2>
       <p>勉強時間と教材の進み具合を記録し、復習を管理。</p>
     </a>
-    <a href="facecover/" data-category="写真・動画">
+    <a href="facecover/" data-category="photos">
       <h2>追っかけモザイク</h2>
       <p>動画や写真で、選んだ人の顔にモザイクをかけられます。</p>
     </a>
-    <a href="video-compress/" data-category="写真・動画">
+    <a href="video-compress/ja/" data-category="photos">
       <h2>Video Compress（動画圧縮）</h2>
       <p>送信先のサイズ制限に合わせて動画を圧縮。</p>
     </a>
-    <a href="yamabikochat/" data-category="学習・AI">
+    <a href="yamabikochat/ja/" data-category="study">
       <h2>YamabikoChat</h2>
       <p>自分のAPIキーで複数のAIの回答を比較。</p>
     </a>
-    <a href="musiv-pages/" data-category="音楽">
+    <a href="musiv-pages/" data-category="music">
       <h2>Musiv</h2>
       <p>曲のリンクを普段の音楽サービスで開く。</p>
     </a>
-    <a href="offline-whisper-transcriber-ios/" data-category="音声">
+    <a href="offline-whisper-transcriber-ios/ja/" data-category="audio">
       <h2>Whisper: Offline Transcription</h2>
       <p>録音した会話や動画の音声を、端末内で文字に。</p>
     </a>
-    <a href="shashinseiri/" data-category="写真・動画">
+    <a href="shashinseiri/ja/" data-category="photos">
       <h2>写真整理（Photo Cleanup）</h2>
       <p>似た写真を並べて、残したい一枚を選ぶ。</p>
     </a>
-    <a href="onsei-pages/" data-category="音声">
+    <a href="onsei-pages/?lang=ja" data-category="audio">
       <h2>NagiVoice</h2>
       <p>テキストから読み上げ音声や会話を作成。</p>
     </a>
-    <a href="soniclens-pages/" data-category="音楽">
+    <a href="soniclens-pages/?lang=ja" data-category="music">
       <h2>MusicAnalysis</h2>
       <p>曲のテンポ、キー、構成を解析。</p>
     </a>
-    <a href="gifrivet/" data-category="写真・動画">
+    <a href="gifrivet/" data-category="photos">
       <h2>GifRivet</h2>
       <p>GIFアニメの作成、背景透過やファイルの圧縮。</p>
     </a>
-    <a href="voicewake/" data-category="音声">
+    <a href="voicewake/" data-category="audio">
       <h2>VoiceWake</h2>
       <p>楽曲の音源分離と会話のノイズ除去。</p>
     </a>
-    <a href="sumaho-hikaku/" data-category="カメラ・3D">
+    <a href="sumaho-hikaku/" data-category="camera">
       <h2>スマホセンサー比較</h2>
       <p>スマホカメラのセンサーや集光力を比較。</p>
     </a>
-    <a href="otonuki/" data-category="音声">
+    <a href="otonuki/?lang=ja" data-category="audio">
       <h2>OtoNuki（オトヌキ）</h2>
       <p>動画から音声を取り出し、編集・変換。</p>
     </a>
-    <a href="truemyface-web/" data-category="カメラ・3D">
+    <a href="truemyface-web/?lang=ja" data-category="camera">
       <h2>kaosuke</h2>
       <p>顔を3Dスキャンして、印象の変化をシミュレーション。</p>
     </a>
-    <a href="meshtoolkit/" data-category="カメラ・3D">
+    <a href="meshtoolkit/" data-category="camera">
       <h2>Mesh Toolkit</h2>
       <p>3Dモデル・点群・CADの検査、修復、一括変換。</p>
     </a>
-    <a href="sleepmonitor/" data-category="健康">
+    <a href="sleepmonitor/" data-category="health">
       <h2>SleepMonitor</h2>
       <p>夜間の録音と睡眠日誌で、眠りのリズムを振り返る。</p>
     </a>
-    <a href="ikudoki/" data-category="健康">
+    <a href="ikudoki/" data-category="health">
       <h2>いくどき</h2>
       <p>毎日の歩数に合わせて、うさぎの庭を育てる。</p>
     </a>
-    <a href="tvrimo/" data-category="暮らし">
+    <a href="tvrimo/" data-category="daily">
       <h2>TVリモ</h2>
       <p>iPhoneからWi-Fiでテレビを操作。音量調整、文字入力、お気に入りに対応。</p>
     </a>
   </main>
-  <script>
-    const filters = document.querySelectorAll("nav button");
-    const cards = document.querySelectorAll("main a");
-    for (const filter of filters) {
-      filter.addEventListener("click", () => {
-        for (const button of filters) {
-          button.setAttribute("aria-pressed", button === filter);
-        }
-        for (const card of cards) {
-          card.hidden = filter !== filters[0] && card.dataset.category !== filter.textContent;
-        }
-      });
-    }
-    document.querySelector("nav").hidden = false;
-  </script>
+  <script src="catalog.js"></script>
 </body>
 </html>

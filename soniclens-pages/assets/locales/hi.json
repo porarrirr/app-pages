@@ -9,6 +9,10 @@
     "langLabel": "भाषा"
   },
   "index": {
+    "chartTempo": "टेम्पो और की",
+    "chartStructure": "संरचना",
+    "chartLoudness": "लाउडनेस",
+    "chartInstruments": "इंस्ट्रूमेंट",
     "eyebrow": "iPhone के लिए MusicAnalysis",
     "title": "संगीत को अंदर से देखें।",
     "lead": "टेम्पो, टोनलिटी और गीत की संरचना।\nएक ट्रैक चुनें और आवाज़ के अंदर झाँकें।\nविश्लेषण और स्टोरेज इसी डिवाइस पर रहते हैं।",

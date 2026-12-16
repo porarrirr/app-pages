@@ -9,6 +9,10 @@
     "langLabel": "Langue"
   },
   "index": {
+    "chartTempo": "Tempo et tonalité",
+    "chartStructure": "Struct.",
+    "chartLoudness": "Sonie",
+    "chartInstruments": "Instr.",
     "eyebrow": "MusicAnalysis pour iPhone",
     "title": "Décodez la musique.",
     "lead": "Tempo, tonalité et structure de la chanson.\nChoisissez un morceau et regardez dans le son.\nL'analyse et le stockage restent sur cet appareil.",

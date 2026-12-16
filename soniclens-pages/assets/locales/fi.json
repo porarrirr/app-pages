@@ -9,6 +9,10 @@
     "langLabel": "Kieli"
   },
   "index": {
+    "chartTempo": "Tempo ja sävellaji",
+    "chartStructure": "Rakenne",
+    "chartLoudness": "Äänenvoimakkuus",
+    "chartInstruments": "Soittimet",
     "eyebrow": "MusicAnalysis iPhonelle",
     "title": "Tulkkaa musiikki.",
     "lead": "Tempo, sävellaji ja kappaleen rakenne.\nValitse kappale ja katso äänen sisään.\nAnalyysi ja tallennus pysyvät tällä laitteella.",

@@ -9,6 +9,10 @@
     "langLabel": "Язык"
   },
   "index": {
+    "chartTempo": "Темп и тональность",
+    "chartStructure": "Структура",
+    "chartLoudness": "Громкость",
+    "chartInstruments": "Инстр.",
     "eyebrow": "MusicAnalysis для iPhone",
     "title": "Раскройте музыку.",
     "lead": "Темп, тональность и структура песни.\nВыберите трек и загляните внутрь звука.\nАнализ и хранение остаются на этом устройстве.",

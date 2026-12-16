@@ -9,6 +9,10 @@
     "langLabel": "Limbă"
   },
   "index": {
+    "chartTempo": "Tempo și tonalitate",
+    "chartStructure": "Structură",
+    "chartLoudness": "Intensitate",
+    "chartInstruments": "Instrumente",
     "eyebrow": "MusicAnalysis pentru iPhone",
     "title": "Descifrați muzica.",
     "lead": "Tempo, tonalitate și structura piesei.\nAlegeți o piesă și priviți în interiorul sunetului.\nAnaliza și stocarea rămân pe acest dispozitiv.",

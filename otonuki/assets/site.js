@@ -51,7 +51,7 @@ async function localize() {
   }
   for (const code of locales) {
     const names = new Intl.DisplayNames([code], { type: 'language' });
-    const option = new Option(names.of(code), code);
+    const option = new Option(code === 'or' ? 'ଓଡ଼ିଆ' : names.of(code), code);
     option.lang = code;
     picker.add(option);
   }

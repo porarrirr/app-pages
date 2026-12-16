@@ -9,6 +9,10 @@
     "langLabel": "言語"
   },
   "index": {
+    "chartTempo": "BPM・キー",
+    "chartStructure": "曲の構成",
+    "chartLoudness": "ラウドネス",
+    "chartInstruments": "楽器の出現",
     "eyebrow": "MusicAnalysis for iPhone",
     "title": "音楽を、読み解く。",
     "lead": "テンポ、キー、曲の構成。\n気になる曲を選んで、音の中身を見てみよう。\n解析と保存はこの端末内で行います。",

@@ -9,6 +9,10 @@
     "langLabel": "ภาษา"
   },
   "index": {
+    "chartTempo": "เทมโปและคีย์",
+    "chartStructure": "โครงสร้าง",
+    "chartLoudness": "ความดัง",
+    "chartInstruments": "เครื่องดนตรี",
     "eyebrow": "MusicAnalysis สำหรับ iPhone",
     "title": "ถอดรหัสดนตรี",
     "lead": "จังหวะ คีย์ และโครงสร้างเพลง\nเลือกแทร็กแล้วมองเข้าไปในเสียง\nการวิเคราะห์และการจัดเก็บอยู่บนอุปกรณ์นี้",

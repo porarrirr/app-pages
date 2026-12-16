@@ -9,6 +9,10 @@
     "langLabel": "Bahasa"
   },
   "index": {
+    "chartTempo": "Tempo & kunci",
+    "chartStructure": "Struktur",
+    "chartLoudness": "Kenyaringan",
+    "chartInstruments": "Instrumen",
     "eyebrow": "MusicAnalysis untuk iPhone",
     "title": "Lihat lebih dalam ke musik.",
     "lead": "Tempo, nada dasar, dan struktur lagu.\nPilih trek dan intip ke dalam suara.\nAnalisis dan penyimpanan tetap di perangkat ini.",

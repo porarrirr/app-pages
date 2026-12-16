@@ -9,6 +9,10 @@
     "langLabel": "Ngôn ngữ"
   },
   "index": {
+    "chartTempo": "Tempo & giọng",
+    "chartStructure": "Cấu trúc",
+    "chartLoudness": "Độ lớn",
+    "chartInstruments": "Nhạc cụ",
     "eyebrow": "MusicAnalysis cho iPhone",
     "title": "Nhìn thấu âm nhạc.",
     "lead": "Tempo, tông và cấu trúc bài hát.\nChọn một bản nhạc và nhìn vào bên trong âm thanh.\nPhân tích và lưu trữ ở lại trên thiết bị này.",

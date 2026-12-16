@@ -130,7 +130,8 @@ GifRivet provides a unified Metal-backed CoreImage + CoreGraphics/CoreText rende
   - `Compress GIF to Target Size` (headless real-encode optimization to target KB)
   - `Open GifRivet Tool` (deep-link into Batch Studio, Camera Capture, or Screen Recording)
 - **Local Data Safety**: Atomic JSON project manifests, crash-recovery autosave journals, Trash with Restore, `.gifrivet` shareable project packages, Full Local ZIP Backup & Restore, Storage Breakdown & Cache Cleaner, and coalesced Undo/Redo history.
-- **16 UI Languages**: Japanese (`ja`), English (`en`), Korean (`ko`), Simplified Chinese (`zh-Hans`), Traditional Chinese (`zh-Hant`), German (`de`), French (`fr`), Spanish (`es`), Italian (`it`), Portuguese Brazil (`pt-BR`), Russian (`ru`), Arabic (`ar`, full RTL), Hindi (`hi`), Thai (`th`), Vietnamese (`vi`), Indonesian (`id`).
+- The interface supports 50 languages and regions, including right-to-left layouts for Arabic, Hebrew and Urdu.
+  `ar`, `bn`, `ca`, `cs`, `da`, `de`, `el`, `en`, `en-AU`, `en-CA`, `en-GB`, `es`, `es-MX`, `fi`, `fr`, `fr-CA`, `gu`, `he`, `hi`, `hr`, `hu`, `id`, `it`, `ja`, `kn`, `ko`, `ml`, `mr`, `ms`, `nb`, `nl`, `or`, `pa`, `pl`, `pt-BR`, `pt-PT`, `ro`, `ru`, `sk`, `sl`, `sv`, `ta`, `te`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-Hans`, `zh-Hant`.
 - **Accessibility**: Full Light & Dark Mode, VoiceOver accessibility labels, Dynamic Type scaling, Reduce Motion support, and icon+text status indicators (never color alone).
 
 ---

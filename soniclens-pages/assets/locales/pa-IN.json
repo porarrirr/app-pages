@@ -9,6 +9,10 @@
     "langLabel": "ਭਾਸ਼ਾ"
   },
   "index": {
+    "chartTempo": "ਟੈਂਪੋ ਤੇ ਕੀ",
+    "chartStructure": "ਬਣਤਰ",
+    "chartLoudness": "ਲਾਊਡਨੈਸ",
+    "chartInstruments": "ਵਾਜ਼ੇ",
     "eyebrow": "iPhone ਲਈ MusicAnalysis",
     "title": "ਸੰਗੀਤ ਨੂੰ ਅੰਦਰੋਂ ਦੇਖੋ।",
     "lead": "ਟੈਮਪੋ, ਟੋਨੈਲਿਟੀ ਅਤੇ ਗਾਣੇ ਦੀ ਬਣਤਰ।\nਇੱਕ ਟ੍ਰੈਕ ਚੁਣੋ ਅਤੇ ਆਵਾਜ਼ ਅੰਦਰ ਝਾਂਕੋ।\nਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ ਸਟੋਰੇਜ ਇਸੇ ਡਿਵਾਈਸ 'ਤੇ ਰਹਿੰਦੇ ਹਨ।",

@@ -9,6 +9,10 @@
     "langLabel": "Dil"
   },
   "index": {
+    "chartTempo": "Tempo ve ton",
+    "chartStructure": "Yapı",
+    "chartLoudness": "Ses yüksekliği",
+    "chartInstruments": "Çalgılar",
     "eyebrow": "iPhone için MusicAnalysis",
     "title": "Müziği çözün.",
     "lead": "Tempo, tonalite ve şarkı yapısı.\nBir parça seçin ve sesin içine bakın.\nAnaliz ve depolama bu cihazda kalır.",

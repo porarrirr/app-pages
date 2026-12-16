@@ -9,6 +9,10 @@
     "langLabel": "اللغة"
   },
   "index": {
+    "chartTempo": "الإيقاع والسلم",
+    "chartStructure": "البنية",
+    "chartLoudness": "مستوى الصوت",
+    "chartInstruments": "الآلات",
     "eyebrow": "MusicAnalysis لـ iPhone",
     "title": "اكتشف الموسيقى من الداخل.",
     "lead": "الإيقاع والمقام وبنية الأغنية.\nاختر مقطعاً وانظر داخل الصوت.\nيبقى التحليل والتخزين على هذا الجهاز.",

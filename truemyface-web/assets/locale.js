@@ -67,10 +67,12 @@
     }
 
     function localeText(key, locale) {
-        var node = strings;
-        key.split(".").forEach(function (part) {
-            node = node && node[part];
-        });
+        // Shared labels use literal keys like "nav.home", while pages are nested.
+        var node = key.startsWith("shared.")
+            ? strings.shared[key.slice("shared.".length)]
+            : key.split(".").reduce(function (value, part) {
+                return value && value[part];
+            }, strings);
         if (!node) return null;
         return node[locale] || node[DEFAULT_LOCALE] || null;
     }

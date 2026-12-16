@@ -9,6 +9,10 @@
     "langLabel": "Nyelv"
   },
   "index": {
+    "chartTempo": "Tempó és hangnem",
+    "chartStructure": "Szerkezet",
+    "chartLoudness": "Hangerejesség",
+    "chartInstruments": "Hangszerek",
     "eyebrow": "MusicAnalysis iPhone-ra",
     "title": "Fejtse meg a zenét.",
     "lead": "Tempo, hangnem és dalstruktúra.\nVálasszon egy számot, és nézzen be a hangba.\nAz elemzés és a tárolás ezen az eszközön marad.",

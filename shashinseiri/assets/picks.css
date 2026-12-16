@@ -24,3 +24,8 @@
 .picks span::before { content: "○ "; color: #b63222; }
 .picks button[aria-pressed=true] span { background: #ac281b; color: #fff; }
 .picks button[aria-pressed=true] span::before { content: "× "; color: inherit; }
+
+/* Keep the language menu above the interactive photo comparison on phones. */
+@media (max-width: 767px) {
+  body > header { position: relative; }
+}

@@ -9,6 +9,10 @@
     "langLabel": "語言"
   },
   "index": {
+    "chartTempo": "速度與調性",
+    "chartStructure": "結構",
+    "chartLoudness": "響度",
+    "chartInstruments": "樂器",
     "eyebrow": "MusicAnalysis for iPhone",
     "title": "解讀音樂。",
     "lead": "速度、調性與歌曲結構。\n選一首曲目，深入音訊內部。\n分析與儲存都留在這台裝置上。",

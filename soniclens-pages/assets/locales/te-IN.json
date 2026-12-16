@@ -9,6 +9,10 @@
     "langLabel": "భాష"
   },
   "index": {
+    "chartTempo": "టెంపో మరియు కీ",
+    "chartStructure": "నిర్మాణం",
+    "chartLoudness": "ధ్వని స్థాయి",
+    "chartInstruments": "వాయిద్యాలు",
     "eyebrow": "iPhone కోసం MusicAnalysis",
     "title": "సంగీతాన్ని లోతుగా తెలుసుకోండి.",
     "lead": "టెంపో, కీ మరియు పాట నిర్మాణం.\nఒక ట్రాక్ ఎంచుకుని ధ్వని లోపల చూడండి.\nవిశ్లేషణ మరియు నిల్వ ఈ పరికరంలోనే ఉంటాయి.",
