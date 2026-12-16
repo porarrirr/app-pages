@@ -99,16 +99,20 @@
         If you opt in, the iPhone aggregates TV platform, major iOS version, TV Rimo version and build, counts
         by discovery, connection, reconnection and control category, feature availability, failure stages and
         error categories (including Wi-Fi unavailability and discovery permission errors), and response time
-        ranges. It uploads these counts during use or when you leave the app. Diagnostics exclude TV names,
-        user and device identifiers, credentials, typed text, channel numbers, TV app names, IDs and lists,
-        viewing history, the order or exact times of actions, and raw network messages.
+        ranges. It uploads these counts during use or when you leave the app. Diagnostic counts exclude TV
+        names, user and device identifiers, credentials, typed text, channel numbers, TV app names, IDs and
+        lists, viewing history, the order or exact times of actions, and raw network messages.
       </p>
       <h2>Where data goes and how long it stays</h2>
       <p>
-        We use Cloudflare Workers and D1 to receive and store statistics. Cloudflare processes your source IP
-        address to deliver requests. The developer does not store IP addresses in diagnostic statistics. We
-        store only daily totals and automatically remove them after 180 days. Recovery backups may retain
-        deleted data for up to 30 more days.
+        If you opt in, we use Apple App Attest to prevent fraudulent submissions. Cloudflare verifies an
+        app-specific key ID and attestation, public key information and signatures. The iPhone stores the key
+        ID and verification information in its Keychain. To prevent replays, Cloudflare Workers and Durable
+        Objects retain one-time challenge fingerprints, a derived key reference and a signature counter for
+        about six minutes after the last request under normal conditions. Cloudflare processes the source IP
+        address to deliver requests. Neither verification data nor IP addresses are stored in diagnostic
+        statistics. D1 stores only daily totals, automatically removed after 180 days. Recovery backups may
+        retain deleted data for up to 30 more days.
       </p>
       <h2>Stopping sharing</h2>
       <p>
