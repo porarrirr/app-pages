@@ -32,10 +32,19 @@ document.addEventListener("keydown", (event) => {
 const preview = document.querySelector(".preview");
 const choices = document.querySelectorAll("[data-shot]");
 for (const option of choices) {
-  option.addEventListener("toggle", () => {
+  option.addEventListener("toggle", async () => {
     if (!option.open) return;
     for (const other of choices) if (other !== option) other.open = false;
-    preview.dataset.current = option.dataset.shot;
+    const name = option.dataset.shot;
+    if (preview.dataset.current === name) return;
+    // Keep the previous screen visible until the next image is decoded.
+    const next = preview.querySelector("img." + name);
+    try {
+      await next.decode();
+    } catch {
+      // If the request failed, the image's alt text describes this feature.
+    }
+    if (option.open) preview.dataset.current = name;
   });
 }
 function revealTV() {
@@ -56,7 +65,6 @@ if (preview) {
   const items = [...choices];
   function select(i) {
     items[i].open = true;
-    preview.dataset.current = items[i].dataset.shot;
     keys.forEach((key, j) => key.setAttribute("aria-pressed", String(i === j)));
   }
   function sync() {
