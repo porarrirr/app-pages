@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Análisis en el dispositivo",
-    "footerApple": "Apple y App Store son marcas de Apple Inc. MusicAnalysis se ofrece desde un desarrollador independiente y no está afiliada a Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Actualizado el {updated}",
+    "footerApple": "Apple y App Store son marcas de Apple Inc. SonicLens se ofrece desde un desarrollador independiente y no está afiliada a Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Actualizado el {updated}",
     "footerHome": "Inicio",
     "footerSupport": "Soporte",
     "footerPrivacy": "Privacidad",
-    "langLabel": "Idioma"
+    "langLabel": "Idioma",
+    "results": "Resultados del análisis"
   },
   "index": {
-    "chartTempo": "Tempo y tonalidad",
-    "chartStructure": "Estructura",
-    "chartLoudness": "Sonor.",
-    "chartInstruments": "Instr.",
-    "eyebrow": "MusicAnalysis para iPhone",
     "title": "Descifra la música.",
-    "lead": "Tempo, tonalidad y estructura.\nElige una canción y mira dentro del sonido.\nAnálisis y guardado solo en este dispositivo.",
+    "lead": "Tempo, tonalidad y estructura.\nElige una canción y mira dentro del sonido.",
     "storeLabel": "Descargar en App Store",
-    "linksTitle": "Soporte y privacidad",
-    "linksBody": "Consulta la guía de uso, las preguntas frecuentes y el tratamiento de datos. Cambia el idioma con los botones superiores.",
     "supHint": "FAQ y contacto",
     "supLabel": "Soporte",
     "privHint": "Tratamiento de datos",
     "privLabel": "Política de privacidad",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — análisis musical en el dispositivo para iPhone. Tempo, tonalidad, estructura e instrumentos."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, tonalidad y estructura. Elige una canción y mira dentro del sonido.",
+    "formats": "Desde Archivos · Varias canciones",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "seek_back": "Retroceder 10 segundos",
+    "seek_forward": "Avanzar 10 segundos",
+    "playback_position": "Posición de reproducción",
+    "structure": "Estructura de la canción",
+    "structureHint": "Elige una posición y compara secciones cercanas",
+    "rhythm": "Pulsos y compases",
+    "rhythmHint": "Posiciones detectadas. Toca un tiempo para saltar.",
+    "key": "Cambios de tonalidad",
+    "keyHint": "Tonalidades detectadas y su punto de inicio",
+    "loudness": "Sonoridad en el tiempo",
+    "loudnessHint": "Sonoridad · LUFS",
+    "instruments": "Actividad de instrumentos",
+    "instrumentsHint": "Puntuaciones de actividad e intervalos detectados. Mantén pulsado el gráfico para ver los valores.",
+    "pace": "Densidad de notas",
+    "paceHint": "Eventos de audio / min · Distinto del tempo",
+    "close": "Cerrar"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Política de privacidad",
+    "pageTitle": "SonicLens — Política de privacidad",
     "eyebrow": "Política de privacidad",
     "title": "Tu música se queda en el teléfono.",
-    "lead": "MusicAnalysis no tiene cuenta ni envía audio a servidores.\nEl análisis se hace íntegramente en tu iPhone.",
+    "lead": "SonicLens no tiene cuenta ni envía audio a servidores.\nEl análisis se hace íntegramente en tu iPhone.",
     "navSupportHint": "Si necesitas ayuda",
     "navSupport": "Soporte",
     "navSumHint": "Puntos clave",
@@ -39,12 +52,12 @@
     "navContact": "Contacto",
     "metaTitle": "Datos básicos",
     "metaAppK": "App",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Entrada en vigor",
     "metaUpdatedK": "Última actualización",
     "metaOwnerK": "Responsable",
-    "metaOwnerV": "El desarrollador de MusicAnalysis (independiente)",
+    "metaOwnerV": "El desarrollador de SonicLens (independiente)",
     "shortSummary": "No recopilamos información personal a través de la app. El análisis es local. No hay subida de audio, resultados ni historial a nuestros servidores. No incluimos SDK de analítica, publicidad ni seguimiento.",
     "toc1": "1. Ámbito",
     "toc2": "2. Datos que recopilamos",
@@ -61,7 +74,7 @@
     "toc13": "13. Ley aplicable",
     "toc14": "Contacto",
     "s1Title": "1. Ámbito de esta política",
-    "s1p1": "Esta política explica cómo el desarrollador («nosotros») trata la información cuando usas la app iOS MusicAnalysis («la App»).",
+    "s1p1": "Esta política explica cómo el desarrollador («nosotros») trata la información cuando usas la app iOS SonicLens («la App»).",
     "s1p2": "La App analiza archivos de audio que tú eliges, en el dispositivo: tempo, tonalidad, estructura, instrumentos, sonie y medidas relacionadas. El cálculo y el guardado de resultados permanecen en el dispositivo.",
     "s1p3": "Esta política se aplica solo a la App. No cubre archivos que exportes a otros servicios, copias de seguridad (p. ej. iCloud) que controles, ni los servicios de App Store de Apple.",
     "s2Title": "2. Información que recopilamos",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Escribir por correo",
     "cSupportLink": "Página de soporte",
     "cNote": "Las respuestas son un esfuerzo razonable, sin plazo garantizado. No ofrecemos hoy un DPA personalizado ni cuestionarios de seguridad a medida.",
-    "mailSubject": "[MusicAnalysis] Privacy",
-    "metaDesc": "Política de privacidad de MusicAnalysis — análisis en el dispositivo. Sin cuentas, sin subidas, sin seguimiento."
+    "mailSubject": "[SonicLens] Privacy",
+    "metaDesc": "Política de privacidad de SonicLens — análisis en el dispositivo. Sin cuentas, sin subidas, sin seguimiento."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Soporte",
+    "pageTitle": "SonicLens — Soporte",
     "eyebrow": "Soporte",
     "title": "¿Necesitas ayuda?",
-    "lead": "MusicAnalysis analiza archivos de audio directamente en tu iPhone.\nTu música y los datos de análisis no salen del dispositivo.",
+    "lead": "SonicLens analiza archivos de audio directamente en tu iPhone.\nTu música y los datos de análisis no salen del dispositivo.",
     "navFaqHint": "Preguntas frecuentes",
     "navFaq": "FAQ",
     "navHowHint": "Primeros pasos",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Escribir por correo",
     "contactPrivacyLink": "Política de privacidad",
     "contactNote": "Solemos responder en unos días, pero no hay garantía de respuesta. No adjuntes datos personales ni archivos de audio originales.",
-    "mailSubject": "[MusicAnalysis] Soporte",
+    "mailSubject": "[SonicLens] Soporte",
     "faq": [
       {
         "q": "El análisis se queda bloqueado o no termina",
@@ -196,6 +209,6 @@
         "a": "Revisa el correo no deseado. Las respuestas son un esfuerzo razonable, sin garantía de plazo."
       }
     ],
-    "metaDesc": "Soporte de MusicAnalysis — FAQ, solución de problemas y contacto. Análisis musical en el dispositivo para iPhone."
+    "metaDesc": "Soporte de SonicLens — FAQ, solución de problemas y contacto. Análisis musical en el dispositivo para iPhone."
   }
 }

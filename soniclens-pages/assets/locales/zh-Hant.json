@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "裝置端分析",
-    "footerApple": "Apple 與 App Store 為 Apple Inc. 的商標。MusicAnalysis 由獨立開發者提供，與 Apple Inc. 無關。",
-    "footerCopy": "© {year} MusicAnalysis · 最後更新 {updated}",
+    "footerApple": "Apple 與 App Store 為 Apple Inc. 的商標。SonicLens 由獨立開發者提供，與 Apple Inc. 無關。",
+    "footerCopy": "© {year} SonicLens · 最後更新 {updated}",
     "footerHome": "首頁",
     "footerSupport": "支援",
     "footerPrivacy": "隱私權",
-    "langLabel": "語言"
+    "langLabel": "語言",
+    "results": "分析結果"
   },
   "index": {
-    "chartTempo": "速度與調性",
-    "chartStructure": "結構",
-    "chartLoudness": "響度",
-    "chartInstruments": "樂器",
-    "eyebrow": "MusicAnalysis for iPhone",
     "title": "解讀音樂。",
-    "lead": "速度、調性與歌曲結構。\n選一首曲目，深入音訊內部。\n分析與儲存都留在這台裝置上。",
+    "lead": "速度、調性、歌曲結構。\n選一首歌，看看聲音的內部。",
     "storeLabel": "從 App Store 下載",
-    "linksTitle": "支援與隱私",
-    "linksBody": "找到使用技巧、常見問題，以及我們如何處理您的資料。可從上方選單切換語言。",
     "supHint": "FAQ 與聯絡",
     "supLabel": "支援",
     "privHint": "資料處理",
     "privLabel": "隱私權政策",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — iPhone 裝置端音樂分析。速度、調性、結構、樂器。"
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — 速度、調性、歌曲結構。 選一首歌，看看聲音的內部。",
+    "formats": "從檔案選擇 · 支援多首",
+    "play": "播放",
+    "pause": "暫停",
+    "seek_back": "後退 10 秒",
+    "seek_forward": "前進 10 秒",
+    "playback_position": "播放位置",
+    "structure": "歌曲結構",
+    "structureHint": "選擇位置，比較前後片段",
+    "rhythm": "節拍與小節",
+    "rhythmHint": "偵測到的節拍和小節位置。點按時間以跳轉。",
+    "key": "調性變化",
+    "keyHint": "偵測到的調性及其開始位置",
+    "loudness": "響度變化",
+    "loudnessHint": "響度 · LUFS",
+    "instruments": "樂器出現",
+    "instrumentsHint": "活動分數變化與偵測區間。長按圖表檢視數值。",
+    "pace": "音符密度",
+    "paceHint": "音訊事件數 / 分鐘 · 與速度不同",
+    "close": "關閉"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — 隱私權政策",
+    "pageTitle": "SonicLens — 隱私權政策",
     "eyebrow": "隱私權政策",
     "title": "你的音樂留在手機裡。",
-    "lead": "MusicAnalysis 沒有帳戶，也不會上傳音訊檔。\n分析完全在你的 iPhone 上進行。",
+    "lead": "SonicLens 沒有帳戶，也不會上傳音訊檔。\n分析完全在你的 iPhone 上進行。",
     "navSupportHint": "需要協助時",
     "navSupport": "支援",
     "navSumHint": "重點摘要",
@@ -39,12 +52,12 @@
     "navContact": "聯絡方式",
     "metaTitle": "基本資訊",
     "metaAppK": "應用程式",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "生效日期",
     "metaUpdatedK": "最後更新",
     "metaOwnerK": "資料處理負責人",
-    "metaOwnerV": "MusicAnalysis 開發者（獨立）",
+    "metaOwnerV": "SonicLens 開發者（獨立）",
     "shortSummary": "我們不會透過應用程式收集個人資料。分析在裝置上進行。音訊、結果或紀錄不會上傳到我們的伺服器。我們不使用分析、廣告或追蹤 SDK。",
     "toc1": "1. 適用範圍",
     "toc2": "2. 我們收集的資訊",
@@ -61,7 +74,7 @@
     "toc13": "13. 適用法律",
     "toc14": "聯絡方式",
     "s1Title": "1. 本政策的適用範圍",
-    "s1p1": "本隱私權政策說明開發者（「我們」）在您使用 MusicAnalysis iOS 應用程式（「本應用程式」）時如何處理資訊。",
+    "s1p1": "本隱私權政策說明開發者（「我們」）在您使用 SonicLens iOS 應用程式（「本應用程式」）時如何處理資訊。",
     "s1p2": "本應用程式在裝置上分析您選擇的音樂檔案——速度、調性、結構、樂器、響度及相關測量。計算與結果儲存都留在裝置上。",
     "s1p3": "本政策僅適用於本應用程式。不涵蓋您匯出到其他地方的檔案、由您自行管理的備份（例如 iCloud），或 Apple 的 App Store 服務。",
     "s2Title": "2. 我們收集的資訊",
@@ -120,14 +133,14 @@
     "cEmailLabel": "寄信給我們",
     "cSupportLink": "支援頁面",
     "cNote": "回覆盡力提供，回覆時間不予保證。目前我們不提供獨立的資料處理協議（DPA）或客製化安全問卷流程。",
-    "mailSubject": "[MusicAnalysis] 隱私",
-    "metaDesc": "MusicAnalysis 隱私權政策 — 裝置端音樂分析。無帳戶、無上傳、無追蹤。"
+    "mailSubject": "[SonicLens] 隱私",
+    "metaDesc": "SonicLens 隱私權政策 — 裝置端音樂分析。無帳戶、無上傳、無追蹤。"
   },
   "support": {
-    "pageTitle": "MusicAnalysis — 支援",
+    "pageTitle": "SonicLens — 支援",
     "eyebrow": "支援",
     "title": "需要協助嗎？",
-    "lead": "MusicAnalysis 直接在你的 iPhone 上分析音樂檔案。\n音訊與分析資料不會離開裝置。",
+    "lead": "SonicLens 直接在你的 iPhone 上分析音樂檔案。\n音訊與分析資料不會離開裝置。",
     "navFaqHint": "常見問題",
     "navFaq": "FAQ",
     "navHowHint": "開始使用",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "寄信至支援",
     "contactPrivacyLink": "隱私權政策",
     "contactNote": "我們通常在幾天內回覆，但不保證一定回覆。請勿附上個人資料或原始音訊檔。",
-    "mailSubject": "[MusicAnalysis] 支援",
+    "mailSubject": "[SonicLens] 支援",
     "faq": [
       {
         "q": "分析卡住或永遠不完成",
@@ -196,6 +209,6 @@
         "a": "請檢查垃圾郵件資料夾。我們盡力回覆，但回覆時間不予保證。"
       }
     ],
-    "metaDesc": "MusicAnalysis 支援 — FAQ、疑難排解與聯絡。iPhone 裝置端音樂分析。"
+    "metaDesc": "SonicLens 支援 — FAQ、疑難排解與聯絡。iPhone 裝置端音樂分析。"
   }
 }

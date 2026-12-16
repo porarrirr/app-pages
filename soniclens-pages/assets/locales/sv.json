@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Analys på enheten",
-    "footerApple": "Apple och App Store är varumärken som tillhör Apple Inc. MusicAnalysis tillhandahålls av en oberoende utvecklare och är inte kopplad till Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Senast uppdaterad {updated}",
+    "footerApple": "Apple och App Store är varumärken som tillhör Apple Inc. SonicLens tillhandahålls av en oberoende utvecklare och är inte kopplad till Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Senast uppdaterad {updated}",
     "footerHome": "Hem",
     "footerSupport": "Support",
     "footerPrivacy": "Integritet",
-    "langLabel": "Språk"
+    "langLabel": "Språk",
+    "results": "Analysresultat"
   },
   "index": {
-    "chartTempo": "Tempo och tonart",
-    "chartStructure": "Struktur",
-    "chartLoudness": "Ljudstyrka",
-    "chartInstruments": "Instrument",
-    "eyebrow": "MusicAnalysis för iPhone",
     "title": "Avslöja musiken.",
-    "lead": "Tempo, tonart och låtstruktur.\nVälj ett spår och titta in i ljudet.\nAnalys och lagring stannar på den här enheten.",
+    "lead": "Tempo, tonart och låtstruktur.\nVälj ett spår och utforska ljudet.",
     "storeLabel": "Hämta i App Store",
-    "linksTitle": "Support & integritet",
-    "linksBody": "Hitta användartips, vanliga frågor och information om hur dina data hanteras. Byt språk i menyn ovan.",
     "supHint": "FAQ & kontakt",
     "supLabel": "Support",
     "privHint": "Hantering av data",
     "privLabel": "Integritetspolicy",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — musikanalys på enheten för iPhone. Tempo, tonart, struktur, instrument."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, tonart och låtstruktur. Välj ett spår och utforska ljudet.",
+    "formats": "Från Filer · Flera spår",
+    "play": "Spela upp",
+    "pause": "Pausa",
+    "seek_back": "Spola tillbaka 10 sekunder",
+    "seek_forward": "Spola fram 10 sekunder",
+    "playback_position": "Uppspelningsposition",
+    "structure": "Låtstruktur",
+    "structureHint": "Välj en position och jämför närliggande avsnitt",
+    "rhythm": "Slag och takter",
+    "rhythmHint": "Upptäckta slag- och taktpositioner. Tryck på en tidpunkt för att hoppa dit.",
+    "key": "Tonartsbyten",
+    "keyHint": "Upptäckta tonarter och var de börjar",
+    "loudness": "Ljudstyrka över tid",
+    "loudnessHint": "Ljudstyrka · LUFS",
+    "instruments": "Instrumentaktivitet",
+    "instrumentsHint": "Aktivitetspoäng och upptäckta intervall. Tryck och håll inne diagrammet för att inspektera värden.",
+    "pace": "Nottäthet",
+    "paceHint": "Ljudhändelser / min · Annorlunda än tempo",
+    "close": "Stäng"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Integritetspolicy",
+    "pageTitle": "SonicLens — Integritetspolicy",
     "eyebrow": "Integritetspolicy",
     "title": "Din musik stannar i din telefon.",
-    "lead": "MusicAnalysis har inget konto och laddar inte upp ljudfiler.\nAnalysen sker helt på din iPhone.",
+    "lead": "SonicLens har inget konto och laddar inte upp ljudfiler.\nAnalysen sker helt på din iPhone.",
     "navSupportHint": "Om du behöver hjälp",
     "navSupport": "Support",
     "navSumHint": "Viktiga punkter",
@@ -39,12 +52,12 @@
     "navContact": "Kontakt",
     "metaTitle": "Grundläggande information",
     "metaAppK": "App",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Gäller från",
     "metaUpdatedK": "Senast uppdaterad",
     "metaOwnerK": "Personuppgiftsansvarig",
-    "metaOwnerV": "MusicAnalysis-utvecklaren (oberoende)",
+    "metaOwnerV": "SonicLens-utvecklaren (oberoende)",
     "shortSummary": "Vi samlar inte in personuppgifter via appen. Analysen sker på enheten. Det finns ingen uppladdning av ljud, resultat eller historik till våra servrar. Vi använder inga analys-, annons- eller spårnings-SDK:er.",
     "toc1": "1. Omfattning",
     "toc2": "2. Uppgifter vi samlar in",
@@ -61,7 +74,7 @@
     "toc13": "13. Tillämplig lag",
     "toc14": "Kontakt",
     "s1Title": "1. Denna policys omfattning",
-    "s1p1": "Denna integritetspolicy förklarar hur utvecklaren („vi”) hanterar information när du använder iOS-appen MusicAnalysis („appen”).",
+    "s1p1": "Denna integritetspolicy förklarar hur utvecklaren („vi”) hanterar information när du använder iOS-appen SonicLens („appen”).",
     "s1p2": "Appen analyserar musikfiler som du väljer, på enheten — tempo, tonart, struktur, instrument, loudness och relaterade mätningar. Beräkning och lagring av resultat stannar på enheten.",
     "s1p3": "Denna policy gäller endast appen. Den täcker inte filer du exporterar någon annanstans, säkerhetskopior du själv kontrollerar (t.ex. iCloud) eller Apples App Store-tjänster.",
     "s2Title": "2. Information vi samlar in",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Mejla oss",
     "cSupportLink": "Support-sidan",
     "cNote": "Svar ges efter bästa förmåga och svarstider garanteras inte. Vi erbjuder för närvarande inget separat personuppgiftsbiträdesavtal (DPA) eller anpassad säkerhetsenkätsprocess.",
-    "mailSubject": "[MusicAnalysis] Integritet",
-    "metaDesc": "MusicAnalysis integritetspolicy — musikanalys på enheten. Inga konton, inga uppladdningar, ingen spårning."
+    "mailSubject": "[SonicLens] Integritet",
+    "metaDesc": "SonicLens integritetspolicy — musikanalys på enheten. Inga konton, inga uppladdningar, ingen spårning."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Support",
+    "pageTitle": "SonicLens — Support",
     "eyebrow": "Support",
     "title": "Behöver du hjälp?",
-    "lead": "MusicAnalysis analyserar musikfiler direkt på din iPhone.\nDitt ljud och din analysdata lämnar inte enheten.",
+    "lead": "SonicLens analyserar musikfiler direkt på din iPhone.\nDitt ljud och din analysdata lämnar inte enheten.",
     "navFaqHint": "Vanliga frågor",
     "navFaq": "FAQ",
     "navHowHint": "Kom igång",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Mejla support",
     "contactPrivacyLink": "Integritetspolicy",
     "contactNote": "Vi svarar vanligtvis inom några dagar, men ett svar är inte garanterat. Bifoga inte personuppgifter eller originalljudfiler.",
-    "mailSubject": "[MusicAnalysis] Support",
+    "mailSubject": "[SonicLens] Support",
     "faq": [
       {
         "q": "Analysen fastnar eller avslutas aldrig",
@@ -196,6 +209,6 @@
         "a": "Kontrollera skräppostmappen. Svar ges efter bästa förmåga och svarstider är inte garanterade."
       }
     ],
-    "metaDesc": "MusicAnalysis support — FAQ, felsökning och kontakt. Musikanalys på enheten för iPhone."
+    "metaDesc": "SonicLens support — FAQ, felsökning och kontakt. Musikanalys på enheten för iPhone."
   }
 }

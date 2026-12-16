@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "ניתוח במכשיר",
-    "footerApple": "Apple ו־App Store הם סימני מסחר של Apple Inc. MusicAnalysis מסופק על ידי מפתח עצמאי ואינו קשור ל־Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · עודכן לאחרונה {updated}",
+    "footerApple": "Apple ו־App Store הם סימני מסחר של Apple Inc. SonicLens מסופק על ידי מפתח עצמאי ואינו קשור ל־Apple Inc.",
+    "footerCopy": "© {year} SonicLens · עודכן לאחרונה {updated}",
     "footerHome": "בית",
     "footerSupport": "תמיכה",
     "footerPrivacy": "פרטיות",
-    "langLabel": "שפה"
+    "langLabel": "שפה",
+    "results": "תוצאות הניתוח"
   },
   "index": {
-    "chartTempo": "קצב וסולם",
-    "chartStructure": "מבנה",
-    "chartLoudness": "עוצמה",
-    "chartInstruments": "כלים",
-    "eyebrow": "MusicAnalysis ל־iPhone",
     "title": "חשוף את המוזיקה.",
-    "lead": "טמפו, טונליות ומבנה השיר.\nבחר רצועה והציץ לתוך הצליל.\nהניתוח והאחסון נשארים במכשיר זה.",
+    "lead": "קצב, סולם ומבנה השיר.\nבחר שיר והצץ לתוך הצליל.",
     "storeLabel": "הורדה מ־App Store",
-    "linksTitle": "תמיכה ופרטיות",
-    "linksBody": "מצא טיפים לשימוש, שאלות נפוצות ומידע על איך אנו מטפלים בנתונים שלך. שנה שפה מהתפריט למעלה.",
     "supHint": "שאלות נפוצות ויצירת קשר",
     "supLabel": "תמיכה",
     "privHint": "עיבוד נתונים",
     "privLabel": "מדיניות פרטיות",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — ניתוח מוזיקה במכשיר ל־iPhone. טמפו, טונליות, מבנה, כלי נגינה."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — קצב, סולם ומבנה השיר. בחר שיר והצץ לתוך הצליל.",
+    "formats": "מיישום קבצים · מספר שירים",
+    "play": "הפעלה",
+    "pause": "השהיה",
+    "seek_back": "דילוג 10 שניות אחורה",
+    "seek_forward": "דילוג 10 שניות קדימה",
+    "playback_position": "מיקום ההשמעה",
+    "structure": "מבנה השיר",
+    "structureHint": "בחר מיקום והשווה קטעים סמוכים",
+    "rhythm": "פעמות ותיבות",
+    "rhythmHint": "מיקומי פעמות ותיבות שזוהו. הקש על זמן כדי לדלג אליו.",
+    "key": "שינויי סולם",
+    "keyHint": "סולמות שזוהו והיכן הם מתחילים",
+    "loudness": "עוצמת הקול לאורך זמן",
+    "loudnessHint": "עוצמת קול · LUFS",
+    "instruments": "פעילות הכלים",
+    "instrumentsHint": "ציוני פעילות וטווחים שזוהו. גע בתרשים לחיצה ארוכה כדי לבחון ערכים.",
+    "pace": "צפיפות התווים",
+    "paceHint": "אירועי שמע / דקה · שונה מהקצב",
+    "close": "סגירה"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — מדיניות פרטיות",
+    "pageTitle": "SonicLens — מדיניות פרטיות",
     "eyebrow": "מדיניות פרטיות",
     "title": "המוזיקה שלך נשארת בטלפון.",
-    "lead": "ל־MusicAnalysis אין חשבון והוא אינו מעלה קבצי שמע.\nהניתוח מתבצע כולו ב־iPhone שלך.",
+    "lead": "ל־SonicLens אין חשבון והוא אינו מעלה קבצי שמע.\nהניתוח מתבצע כולו ב־iPhone שלך.",
     "navSupportHint": "אם אתה זקוק לעזרה",
     "navSupport": "תמיכה",
     "navSumHint": "נקודות עיקריות",
@@ -39,12 +52,12 @@
     "navContact": "יצירת קשר",
     "metaTitle": "מידע בסיסי",
     "metaAppK": "אפליקציה",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "תאריך כניסה לתוקף",
     "metaUpdatedK": "עודכן לאחרונה",
     "metaOwnerK": "אחראי עיבוד",
-    "metaOwnerV": "מפתח MusicAnalysis (עצמאי)",
+    "metaOwnerV": "מפתח SonicLens (עצמאי)",
     "shortSummary": "אנו לא אוספים מידע אישי דרך האפליקציה. הניתוח מתבצע במכשיר. שמע, תוצאות או היסטוריה אינם מועלים לשרתים שלנו. איננו משתמשים ב־SDK של ניתוח, פרסום או מעקב.",
     "toc1": "1. תחולה",
     "toc2": "2. מידע שאנו אוספים",
@@ -61,7 +74,7 @@
     "toc13": "13. דין חל",
     "toc14": "יצירת קשר",
     "s1Title": "1. תחולת מדיניות זו",
-    "s1p1": "מדיניות פרטיות זו מסבירה כיצד המפתח («אנו») מעבד מידע כאשר אתה משתמש באפליקציית MusicAnalysis ל־iOS («האפליקציה»).",
+    "s1p1": "מדיניות פרטיות זו מסבירה כיצד המפתח («אנו») מעבד מידע כאשר אתה משתמש באפליקציית SonicLens ל־iOS («האפליקציה»).",
     "s1p2": "האפליקציה מנתחת קבצי מוזיקה שתבחר במכשיר — טמפו, טונליות, מבנה, כלי נגינה, עוצמה ומדידות קשורות. החישוב ואחסון התוצאות נשארים במכשיר.",
     "s1p3": "מדיניות זו חלה רק על האפליקציה. היא אינה מכסה קבצים שתייצא למקום אחר, גיבויים שאתה שולט בהם (למשל iCloud), או שירותי App Store של Apple.",
     "s2Title": "2. מידע שאנו אוספים",
@@ -120,14 +133,14 @@
     "cEmailLabel": "שלח לנו דוא״ל",
     "cSupportLink": "דף תמיכה",
     "cNote": "תשובות ניתנות במיטב המאמץ וזמני תגובה אינם מובטחים. כרגע איננו מציעים הסכם עיבוד נתונים (DPA) נפרד או תהליך שאלון אבטחה מותאם.",
-    "mailSubject": "[MusicAnalysis] פרטיות",
-    "metaDesc": "מדיניות פרטיות MusicAnalysis — ניתוח מוזיקה במכשיר. בלי חשבונות, בלי העלאות, בלי מעקב."
+    "mailSubject": "[SonicLens] פרטיות",
+    "metaDesc": "מדיניות פרטיות SonicLens — ניתוח מוזיקה במכשיר. בלי חשבונות, בלי העלאות, בלי מעקב."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — תמיכה",
+    "pageTitle": "SonicLens — תמיכה",
     "eyebrow": "תמיכה",
     "title": "זקוק לעזרה?",
-    "lead": "MusicAnalysis מנתח קבצי מוזיקה ישירות ב־iPhone שלך.\nהשמע ונתוני הניתוח אינם עוזבים את המכשיר.",
+    "lead": "SonicLens מנתח קבצי מוזיקה ישירות ב־iPhone שלך.\nהשמע ונתוני הניתוח אינם עוזבים את המכשיר.",
     "navFaqHint": "שאלות נפוצות",
     "navFaq": "FAQ",
     "navHowHint": "מתחילים",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "שלח דוא״ל לתמיכה",
     "contactPrivacyLink": "מדיניות פרטיות",
     "contactNote": "בדרך כלל אנו משיבים תוך כמה ימים, אך תשובה אינה מובטחת. אנא אל תצרף מידע אישי או קבצי שמע מקוריים.",
-    "mailSubject": "[MusicAnalysis] תמיכה",
+    "mailSubject": "[SonicLens] תמיכה",
     "faq": [
       {
         "q": "הניתוח נתקע או לעולם לא מסתיים",
@@ -196,6 +209,6 @@
         "a": "בדוק את תיקיית הספאם. תשובות ניתנות במיטב המאמץ וזמני תגובה אינם מובטחים."
       }
     ],
-    "metaDesc": "תמיכה MusicAnalysis — שאלות נפוצות, פתרון בעיות ויצירת קשר. ניתוח מוזיקה במכשיר ל־iPhone."
+    "metaDesc": "תמיכה SonicLens — שאלות נפוצות, פתרון בעיות ויצירת קשר. ניתוח מוזיקה במכשיר ל־iPhone."
   }
 }

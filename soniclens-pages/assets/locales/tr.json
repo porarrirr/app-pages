@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Cihaz üzerinde analiz",
-    "footerApple": "Apple ve App Store, Apple Inc.'in ticari markalarıdır. MusicAnalysis bağımsız bir geliştirici tarafından sunulmaktadır ve Apple Inc. ile bağlantılı değildir.",
-    "footerCopy": "© {year} MusicAnalysis · Son güncelleme: {updated}",
+    "footerApple": "Apple ve App Store, Apple Inc.'in ticari markalarıdır. SonicLens bağımsız bir geliştirici tarafından sunulmaktadır ve Apple Inc. ile bağlantılı değildir.",
+    "footerCopy": "© {year} SonicLens · Son güncelleme: {updated}",
     "footerHome": "Ana sayfa",
     "footerSupport": "Destek",
     "footerPrivacy": "Gizlilik",
-    "langLabel": "Dil"
+    "langLabel": "Dil",
+    "results": "Analiz sonuçları"
   },
   "index": {
-    "chartTempo": "Tempo ve ton",
-    "chartStructure": "Yapı",
-    "chartLoudness": "Ses yüksekliği",
-    "chartInstruments": "Çalgılar",
-    "eyebrow": "iPhone için MusicAnalysis",
     "title": "Müziği çözün.",
-    "lead": "Tempo, tonalite ve şarkı yapısı.\nBir parça seçin ve sesin içine bakın.\nAnaliz ve depolama bu cihazda kalır.",
+    "lead": "Tempo, ton ve şarkı yapısı.\nBir parça seçin, sesin içine bakın.",
     "storeLabel": "App Store'dan indirin",
-    "linksTitle": "Destek ve Gizlilik",
-    "linksBody": "Kullanım ipuçları, sık sorulan sorular ve verilerinizin nasıl işlendiği hakkında bilgi bulun. Dili yukarıdaki menüden değiştirebilirsiniz.",
     "supHint": "SSS ve iletişim",
     "supLabel": "Destek",
     "privHint": "Veri işleme",
     "privLabel": "Gizlilik Politikası",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — iPhone için cihaz üzerinde müzik analizi. Tempo, tonalite, yapı, enstrümanlar."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, ton ve şarkı yapısı. Bir parça seçin, sesin içine bakın.",
+    "formats": "Dosyalar'dan · Birden çok parça",
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "seek_back": "10 saniye geri sar",
+    "seek_forward": "10 saniye ileri sar",
+    "playback_position": "Çalma konumu",
+    "structure": "Şarkı yapısı",
+    "structureHint": "Bir konum seçin ve yakın bölümleri karşılaştırın",
+    "rhythm": "Vuruşlar ve ölçüler",
+    "rhythmHint": "Algılanan vuruş ve ölçü konumları. Gitmek için bir zamana dokunun.",
+    "key": "Ton değişimleri",
+    "keyHint": "Algılanan tonlar ve başladıkları yerler",
+    "loudness": "Zaman içinde ses yüksekliği",
+    "loudnessHint": "Ses yüksekliği · LUFS",
+    "instruments": "Çalgı etkinliği",
+    "instrumentsHint": "Etkinlik puanları ve algılanan aralıklar. Değerleri görmek için grafiğe dokunup basılı tutun.",
+    "pace": "Nota yoğunluğu",
+    "paceHint": "Ses olayı / dk · Tempodan farklıdır",
+    "close": "Kapat"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Gizlilik Politikası",
+    "pageTitle": "SonicLens — Gizlilik Politikası",
     "eyebrow": "Gizlilik Politikası",
     "title": "Müziğiniz telefonunuzda kalır.",
-    "lead": "MusicAnalysis'ın hesabı yoktur ve ses dosyası yüklemez.\nAnaliz tamamen iPhone'unuzda gerçekleşir.",
+    "lead": "SonicLens'ın hesabı yoktur ve ses dosyası yüklemez.\nAnaliz tamamen iPhone'unuzda gerçekleşir.",
     "navSupportHint": "Yardıma ihtiyacınız varsa",
     "navSupport": "Destek",
     "navSumHint": "Önemli noktalar",
@@ -39,12 +52,12 @@
     "navContact": "İletişim",
     "metaTitle": "Temel bilgiler",
     "metaAppK": "Uygulama",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Yürürlük tarihi",
     "metaUpdatedK": "Son güncelleme",
     "metaOwnerK": "Sorumlu",
-    "metaOwnerV": "MusicAnalysis geliştiricisi (bağımsız)",
+    "metaOwnerV": "SonicLens geliştiricisi (bağımsız)",
     "shortSummary": "Uygulama aracılığıyla kişisel bilgi toplamıyoruz. Analiz cihaz üzerinde yapılır. Ses, sonuç veya geçmiş sunucularımıza yüklenmez. Analitik, reklam veya izleme SDK'ları kullanmıyoruz.",
     "toc1": "1. Kapsam",
     "toc2": "2. Topladığımız veriler",
@@ -61,7 +74,7 @@
     "toc13": "13. Uygulanacak hukuk",
     "toc14": "İletişim",
     "s1Title": "1. Bu politikanın kapsamı",
-    "s1p1": "Bu Gizlilik Politikası, MusicAnalysis iOS uygulamasını («uygulama») kullandığınızda geliştiricinin («biz») bilgileri nasıl işlediğini açıklar.",
+    "s1p1": "Bu Gizlilik Politikası, SonicLens iOS uygulamasını («uygulama») kullandığınızda geliştiricinin («biz») bilgileri nasıl işlediğini açıklar.",
     "s1p2": "Uygulama, seçtiğiniz müzik dosyalarını cihaz üzerinde analiz eder — tempo, tonalite, yapı, enstrümanlar, loudness ve ilgili ölçümler. Hesaplama ve sonuçların saklanması cihazda kalır.",
     "s1p3": "Bu politika yalnızca uygulama için geçerlidir. Başka yerlere aktardığınız dosyaları, kontrol ettiğiniz yedekleri (ör. iCloud) veya Apple'ın App Store hizmetlerini kapsamaz.",
     "s2Title": "2. Topladığımız bilgiler",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Bize e-posta gönderin",
     "cSupportLink": "Destek sayfası",
     "cNote": "Yanıtlar en iyi çabayla verilir ve yanıt süreleri garanti edilmez. Şu anda ayrı bir veri işleme sözleşmesi (DPA) veya özel güvenlik anketi süreci sunmuyoruz.",
-    "mailSubject": "[MusicAnalysis] Gizlilik",
-    "metaDesc": "MusicAnalysis Gizlilik Politikası — cihaz üzerinde müzik analizi. Hesap yok, yükleme yok, izleme yok."
+    "mailSubject": "[SonicLens] Gizlilik",
+    "metaDesc": "SonicLens Gizlilik Politikası — cihaz üzerinde müzik analizi. Hesap yok, yükleme yok, izleme yok."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Destek",
+    "pageTitle": "SonicLens — Destek",
     "eyebrow": "Destek",
     "title": "Yardıma mı ihtiyacınız var?",
-    "lead": "MusicAnalysis müzik dosyalarını doğrudan iPhone'unuzda analiz eder.\nSesiniz ve analiz verileriniz cihazdan ayrılmaz.",
+    "lead": "SonicLens müzik dosyalarını doğrudan iPhone'unuzda analiz eder.\nSesiniz ve analiz verileriniz cihazdan ayrılmaz.",
     "navFaqHint": "Sık sorulan sorular",
     "navFaq": "SSS",
     "navHowHint": "Başlarken",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Desteğe e-posta gönderin",
     "contactPrivacyLink": "Gizlilik Politikası",
     "contactNote": "Genellikle birkaç gün içinde yanıt veririz, ancak yanıt garanti edilmez. Lütfen kişisel veri veya orijinal ses dosyaları eklemeyin.",
-    "mailSubject": "[MusicAnalysis] Destek",
+    "mailSubject": "[SonicLens] Destek",
     "faq": [
       {
         "q": "Analiz takılıyor veya hiç bitmiyor",
@@ -196,6 +209,6 @@
         "a": "Lütfen spam klasörünü kontrol edin. Yanıtlar en iyi çabayla verilir ve yanıt süreleri garanti edilmez."
       }
     ],
-    "metaDesc": "MusicAnalysis destek — SSS, sorun giderme ve iletişim. iPhone için cihaz üzerinde müzik analizi."
+    "metaDesc": "SonicLens destek — SSS, sorun giderme ve iletişim. iPhone için cihaz üzerinde müzik analizi."
   }
 }

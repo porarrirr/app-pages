@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "온디바이스 분석",
-    "footerApple": "Apple과 App Store는 Apple Inc.의 상표입니다. MusicAnalysis는 독립 개발자가 제공하며 Apple Inc.와 관련이 없습니다.",
-    "footerCopy": "© {year} MusicAnalysis · 최종 업데이트 {updated}",
+    "footerApple": "Apple과 App Store는 Apple Inc.의 상표입니다. SonicLens는 독립 개발자가 제공하며 Apple Inc.와 관련이 없습니다.",
+    "footerCopy": "© {year} SonicLens · 최종 업데이트 {updated}",
     "footerHome": "홈",
     "footerSupport": "지원",
     "footerPrivacy": "개인정보 처리방침",
-    "langLabel": "언어"
+    "langLabel": "언어",
+    "results": "분석 결과"
   },
   "index": {
-    "chartTempo": "템포와 키",
-    "chartStructure": "구성",
-    "chartLoudness": "라우드니스",
-    "chartInstruments": "악기",
-    "eyebrow": "iPhone용 MusicAnalysis",
     "title": "음악을 읽어내세요.",
-    "lead": "템포, 조성, 곡 구조.\n트랙을 선택하고 사운드 안을 들여다보세요.\n분석과 저장은 이 기기에 머뭅니다.",
+    "lead": "템포, 키, 곡 구성.\n곡을 선택해 소리 속을 들여다보세요.",
     "storeLabel": "App Store에서 다운로드",
-    "linksTitle": "지원 및 개인정보",
-    "linksBody": "사용 팁, 자주 묻는 질문, 데이터 처리 방식을 확인하세요. 위 메뉴에서 언어를 변경할 수 있습니다.",
     "supHint": "FAQ 및 문의",
     "supLabel": "지원",
     "privHint": "데이터 처리",
     "privLabel": "개인정보 처리방침",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — iPhone용 온디바이스 음악 분석. 템포, 조성, 구조, 악기."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — 템포, 키, 곡 구성. 곡을 선택해 소리 속을 들여다보세요.",
+    "formats": "파일에서 선택 · 여러 곡 지원",
+    "play": "재생",
+    "pause": "일시 정지",
+    "seek_back": "10초 뒤로 건너뛰기",
+    "seek_forward": "10초 앞으로 건너뛰기",
+    "playback_position": "재생 위치",
+    "structure": "곡 구성",
+    "structureHint": "위치를 선택해 주변 구간을 비교해 보세요",
+    "rhythm": "박자와 마디",
+    "rhythmHint": "감지된 박자와 마디 위치. 시각을 탭해 이동하세요.",
+    "key": "키 변화",
+    "keyHint": "감지된 키와 시작 위치",
+    "loudness": "시간에 따른 라우드니스",
+    "loudnessHint": "라우드니스 · LUFS",
+    "instruments": "악기 활동",
+    "instrumentsHint": "활동 점수와 감지된 구간. 그래프를 길게 눌러 값을 확인하세요.",
+    "pace": "음 밀도",
+    "paceHint": "오디오 이벤트 수 / 분 · 템포와는 다른 지표",
+    "close": "닫기"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — 개인정보 처리방침",
+    "pageTitle": "SonicLens — 개인정보 처리방침",
     "eyebrow": "개인정보 처리방침",
     "title": "음악은 당신의 폰에 남습니다.",
-    "lead": "MusicAnalysis에는 계정이 없으며 오디오 파일을 업로드하지 않습니다.\n분석은 전적으로 iPhone에서 이루어집니다.",
+    "lead": "SonicLens에는 계정이 없으며 오디오 파일을 업로드하지 않습니다.\n분석은 전적으로 iPhone에서 이루어집니다.",
     "navSupportHint": "도움이 필요하시면",
     "navSupport": "지원",
     "navSumHint": "핵심 사항",
@@ -39,12 +52,12 @@
     "navContact": "문의",
     "metaTitle": "기본 정보",
     "metaAppK": "앱",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "시행일",
     "metaUpdatedK": "최종 업데이트",
     "metaOwnerK": "처리 담당자",
-    "metaOwnerV": "MusicAnalysis 개발자(독립)",
+    "metaOwnerV": "SonicLens 개발자(독립)",
     "shortSummary": "저희는 앱을 통해 개인정보를 수집하지 않습니다. 분석은 기기에서 수행됩니다. 오디오, 결과, 기록은 저희 서버로 업로드되지 않습니다. 분석, 광고, 추적 SDK를 사용하지 않습니다.",
     "toc1": "1. 적용 범위",
     "toc2": "2. 수집하는 정보",
@@ -61,7 +74,7 @@
     "toc13": "13. 준거법",
     "toc14": "문의",
     "s1Title": "1. 이 방침의 적용 범위",
-    "s1p1": "이 개인정보 처리방침은 MusicAnalysis iOS 앱(이하 “앱”)을 사용할 때 개발자(“저희”)가 정보를 처리하는 방식을 설명합니다.",
+    "s1p1": "이 개인정보 처리방침은 SonicLens iOS 앱(이하 “앱”)을 사용할 때 개발자(“저희”)가 정보를 처리하는 방식을 설명합니다.",
     "s1p2": "앱은 선택한 음악 파일을 기기에서 분석합니다 — 템포, 조성, 구조, 악기, 라우드니스 및 관련 측정값. 계산과 결과 저장은 기기에 머뭅니다.",
     "s1p3": "이 방침은 앱에만 적용됩니다. 다른 곳으로 내보낸 파일, 귀하가 관리하는 백업(예: iCloud), Apple의 App Store 서비스를 다루지 않습니다.",
     "s2Title": "2. 수집하는 정보",
@@ -120,14 +133,14 @@
     "cEmailLabel": "이메일 보내기",
     "cSupportLink": "지원 페이지",
     "cNote": "답변은 최선의 노력으로 제공되며 응답 시간은 보장되지 않습니다. 현재 별도의 데이터 처리 계약(DPA)이나 맞춤 보안 설문 절차를 제공하지 않습니다.",
-    "mailSubject": "[MusicAnalysis] 개인정보",
-    "metaDesc": "MusicAnalysis 개인정보 처리방침 — 온디바이스 음악 분석. 계정 없음, 업로드 없음, 추적 없음."
+    "mailSubject": "[SonicLens] 개인정보",
+    "metaDesc": "SonicLens 개인정보 처리방침 — 온디바이스 음악 분석. 계정 없음, 업로드 없음, 추적 없음."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — 지원",
+    "pageTitle": "SonicLens — 지원",
     "eyebrow": "지원",
     "title": "도움이 필요하신가요?",
-    "lead": "MusicAnalysis는 음악 파일을 iPhone에서 직접 분석합니다.\n오디오와 분석 데이터는 기기를 떠나지 않습니다.",
+    "lead": "SonicLens는 음악 파일을 iPhone에서 직접 분석합니다.\n오디오와 분석 데이터는 기기를 떠나지 않습니다.",
     "navFaqHint": "자주 묻는 질문",
     "navFaq": "FAQ",
     "navHowHint": "시작하기",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "지원팀에 이메일 보내기",
     "contactPrivacyLink": "개인정보 처리방침",
     "contactNote": "보통 며칠 내에 답변하지만 답변이 보장되지는 않습니다. 개인정보나 원본 오디오 파일은 첨부하지 마세요.",
-    "mailSubject": "[MusicAnalysis] 지원",
+    "mailSubject": "[SonicLens] 지원",
     "faq": [
       {
         "q": "분석이 멈추거나 끝나지 않습니다",
@@ -196,6 +209,6 @@
         "a": "스팸 폴더를 확인해 주세요. 답변은 최선의 노력으로 제공되며 응답 시간은 보장되지 않습니다."
       }
     ],
-    "metaDesc": "MusicAnalysis 지원 — FAQ, 문제 해결 및 문의. iPhone용 온디바이스 음악 분석."
+    "metaDesc": "SonicLens 지원 — FAQ, 문제 해결 및 문의. iPhone용 온디바이스 음악 분석."
   }
 }

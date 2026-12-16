@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Anàlisi al dispositiu",
-    "footerApple": "Apple i App Store són marques comercials d'Apple Inc. MusicAnalysis és proporcionat per un desenvolupador independent i no està afiliat a Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Última actualització: {updated}",
+    "footerApple": "Apple i App Store són marques comercials d'Apple Inc. SonicLens és proporcionat per un desenvolupador independent i no està afiliat a Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Última actualització: {updated}",
     "footerHome": "Inici",
     "footerSupport": "Suport",
     "footerPrivacy": "Privadesa",
-    "langLabel": "Idioma"
+    "langLabel": "Idioma",
+    "results": "Resultats de l'anàlisi"
   },
   "index": {
-    "chartTempo": "Tempo i to",
-    "chartStructure": "Estructura",
-    "chartLoudness": "Sonoritat",
-    "chartInstruments": "Instruments",
-    "eyebrow": "MusicAnalysis per a iPhone",
     "title": "Descobreix la música.",
-    "lead": "Tempo, tonalitat i estructura de la cançó.\nTria una pista i mira dins del so.\nL'anàlisi i l'emmagatzematge queden en aquest dispositiu.",
+    "lead": "Tempo, to i estructura.\nTria una cançó i mira dins del so.",
     "storeLabel": "Baixa'l a l'App Store",
-    "linksTitle": "Suport i privadesa",
-    "linksBody": "Troba consells d'ús, preguntes freqüents i informació sobre com gestionem les teves dades. Canvia l'idioma des del menú de dalt.",
     "supHint": "FAQ i contacte",
     "supLabel": "Suport",
     "privHint": "Tractament de dades",
     "privLabel": "Política de privadesa",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — anàlisi musical al dispositiu per a iPhone. Tempo, tonalitat, estructura, instruments."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, to i estructura. Tria una cançó i mira dins del so.",
+    "formats": "Des de Fitxers · Diverses cançons",
+    "play": "Reprodueix",
+    "pause": "Pausa",
+    "seek_back": "Enrere 10 segons",
+    "seek_forward": "Endavant 10 segons",
+    "playback_position": "Posició de reproducció",
+    "structure": "Estructura de la cançó",
+    "structureHint": "Tria una posició i compara seccions properes",
+    "rhythm": "Pulsos i compassos",
+    "rhythmHint": "Posicions de pulsos i compassos detectades. Toca un temps per moure't.",
+    "key": "Canvis de to",
+    "keyHint": "Tons detectats i on comencen",
+    "loudness": "Sonoritat al llarg del temps",
+    "loudnessHint": "Sonoritat · LUFS",
+    "instruments": "Activitat dels instruments",
+    "instrumentsHint": "Puntuacions d'activitat i intervals detectats. Mantén premut el gràfic per veure els valors.",
+    "pace": "Densitat de notes",
+    "paceHint": "Esdeveniments d'àudio / min · Diferent del tempo",
+    "close": "Tanca"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Política de privadesa",
+    "pageTitle": "SonicLens — Política de privadesa",
     "eyebrow": "Política de privadesa",
     "title": "La teva música es queda al teu telèfon.",
-    "lead": "MusicAnalysis no té compte i no puja fitxers d'àudio.\nL'anàlisi es fa íntegrament al teu iPhone.",
+    "lead": "SonicLens no té compte i no puja fitxers d'àudio.\nL'anàlisi es fa íntegrament al teu iPhone.",
     "navSupportHint": "Si necessites ajuda",
     "navSupport": "Suport",
     "navSumHint": "Punts clau",
@@ -39,12 +52,12 @@
     "navContact": "Contacte",
     "metaTitle": "Informació bàsica",
     "metaAppK": "Aplicació",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Entrada en vigor",
     "metaUpdatedK": "Última actualització",
     "metaOwnerK": "Responsable del tractament",
-    "metaOwnerV": "Desenvolupador de MusicAnalysis (independent)",
+    "metaOwnerV": "Desenvolupador de SonicLens (independent)",
     "shortSummary": "No recopilem dades personals a través de l'aplicació. L'anàlisi es fa al dispositiu. L'àudio, els resultats o l'historial no es pugen als nostres servidors. No utilitzem SDK d'anàlisi, publicitat o rastreig.",
     "toc1": "1. Àmbit",
     "toc2": "2. Informació que recopilem",
@@ -61,7 +74,7 @@
     "toc13": "13. Llei aplicable",
     "toc14": "Contacte",
     "s1Title": "1. Àmbit d'aquesta política",
-    "s1p1": "Aquesta política de privadesa explica com el desenvolupador («nosaltres») tracta la informació quan fas servir l'aplicació MusicAnalysis per a iOS («l'Aplicació»).",
+    "s1p1": "Aquesta política de privadesa explica com el desenvolupador («nosaltres») tracta la informació quan fas servir l'aplicació SonicLens per a iOS («l'Aplicació»).",
     "s1p2": "L'Aplicació analitza els fitxers de música que triïs al dispositiu: tempo, tonalitat, estructura, instruments, sonoritat i mesures relacionades. El càlcul i l'emmagatzematge dels resultats queden al dispositiu.",
     "s1p3": "Aquesta política només s'aplica a l'Aplicació. No cobreix els fitxers que exportis a altres llocs, les còpies de seguretat que controls tu (p. ex., iCloud) ni els serveis App Store d'Apple.",
     "s2Title": "2. Informació que recopilem",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Escriu-nos",
     "cSupportLink": "Pàgina de suport",
     "cNote": "Les respostes es donen amb la millor intenció i no es garanteixen temps de resposta. Actualment no oferim un acord de tractament de dades (DPA) separat ni un procés de qüestionari de seguretat personalitzat.",
-    "mailSubject": "[MusicAnalysis] Privadesa",
-    "metaDesc": "Política de privadesa de MusicAnalysis — anàlisi musical al dispositiu. Sense comptes, sense pujades, sense rastreig."
+    "mailSubject": "[SonicLens] Privadesa",
+    "metaDesc": "Política de privadesa de SonicLens — anàlisi musical al dispositiu. Sense comptes, sense pujades, sense rastreig."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Suport",
+    "pageTitle": "SonicLens — Suport",
     "eyebrow": "Suport",
     "title": "Necessites ajuda?",
-    "lead": "MusicAnalysis analitza fitxers de música directament al teu iPhone.\nEl teu àudio i les dades d'anàlisi no surten del dispositiu.",
+    "lead": "SonicLens analitza fitxers de música directament al teu iPhone.\nEl teu àudio i les dades d'anàlisi no surten del dispositiu.",
     "navFaqHint": "Preguntes freqüents",
     "navFaq": "FAQ",
     "navHowHint": "Primers passos",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Escriu al suport",
     "contactPrivacyLink": "Política de privadesa",
     "contactNote": "Normalment responem en uns dies, però la resposta no està garantida. Si us plau, no adjuntis dades personals ni fitxers d'àudio originals.",
-    "mailSubject": "[MusicAnalysis] Suport",
+    "mailSubject": "[SonicLens] Suport",
     "faq": [
       {
         "q": "L'anàlisi es queda aturada o no acaba mai",
@@ -196,6 +209,6 @@
         "a": "Comprova la carpeta de correu brossa. Les respostes es donen amb la millor intenció i els temps de resposta no estan garantits."
       }
     ],
-    "metaDesc": "Suport de MusicAnalysis — FAQ, resolució de problemes i contacte. Anàlisi musical al dispositiu per a iPhone."
+    "metaDesc": "Suport de SonicLens — FAQ, resolució de problemes i contacte. Anàlisi musical al dispositiu per a iPhone."
   }
 }

@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Analiza na urządzeniu",
-    "footerApple": "Apple i App Store są znakami towarowymi Apple Inc. MusicAnalysis jest udostępniana przez niezależnego dewelopera i nie jest powiązana z Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Ostatnia aktualizacja: {updated}",
+    "footerApple": "Apple i App Store są znakami towarowymi Apple Inc. SonicLens jest udostępniana przez niezależnego dewelopera i nie jest powiązana z Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Ostatnia aktualizacja: {updated}",
     "footerHome": "Strona główna",
     "footerSupport": "Pomoc",
     "footerPrivacy": "Prywatność",
-    "langLabel": "Język"
+    "langLabel": "Język",
+    "results": "Wyniki analizy"
   },
   "index": {
-    "chartTempo": "Tempo i tonacja",
-    "chartStructure": "Struktura",
-    "chartLoudness": "Głośność",
-    "chartInstruments": "Instrumenty",
-    "eyebrow": "MusicAnalysis na iPhone'a",
     "title": "Odszyfruj muzykę.",
-    "lead": "Tempo, tonacja i struktura utworu.\nWybierz piosenkę i zajrzyj do dźwięku.\nAnaliza i przechowywanie odbywają się na tym urządzeniu.",
+    "lead": "Tempo, tonacja i struktura utworu.\nWybierz utwór i zajrzyj w głąb dźwięku.",
     "storeLabel": "Pobierz w App Store",
-    "linksTitle": "Pomoc i prywatność",
-    "linksBody": "Znajdziesz tu wskazówki użytkowe, często zadawane pytania i informacje o postępowaniu z danymi. Język zmienisz w menu powyżej.",
     "supHint": "FAQ i kontakt",
     "supLabel": "Pomoc",
     "privHint": "Postępowanie z danymi",
     "privLabel": "Polityka prywatności",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — analiza muzyki na urządzeniu dla iPhone'a. Tempo, tonacja, struktura, instrumenty."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, tonacja i struktura utworu. Wybierz utwór i zajrzyj w głąb dźwięku.",
+    "formats": "Z Plików · Wiele utworów",
+    "play": "Odtwórz",
+    "pause": "Wstrzymaj",
+    "seek_back": "Przewiń wstecz o 10 sekund",
+    "seek_forward": "Przewiń w przód o 10 sekund",
+    "playback_position": "Pozycja odtwarzania",
+    "structure": "Struktura utworu",
+    "structureHint": "Wybierz pozycję i porównaj sąsiednie sekcje",
+    "rhythm": "Uderzenia i takty",
+    "rhythmHint": "Wykryte pozycje uderzeń i taktów. Dotknij czasu, aby przejść do danego miejsca.",
+    "key": "Zmiany tonacji",
+    "keyHint": "Wykryte tonacje i miejsca ich rozpoczęcia",
+    "loudness": "Głośność w czasie",
+    "loudnessHint": "Głośność · LUFS",
+    "instruments": "Aktywność instrumentów",
+    "instrumentsHint": "Wyniki aktywności i wykryte zakresy. Dotknij i przytrzymaj wykres, aby sprawdzić wartości.",
+    "pace": "Gęstość nut",
+    "paceHint": "Zdarzenia audio / min · Różni się od tempa",
+    "close": "Zamknij"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Polityka prywatności",
+    "pageTitle": "SonicLens — Polityka prywatności",
     "eyebrow": "Polityka prywatności",
     "title": "Twoja muzyka zostaje na Twoim telefonie.",
-    "lead": "MusicAnalysis nie ma konta i nie wysyła plików audio.\nAnaliza odbywa się w całości na Twoim iPhonie.",
+    "lead": "SonicLens nie ma konta i nie wysyła plików audio.\nAnaliza odbywa się w całości na Twoim iPhonie.",
     "navSupportHint": "Jeśli potrzebujesz pomocy",
     "navSupport": "Pomoc",
     "navSumHint": "Najważniejsze",
@@ -39,12 +52,12 @@
     "navContact": "Kontakt",
     "metaTitle": "Informacje podstawowe",
     "metaAppK": "Aplikacja",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Obowiązuje od",
     "metaUpdatedK": "Ostatnia aktualizacja",
     "metaOwnerK": "Administrator",
-    "metaOwnerV": "Deweloper MusicAnalysis (niezależny)",
+    "metaOwnerV": "Deweloper SonicLens (niezależny)",
     "shortSummary": "Nie zbieramy danych osobowych za pośrednictwem aplikacji. Analiza odbywa się na urządzeniu. Brak przesyłania audio, wyników ani historii na nasze serwery. Nie używamy SDK analitycznych, reklamowych ani śledzących.",
     "toc1": "1. Zakres",
     "toc2": "2. Zbierane dane",
@@ -61,7 +74,7 @@
     "toc13": "13. Prawo właściwe",
     "toc14": "Kontakt",
     "s1Title": "1. Zakres niniejszej polityki",
-    "s1p1": "Niniejsza polityka prywatności wyjaśnia, w jaki sposób deweloper („my”) postępuje z informacjami, gdy korzystasz z aplikacji iOS MusicAnalysis („Aplikacja”).",
+    "s1p1": "Niniejsza polityka prywatności wyjaśnia, w jaki sposób deweloper („my”) postępuje z informacjami, gdy korzystasz z aplikacji iOS SonicLens („Aplikacja”).",
     "s1p2": "Aplikacja analizuje na urządzeniu wybrane przez Ciebie pliki muzyczne — tempo, tonację, strukturę, instrumenty, głośność i powiązane pomiary. Obliczenia i przechowywanie wyników odbywają się na urządzeniu.",
     "s1p3": "Niniejsza polityka dotyczy wyłącznie Aplikacji. Nie obejmuje plików eksportowanych w inne miejsca, kopii zapasowych, którymi zarządzasz (np. iCloud), ani usług App Store firmy Apple.",
     "s2Title": "2. Informacje, które zbieramy",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Napisz do nas",
     "cSupportLink": "Strona pomocy",
     "cNote": "Odpowiedzi są udzielane według najlepszej wiedzy, a czas odpowiedzi nie jest gwarantowany. Obecnie nie oferujemy odrębnej umowy powierzenia (DPA) ani indywidualnego procesu kwestionariusza bezpieczeństwa.",
-    "mailSubject": "[MusicAnalysis] Prywatność",
-    "metaDesc": "Polityka prywatności MusicAnalysis — analiza muzyki na urządzeniu. Bez kont, bez przesyłania, bez śledzenia."
+    "mailSubject": "[SonicLens] Prywatność",
+    "metaDesc": "Polityka prywatności SonicLens — analiza muzyki na urządzeniu. Bez kont, bez przesyłania, bez śledzenia."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Pomoc",
+    "pageTitle": "SonicLens — Pomoc",
     "eyebrow": "Pomoc",
     "title": "Potrzebujesz pomocy?",
-    "lead": "MusicAnalysis analizuje pliki muzyczne bezpośrednio na Twoim iPhonie.\nTwoje audio i dane analizy nie opuszczają urządzenia.",
+    "lead": "SonicLens analizuje pliki muzyczne bezpośrednio na Twoim iPhonie.\nTwoje audio i dane analizy nie opuszczają urządzenia.",
     "navFaqHint": "Częste pytania",
     "navFaq": "FAQ",
     "navHowHint": "Pierwsze kroki",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Napisz do wsparcia",
     "contactPrivacyLink": "Polityka prywatności",
     "contactNote": "Zwykle odpowiadamy w ciągu kilku dni, ale odpowiedź nie jest gwarantowana. Nie załączaj danych osobowych ani oryginalnych plików audio.",
-    "mailSubject": "[MusicAnalysis] Pomoc",
+    "mailSubject": "[SonicLens] Pomoc",
     "faq": [
       {
         "q": "Analiza się zacina lub nigdy się nie kończy",
@@ -196,6 +209,6 @@
         "a": "Sprawdź folder spamu. Odpowiedzi są udzielane według najlepszej wiedzy, a czas odpowiedzi nie jest gwarantowany."
       }
     ],
-    "metaDesc": "Pomoc MusicAnalysis — FAQ, rozwiązywanie problemów i kontakt. Analiza muzyki na urządzeniu dla iPhone'a."
+    "metaDesc": "Pomoc SonicLens — FAQ, rozwiązywanie problemów i kontakt. Analiza muzyki na urządzeniu dla iPhone'a."
   }
 }

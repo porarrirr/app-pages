@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Analiza na uređaju",
-    "footerApple": "Apple i App Store zaštitni su znakovi tvrtke Apple Inc. MusicAnalysis nudi neovisni razvojni programer i nije povezan s Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Zadnje ažuriranje {updated}",
+    "footerApple": "Apple i App Store zaštitni su znakovi tvrtke Apple Inc. SonicLens nudi neovisni razvojni programer i nije povezan s Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Zadnje ažuriranje {updated}",
     "footerHome": "Početna",
     "footerSupport": "Podrška",
     "footerPrivacy": "Privatnost",
-    "langLabel": "Jezik"
+    "langLabel": "Jezik",
+    "results": "Rezultati analize"
   },
   "index": {
-    "chartTempo": "Tempo i tonalitet",
-    "chartStructure": "Struktura",
-    "chartLoudness": "Glasnoća",
-    "chartInstruments": "Instrumenti",
-    "eyebrow": "MusicAnalysis za iPhone",
     "title": "Dešifrirajte glazbu.",
-    "lead": "Tempo, tonalitet i struktura pjesme.\nOdaberite skladbu i pogledajte unutar zvuka.\nAnaliza i pohrana ostaju na ovom uređaju.",
+    "lead": "Tempo, tonalitet i struktura.\nOdaberite zapis i zavirite u zvuk.",
     "storeLabel": "Preuzmi u App Storeu",
-    "linksTitle": "Podrška i privatnost",
-    "linksBody": "Pronađite savjete za korištenje, često postavljana pitanja i informacije o obradi vaših podataka. Jezik mijenjate u izborniku iznad.",
     "supHint": "FAQ i kontakt",
     "supLabel": "Podrška",
     "privHint": "Obrada podataka",
     "privLabel": "Pravila privatnosti",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — glazbena analiza na uređaju za iPhone. Tempo, tonalitet, struktura, instrumenti."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, tonalitet i struktura. Odaberite zapis i zavirite u zvuk.",
+    "formats": "Iz aplikacije Datoteke · Više zapisa",
+    "play": "Reproduciraj",
+    "pause": "Pauza",
+    "seek_back": "Preskoči 10 sekundi unatrag",
+    "seek_forward": "Preskoči 10 sekundi naprijed",
+    "playback_position": "Položaj reprodukcije",
+    "structure": "Struktura zapisa",
+    "structureHint": "Odaberite poziciju i usporedite obližnje odjeljke",
+    "rhythm": "Udari i takti",
+    "rhythmHint": "Otkriveni položaji udaraca i taktova. Dodirnite vrijeme za pomak reprodukcije.",
+    "key": "Promjene tonaliteta",
+    "keyHint": "Otkriveni tonaliteti i mjesta na kojima počinju",
+    "loudness": "Glasnoća kroz vrijeme",
+    "loudnessHint": "Glasnoća · LUFS",
+    "instruments": "Aktivnost instrumenata",
+    "instrumentsHint": "Ocjene aktivnosti i otkriveni rasponi. Dodirnite i držite grafikon za pregled vrijednosti.",
+    "pace": "Gustoća note",
+    "paceHint": "Audio događaji / min · Razlikuje se od tempa",
+    "close": "Zatvori"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Pravila privatnosti",
+    "pageTitle": "SonicLens — Pravila privatnosti",
     "eyebrow": "Pravila privatnosti",
     "title": "Vaša glazba ostaje na vašem telefonu.",
-    "lead": "MusicAnalysis nema račun i ne šalje audio datoteke.\nAnaliza se odvija u cijelosti na vašem iPhoneu.",
+    "lead": "SonicLens nema račun i ne šalje audio datoteke.\nAnaliza se odvija u cijelosti na vašem iPhoneu.",
     "navSupportHint": "Ako trebate pomoć",
     "navSupport": "Podrška",
     "navSumHint": "Ključne točke",
@@ -39,12 +52,12 @@
     "navContact": "Kontakt",
     "metaTitle": "Osnovni podaci",
     "metaAppK": "Aplikacija",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Na snazi od",
     "metaUpdatedK": "Zadnje ažuriranje",
     "metaOwnerK": "Voditelj obrade",
-    "metaOwnerV": "Razvojni programer MusicAnalysisa (neovisan)",
+    "metaOwnerV": "Razvojni programer SonicLensa (neovisan)",
     "shortSummary": "Kroz aplikaciju ne prikupljamo osobne podatke. Analiza se odvija na uređaju. Ne dolazi do učitavanja zvuka, rezultata ni povijesti na naše poslužitelje. Ne koristimo analitičke, oglasne ni SDK-ove za praćenje.",
     "toc1": "1. Opseg",
     "toc2": "2. Podaci koje prikupljamo",
@@ -61,7 +74,7 @@
     "toc13": "13. Mjerodavno pravo",
     "toc14": "Kontakt",
     "s1Title": "1. Opseg ovih pravila",
-    "s1p1": "Ova pravila privatnosti objašnjavaju kako razvojni programer („mi“) postupa s informacijama kada koristite iOS aplikaciju MusicAnalysis („aplikacija“).",
+    "s1p1": "Ova pravila privatnosti objašnjavaju kako razvojni programer („mi“) postupa s informacijama kada koristite iOS aplikaciju SonicLens („aplikacija“).",
     "s1p2": "Aplikacija analizira glazbene datoteke koje odaberete na uređaju — tempo, tonalitet, strukturu, instrumente, glasnoću i povezane mjere. Izračun i pohrana rezultata ostaju na uređaju.",
     "s1p3": "Ova pravila odnose se samo na aplikaciju. Ne obuhvaćaju datoteke koje izvozite drugdje, sigurnosne kopije koje kontrolirate (npr. iCloud) ni usluge Apple App Storea.",
     "s2Title": "2. Informacije koje prikupljamo",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Pišite nam",
     "cSupportLink": "Stranica podrške",
     "cNote": "Odgovori se daju po najboljoj savjesti i rokovi odgovora nisu zajamčeni. Trenutno ne nudimo zaseban ugovor o obradi (DPA) ni individualni postupak sigurnosnog upitnika.",
-    "mailSubject": "[MusicAnalysis] Privatnost",
-    "metaDesc": "Pravila privatnosti MusicAnalysisa — glazbena analiza na uređaju. Bez računa, bez učitavanja, bez praćenja."
+    "mailSubject": "[SonicLens] Privatnost",
+    "metaDesc": "Pravila privatnosti SonicLensa — glazbena analiza na uređaju. Bez računa, bez učitavanja, bez praćenja."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Podrška",
+    "pageTitle": "SonicLens — Podrška",
     "eyebrow": "Podrška",
     "title": "Trebate pomoć?",
-    "lead": "MusicAnalysis analizira glazbene datoteke izravno na vašem iPhoneu.\nVaš zvuk i podaci analize ne napuštaju uređaj.",
+    "lead": "SonicLens analizira glazbene datoteke izravno na vašem iPhoneu.\nVaš zvuk i podaci analize ne napuštaju uređaj.",
     "navFaqHint": "Česta pitanja",
     "navFaq": "FAQ",
     "navHowHint": "Kako početi",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Pišite podršci",
     "contactPrivacyLink": "Pravila privatnosti",
     "contactNote": "Obično odgovaramo unutar nekoliko dana, ali odgovor nije zajamčen. Ne prilažite osobne podatke ni izvorne audio datoteke.",
-    "mailSubject": "[MusicAnalysis] Podrška",
+    "mailSubject": "[SonicLens] Podrška",
     "faq": [
       {
         "q": "Analiza se zaglavljuje ili se nikad ne završi",
@@ -196,6 +209,6 @@
         "a": "Provjerite mapu neželjene pošte. Odgovori se daju po najboljoj savjesti i rokovi odgovora nisu zajamčeni."
       }
     ],
-    "metaDesc": "Podrška za MusicAnalysis — FAQ, rješavanje problema i kontakt. Glazbena analiza na uređaju za iPhone."
+    "metaDesc": "Podrška za SonicLens — FAQ, rješavanje problema i kontakt. Glazbena analiza na uređaju za iPhone."
   }
 }

@@ -2,7 +2,7 @@
   "use strict";
 
   var PAGE = document.body.getAttribute("data-page") || "index";
-  var UPDATED = PAGE === "privacy" ? "2026-12-14" : "2026-09-14";
+  var UPDATED = PAGE === "privacy" ? "2026-12-14" : "2026-12-17";
   var CONTACT_EMAIL = "musicbunseiki@rarari.org";
   var STORAGE_KEY = "soniclens-lang";
   var DEFAULT_LOCALE = "ja";
@@ -42,6 +42,7 @@
     var v = String(raw).trim().replace(/_/g, "-").toLowerCase();
     if (!v) return null;
     if (LOWER_TO_CANONICAL[v]) return LOWER_TO_CANONICAL[v];
+    if (v === "es-419") return "es-MX";
     if (v.indexOf("zh") === 0) {
       return /hant|tw|hk|mo/.test(v) ? "zh-Hant" : "zh";
     }
@@ -81,7 +82,9 @@
     if (code === "zh-Hant") return "繁體中文";
     try {
       var names = new Intl.DisplayNames([code], { type: "language" });
-      return names.of(code) || code;
+      const language = code.split("-")[0];
+      const multiple = LOCALES.filter(item => item.split("-")[0] === language).length > 1;
+      return names.of(multiple ? code : language) || code;
     } catch (_) {
       return code;
     }
@@ -90,6 +93,7 @@
   function buildPicker() {
     var select = document.getElementById("langSelect");
     if (!select) return;
+    select.replaceChildren();
     LOCALES.forEach(function (code) {
       var option = document.createElement("option");
       option.value = code;
@@ -108,17 +112,7 @@
       .replace(/\{updated\}/g, UPDATED);
   }
 
-  const result = document.querySelector("#result");
-  const charts = document.querySelectorAll("[data-chart]");
-  function showChart(selected) {
-    const japanese = document.documentElement.lang === "ja";
-    charts.forEach((button) => {
-      button.setAttribute("aria-pressed", button === selected);
-    });
-    result.src = "assets/" + selected.dataset.chart + (japanese ? "-ja.webp" : "-en.webp");
-    result.alt = selected.textContent;
-  }
-  charts.forEach(button => button.addEventListener("click", () => showChart(button)));
+  const pageLinks = document.querySelectorAll('a[href^="./"], a[href^="support.html"], a[href^="privacy.html"]');
 
   function render(dict, code) {
     var strings = {};
@@ -142,20 +136,35 @@
       var key = el.getAttribute("data-i18n");
       var value = strings[key];
       if (typeof value === "string" && value) {
-        el.textContent = fillPlaceholders(value);
+        const text = fillPlaceholders(value);
+        el.textContent = text;
+        if (PAGE === "index" && key === "title" && text.includes("\n")) {
+          const [line, rest] = text.split("\n");
+          el.replaceChildren(line, document.createElement("br"), rest);
+        }
       }
     });
 
-    if (result) showChart(document.querySelector('[data-chart][aria-pressed="true"]'));
+    if (PAGE === "index") {
+      document.title = "SonicLens — " + strings.title.replace(/\n/g, "");
+      document.dispatchEvent(new CustomEvent("studio:language", { detail: { language: code, strings } }));
+    }
+
+    // Keep the same language when storage is unavailable or a link is shared.
+    pageLinks.forEach(link => {
+      const url = new URL(link.href);
+      url.searchParams.set("lang", code);
+      link.href = url.href;
+    });
 
     if (PAGE === "support" && Array.isArray(strings.faq)) {
       var faqList = document.getElementById("faqList");
       if (faqList) {
-        faqList.innerHTML = "";
+        faqList.replaceChildren();
         strings.faq.forEach(function (item) {
-          var wrap = document.createElement("article");
+          var wrap = document.createElement("details");
           wrap.className = "faq-item";
-          var q = document.createElement("h3");
+          var q = document.createElement("summary");
           q.className = "faq-q";
           q.textContent = item.q;
           var a = document.createElement("p");
@@ -180,6 +189,7 @@
     var select = document.getElementById("langSelect");
     if (select) {
       select.value = code;
+      document.querySelector(".language span").textContent = localeName(code);
       if (typeof strings.langLabel === "string" && strings.langLabel) {
         select.setAttribute("aria-label", strings.langLabel);
       }
@@ -187,10 +197,11 @@
   }
 
   var dictCache = {};
+  var requestId = 0;
 
   function loadDict(code) {
     if (dictCache[code]) return Promise.resolve(dictCache[code]);
-    return fetch("assets/locales/" + code + ".json")
+    return fetch("assets/locales/" + code + ".json?v=2")
       .then(function (res) {
         if (!res.ok) throw new Error(code + ": " + res.status);
         return res.json();
@@ -202,6 +213,7 @@
   }
 
   function applyLang(requested) {
+    var id = ++requestId;
     var code = normalizeLocale(requested) || detectLocale();
     return loadDict(code)
       .catch(function () {
@@ -209,7 +221,11 @@
         return loadDict(code);
       })
       .then(function (dict) {
+        if (id !== requestId) return;
         render(dict, code);
+        if (location.hash) {
+          document.getElementById(location.hash.slice(1))?.scrollIntoView();
+        }
         try {
           localStorage.setItem(STORAGE_KEY, code);
         } catch (_) {}
@@ -220,7 +236,7 @@
         } catch (_) {}
       })
       .catch(function (err) {
-        console.error("MusicAnalysis i18n:", err);
+        console.error("SonicLens i18n:", err);
       });
   }
 

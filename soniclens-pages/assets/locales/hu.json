@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Elemzés az eszközön",
-    "footerApple": "Az Apple és az App Store az Apple Inc. védjegyei. A MusicAnalysis-t egy független fejlesztő biztosítja, és nem áll kapcsolatban az Apple Inc.-vel.",
-    "footerCopy": "© {year} MusicAnalysis · Utolsó frissítés: {updated}",
+    "footerApple": "Az Apple és az App Store az Apple Inc. védjegyei. A SonicLens-t egy független fejlesztő biztosítja, és nem áll kapcsolatban az Apple Inc.-vel.",
+    "footerCopy": "© {year} SonicLens · Utolsó frissítés: {updated}",
     "footerHome": "Kezdőlap",
     "footerSupport": "Támogatás",
     "footerPrivacy": "Adatvédelem",
-    "langLabel": "Nyelv"
+    "langLabel": "Nyelv",
+    "results": "Elemzési eredmények"
   },
   "index": {
-    "chartTempo": "Tempó és hangnem",
-    "chartStructure": "Szerkezet",
-    "chartLoudness": "Hangerejesség",
-    "chartInstruments": "Hangszerek",
-    "eyebrow": "MusicAnalysis iPhone-ra",
     "title": "Fejtse meg a zenét.",
-    "lead": "Tempo, hangnem és dalstruktúra.\nVálasszon egy számot, és nézzen be a hangba.\nAz elemzés és a tárolás ezen az eszközön marad.",
+    "lead": "Tempó, hangnem és dalszerkezet.\nVálassz egy számot, és pillants a hang belsejébe.",
     "storeLabel": "Letöltés az App Store-ból",
-    "linksTitle": "Támogatás és adatvédelem",
-    "linksBody": "Használati tippek, gyakran ismételt kérdések és információk az adatok kezeléséről. A nyelvet a fenti menüből válthatja.",
     "supHint": "GYIK és kapcsolat",
     "supLabel": "Támogatás",
     "privHint": "Adatkezelés",
     "privLabel": "Adatvédelmi irányelvek",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — zenei elemzés az eszközön iPhone-ra. Tempo, hangnem, struktúra, hangszerek."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempó, hangnem és dalszerkezet. Válassz egy számot, és pillants a hang belsejébe.",
+    "formats": "Fájlokból · Több szám is lehet",
+    "play": "Lejátszás",
+    "pause": "Szünet",
+    "seek_back": "10 másodperc vissza",
+    "seek_forward": "10 másodperc előre",
+    "playback_position": "Lejátszási pozíció",
+    "structure": "Dalszerkezet",
+    "structureHint": "Válassz pozíciót, és hasonlítsd össze a közeli szakaszokat",
+    "rhythm": "Ütések és ütemek",
+    "rhythmHint": "Észlelt ütés- és ütempozíciók. Ugráshoz koppints egy időpontra.",
+    "key": "Hangnemváltások",
+    "keyHint": "Az észlelt hangnemek és kezdőpontjaik",
+    "loudness": "Hangerejesség az idő függvényében",
+    "loudnessHint": "Hangerejesség · LUFS",
+    "instruments": "Hangszerek aktivitása",
+    "instrumentsHint": "Aktivitási pontszámok és észlelt tartományok. Az értékekhez tartsd lenyomva a grafikont.",
+    "pace": "Hangsűrűség",
+    "paceHint": "Hangesemények / perc · Eltér a tempótól",
+    "close": "Bezárás"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Adatvédelmi irányelvek",
+    "pageTitle": "SonicLens — Adatvédelmi irányelvek",
     "eyebrow": "Adatvédelmi irányelvek",
     "title": "A zenéje a telefonján marad.",
-    "lead": "A MusicAnalysis-nek nincs fiókja, és nem küld fel hangfájlokat.\nAz elemzés teljes egészében az iPhone-ján történik.",
+    "lead": "A SonicLens-nek nincs fiókja, és nem küld fel hangfájlokat.\nAz elemzés teljes egészében az iPhone-ján történik.",
     "navSupportHint": "Ha segítségre van szüksége",
     "navSupport": "Támogatás",
     "navSumHint": "Lényeg",
@@ -39,12 +52,12 @@
     "navContact": "Kapcsolat",
     "metaTitle": "Alapadatok",
     "metaAppK": "Alkalmazás",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Hatálybalépés",
     "metaUpdatedK": "Utolsó frissítés",
     "metaOwnerK": "Adatkezelő",
-    "metaOwnerV": "A MusicAnalysis fejlesztője (független)",
+    "metaOwnerV": "A SonicLens fejlesztője (független)",
     "shortSummary": "Az alkalmazáson keresztül nem gyűjtünk személyes adatokat. Az elemzés az eszközön történik. Nincs hang-, eredmény- vagy előzményfeltöltés a szervereinkre. Nem használunk analitikai, reklám- vagy követési SDK-kat.",
     "toc1": "1. Hatály",
     "toc2": "2. Gyűjtött adatok",
@@ -61,7 +74,7 @@
     "toc13": "13. Alkalmazandó jog",
     "toc14": "Kapcsolat",
     "s1Title": "1. Jelen irányelvek hatálya",
-    "s1p1": "Jelen adatvédelmi irányelvek ismertetik, hogy a fejlesztő („mi”) hogyan kezeli az információkat, amikor az iOS MusicAnalysis alkalmazást („az alkalmazás”) használja.",
+    "s1p1": "Jelen adatvédelmi irányelvek ismertetik, hogy a fejlesztő („mi”) hogyan kezeli az információkat, amikor az iOS SonicLens alkalmazást („az alkalmazás”) használja.",
     "s1p2": "Az alkalmazás az Ön által kiválasztott zenei fájlokat az eszközön elemzi — tempó, hangnem, struktúra, hangszerek, hangerő és kapcsolódó mérések. A számítás és az eredmények tárolása az eszközön marad.",
     "s1p3": "Jelen irányelvek csak az alkalmazásra vonatkoznak. Nem terjednek ki az Ön által máshová exportált fájlokra, az Ön által kezelt biztonsági mentésekre (pl. iCloud) vagy az Apple App Store szolgáltatásaira.",
     "s2Title": "2. Gyűjtött információk",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Írjon nekünk",
     "cSupportLink": "Támogatási oldal",
     "cNote": "A válaszokat a legjobb szándékunk szerint adjuk, a válaszidő nem garantált. Jelenleg nem kínálunk külön adatfeldolgozási megállapodást (DPA) vagy egyéni biztonsági kérdőív-folyamatot.",
-    "mailSubject": "[MusicAnalysis] Adatvédelem",
-    "metaDesc": "MusicAnalysis adatvédelmi irányelvek — zenei elemzés az eszközön. Nincs fiók, nincs feltöltés, nincs követés."
+    "mailSubject": "[SonicLens] Adatvédelem",
+    "metaDesc": "SonicLens adatvédelmi irányelvek — zenei elemzés az eszközön. Nincs fiók, nincs feltöltés, nincs követés."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Támogatás",
+    "pageTitle": "SonicLens — Támogatás",
     "eyebrow": "Támogatás",
     "title": "Segítségre van szüksége?",
-    "lead": "A MusicAnalysis közvetlenül az iPhone-ján elemzi a zenei fájlokat.\nA hangja és az elemzési adatai nem hagyják el az eszközt.",
+    "lead": "A SonicLens közvetlenül az iPhone-ján elemzi a zenei fájlokat.\nA hangja és az elemzési adatai nem hagyják el az eszközt.",
     "navFaqHint": "Gyakran ismételt kérdések",
     "navFaq": "GYIK",
     "navHowHint": "Első lépések",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Írjon a támogatásnak",
     "contactPrivacyLink": "Adatvédelmi irányelvek",
     "contactNote": "Általában néhány napon belül válaszolunk, de a válasz nem garantált. Kérjük, ne csatoljon személyes adatokat vagy eredeti hangfájlokat.",
-    "mailSubject": "[MusicAnalysis] Támogatás",
+    "mailSubject": "[SonicLens] Támogatás",
     "faq": [
       {
         "q": "Az elemzés elakad vagy soha nem fejeződik be",
@@ -196,6 +209,6 @@
         "a": "Kérjük, ellenőrizze a spam mappát. A válaszokat a legjobb szándékunk szerint adjuk, a válaszidő nem garantált."
       }
     ],
-    "metaDesc": "MusicAnalysis támogatás — GYIK, hibaelhárítás és kapcsolat. Zenei elemzés az eszközön iPhone-ra."
+    "metaDesc": "SonicLens támogatás — GYIK, hibaelhárítás és kapcsolat. Zenei elemzés az eszközön iPhone-ra."
   }
 }

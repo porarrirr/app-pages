@@ -1,33 +1,46 @@
 {
   "shared": {
     "onDevice": "端末内で解析",
-    "footerApple": "Apple および App Store は Apple Inc. の商標です。MusicAnalysis は Apple Inc. とは独立した開発者が提供するアプリです。",
-    "footerCopy": "© {year} MusicAnalysis · 最終更新 {updated}",
+    "footerApple": "Apple および App Store は Apple Inc. の商標です。SonicLens は Apple Inc. とは独立した開発者が提供するアプリです。",
+    "footerCopy": "© {year} SonicLens · 最終更新 {updated}",
     "footerHome": "ホーム",
     "footerSupport": "サポート",
     "footerPrivacy": "プライバシー",
-    "langLabel": "言語"
+    "langLabel": "言語",
+    "results": "解析結果"
   },
   "index": {
-    "chartTempo": "BPM・キー",
-    "chartStructure": "曲の構成",
-    "chartLoudness": "ラウドネス",
-    "chartInstruments": "楽器の出現",
-    "eyebrow": "MusicAnalysis for iPhone",
-    "title": "音楽を、読み解く。",
-    "lead": "テンポ、キー、曲の構成。\n気になる曲を選んで、音の中身を見てみよう。\n解析と保存はこの端末内で行います。",
+    "title": "音楽を、\n読み解く。",
+    "lead": "テンポ、キー、曲の構成を端末内で解析。\n区間を選んで、聴き比べられます。",
     "storeLabel": "App Store で入手",
-    "linksTitle": "サポート・ポリシー",
-    "linksBody": "使い方やよくある質問、データの取り扱いについてご案内しています。言語は上のボタンで切り替えられます。",
     "supHint": "FAQ・問い合わせ",
     "supLabel": "サポート",
     "privHint": "データの扱い",
     "privLabel": "プライバシーポリシー",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — iPhone向け音楽解析アプリ。テンポ・キー・構成・楽器を端末内で解析。"
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLensはiPhoneとiPadで楽曲を解析するアプリです。テンポ、キー、曲の構成、音量や楽器の変化を、曲を聴きながら確認できます。",
+    "formats": "音声・動画ファイルに対応",
+    "play": "再生",
+    "pause": "一時停止",
+    "seek_back": "10秒戻る",
+    "seek_forward": "10秒進む",
+    "playback_position": "再生位置",
+    "structure": "曲の構成",
+    "structureHint": "曲の中で気になる区間を選んで、前後のパートを聴き比べられます。",
+    "rhythm": "拍と小節",
+    "rhythmHint": "検出した拍や小節をタップすると、その位置から再生できます。",
+    "key": "キーの変化",
+    "keyHint": "曲の途中でキーが変わる位置を、時間と一緒に確認できます。",
+    "loudness": "音量の変化",
+    "loudnessHint": "瞬間と短期のラウドネスを、曲の流れに沿って見比べられます。",
+    "instruments": "楽器の出現",
+    "instrumentsHint": "ボーカル、ドラム、ベースがどの区間で目立つかをグラフで確認できます。",
+    "pace": "音の密度",
+    "paceHint": "1分あたりに検出した音の数から、曲の密度の変化を読み取れます。",
+    "close": "閉じる"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — プライバシーポリシー",
+    "pageTitle": "SonicLens — プライバシーポリシー",
     "eyebrow": "プライバシーポリシー",
     "title": "音源はお使いの端末に保存されます。",
     "lead": "音源と解析結果は端末に保存し、開発者のサーバーには送りません。書き出し先やOSのバックアップはご自身で管理できます。",
@@ -39,12 +52,12 @@
     "navContact": "連絡先",
     "metaTitle": "基本情報",
     "metaAppK": "アプリ名",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "発効日",
     "metaUpdatedK": "最終更新",
     "metaOwnerK": "提供者",
-    "metaOwnerV": "MusicAnalysis 開発者（個人開発）",
+    "metaOwnerV": "SonicLens 開発者（個人開発）",
     "shortSummary": "収集する個人情報はありません。解析は端末内で完結し、音源・解析結果・履歴を当方サーバーへ送信する機能は実装していません。広告SDK・解析SDK・トラッキングSDKも利用していません。",
     "toc1": "1. 概要",
     "toc2": "2. 収集する情報",
@@ -61,7 +74,7 @@
     "toc13": "13. 準拠法",
     "toc14": "連絡先",
     "s1Title": "1. 本ポリシーの範囲",
-    "s1p1": "このプライバシーポリシー（以下「本ポリシー」）は、iOS アプリ「MusicAnalysis」（以下「本アプリ」）の利用における、開発者（以下「当方」）の情報の取扱いについて説明するものです。",
+    "s1p1": "このプライバシーポリシー（以下「本ポリシー」）は、iOS アプリ「SonicLens」（以下「本アプリ」）の利用における、開発者（以下「当方」）の情報の取扱いについて説明するものです。",
     "s1p2": "本アプリは、iPhone 端末に保存されている音楽ファイルを選択し、端末上でテンポ・キー・曲構成・楽器・ラウドネス等を解析するツールです。解析の計算はすべて端末上で行われ、結果も端末内に保存されます。",
     "s1p3": "本ポリシーは本アプリにのみ適用されます。あなたが自ら別のサービスへ書き出したファイルや、iCloud 等の外部バックアップ、App Store 自体の取扱いには適用されません。",
     "s2Title": "2. 当方が収集する情報",
@@ -120,14 +133,14 @@
     "cEmailLabel": "メールで問い合わせる",
     "cSupportLink": "サポートページ",
     "cNote": "法令に基づくご請求には必要に応じて本人確認のうえ対応します。",
-    "mailSubject": "[MusicAnalysis] Privacy",
-    "metaDesc": "MusicAnalysis プライバシーポリシー — 端末内音楽解析。アカウント・アップロード・トラッキングなし。"
+    "mailSubject": "[SonicLens] Privacy",
+    "metaDesc": "SonicLens プライバシーポリシー — 端末内音楽解析。アカウント・アップロード・トラッキングなし。"
   },
   "support": {
-    "pageTitle": "MusicAnalysis — サポート",
+    "pageTitle": "SonicLens — サポート",
     "eyebrow": "サポート",
-    "title": "困ったときは、ここから。",
-    "lead": "MusicAnalysis は、iPhone に取り込んだ音源をその場で解析するアプリです。\n解析データも音源も、あなたの端末から出ていきません。",
+    "title": "使い方とよくある質問",
+    "lead": "ファイルの選び方から、解析結果の見方や書き出し方まで。",
     "navFaqHint": "よくある質問",
     "navFaq": "FAQ",
     "navHowHint": "はじめ方",
@@ -136,19 +149,19 @@
     "navContact": "問い合わせ",
     "navPrivacyHint": "データの扱い",
     "navPrivacy": "プライバシー",
-    "howTitle": "使い方のながれ",
-    "howIntroTitle": "3タップで、音の中身が見える",
-    "howIntroBody": "アカウントもサーバー送信もありません。ファイルを選ぶ → 解析を待つ → 結果を見る、だけです。",
+    "howTitle": "はじめに",
+    "howIntroTitle": "音源を選んで、聴きながら確認する",
+    "howIntroBody": "iPhoneやiPadに保存した音声・動画ファイルを使えます。",
     "how1T": "曲を選ぶ",
-    "how1B": "ファイルAppから、1曲または複数の音楽ファイルを選びます。",
+    "how1B": "「ファイルを選択」をタップし、解析したい音声や動画を選びます。複数のファイルも選べます。",
     "how2T": "端末内で解析",
     "how2B": "テンポ、キー、構成、楽器、音量をその場で計算します。",
     "how3T": "結果を見る",
-    "how3B": "ライブラリに保存され、いつでも開いて再生しながら確認できます。",
+    "how3B": "「構造」で区間を選び、聴きたい位置へ移動できます。解析結果は履歴から開き直せます。",
     "how4T": "書き出す",
     "how4B": "必要なときだけ、解析結果を JSON ファイルとして保存できます。",
     "formatsTitle": "対応フォーマット",
-    "formatsBody": "MP3 / AAC / WAV / AIFF / M4A / MP4 / MOV に対応しています。iPhone のファイルApp、または共有シート経由で選択できます。",
+    "formatsBody": "MP3 / AAC / WAV / AIFF / M4A / MP4 / MOV に対応しています。iPhoneやiPadのファイルApp、または共有シート経由で選択できます。",
     "drmBody": "Apple Music やその他の DRM で保護された曲は、iOS の制約により解析できません。保護のない音源ファイルをご用意ください。",
     "faqTitle": "よくある質問",
     "limitsTitle": "解析結果について",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "メールで問い合わせる",
     "contactPrivacyLink": "プライバシーポリシー",
     "contactNote": "通常は数日以内に返信しますが、必ず返信することをお約束するものではありません。個人情報や音源そのものは添付しないでください。",
-    "mailSubject": "[MusicAnalysis] Support",
+    "mailSubject": "[SonicLens] Support",
     "faq": [
       {
         "q": "解析が終わらない、または途中で止まる",
@@ -181,7 +194,7 @@
       },
       {
         "q": "アプリを消したらデータはどうなる？",
-        "a": "MusicAnalysis のデータは端末内に保存されています。アプリをアンインストールすると、解析履歴と保存音源も一緒に消えます。必要なら先に「まとめて書き出す」で JSON を保存してください。"
+        "a": "SonicLens のデータは端末内に保存されています。アプリをアンインストールすると、解析履歴と保存音源も一緒に消えます。必要なら先に「まとめて書き出す」で JSON を保存してください。"
       },
       {
         "q": "課金・サブスクリプションはありますか？",
@@ -196,6 +209,6 @@
         "a": "迷惑メールフォルダをご確認ください。返信はベストエフォートであり、応答時間の保証はしていません。"
       }
     ],
-    "metaDesc": "MusicAnalysis サポート — FAQ・トラブルシューティング・お問い合わせ。iPhone向け端末内音楽解析。"
+    "metaDesc": "iPhone・iPad向けの音楽解析アプリSonicLensの使い方と、よくある質問、お問い合わせ先。"
   }
 }

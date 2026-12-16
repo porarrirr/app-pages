@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Analisis pada peranti",
-    "footerApple": "Apple dan App Store ialah tanda dagangan Apple Inc. MusicAnalysis disediakan oleh pembangun bebas dan tidak berkaitan dengan Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Kemas kini terakhir {updated}",
+    "footerApple": "Apple dan App Store ialah tanda dagangan Apple Inc. SonicLens disediakan oleh pembangun bebas dan tidak berkaitan dengan Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Kemas kini terakhir {updated}",
     "footerHome": "Laman utama",
     "footerSupport": "Sokongan",
     "footerPrivacy": "Privasi",
-    "langLabel": "Bahasa"
+    "langLabel": "Bahasa",
+    "results": "Hasil analisis"
   },
   "index": {
-    "chartTempo": "Tempo & kunci",
-    "chartStructure": "Struktur",
-    "chartLoudness": "Kelantangan",
-    "chartInstruments": "Instrumen",
-    "eyebrow": "MusicAnalysis untuk iPhone",
     "title": "Rungkai muzik.",
-    "lead": "Tempo, nada dan struktur lagu.\nPilih trek dan intai ke dalam bunyi.\nAnalisis dan storan kekal pada peranti ini.",
+    "lead": "Tempo, kunci dan struktur lagu.\nPilih trek dan intai isi bunyinya.",
     "storeLabel": "Muat turun di App Store",
-    "linksTitle": "Sokongan & Privasi",
-    "linksBody": "Cari petua penggunaan, soalan lazim dan maklumat tentang cara kami mengendalikan data anda. Tukar bahasa daripada menu di atas.",
     "supHint": "FAQ & hubungi",
     "supLabel": "Sokongan",
     "privHint": "Pemprosesan data",
     "privLabel": "Dasar Privasi",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — analisis muzik pada peranti untuk iPhone. Tempo, nada, struktur, instrumen."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, kunci dan struktur lagu. Pilih trek dan intai isi bunyinya.",
+    "formats": "Daripada Fail · Berbilang lagu",
+    "play": "Main",
+    "pause": "Jeda",
+    "seek_back": "Undur 10 saat",
+    "seek_forward": "Maju 10 saat",
+    "playback_position": "Kedudukan main balik",
+    "structure": "Struktur lagu",
+    "structureHint": "Pilih kedudukan dan bandingkan bahagian berdekatan",
+    "rhythm": "Rentak dan bar",
+    "rhythmHint": "Kedudukan rentak dan bar yang dikesan. Ketik masa untuk melompat.",
+    "key": "Perubahan kunci",
+    "keyHint": "Kunci yang dikesan dan di mana ia bermula",
+    "loudness": "Kelantangan dari semasa ke semasa",
+    "loudnessHint": "Kelantangan · LUFS",
+    "instruments": "Aktiviti instrumen",
+    "instrumentsHint": "Skor aktiviti dan julat yang dikesan. Sentuh dan tahan carta untuk memeriksa nilai.",
+    "pace": "Ketumpatan nota",
+    "paceHint": "Peristiwa audio / min · Berbeza daripada tempo",
+    "close": "Tutup"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Dasar Privasi",
+    "pageTitle": "SonicLens — Dasar Privasi",
     "eyebrow": "Dasar Privasi",
     "title": "Muzik anda kekal pada telefon anda.",
-    "lead": "MusicAnalysis tiada akaun dan tidak memuat naik fail audio.\nAnalisis berlaku sepenuhnya pada iPhone anda.",
+    "lead": "SonicLens tiada akaun dan tidak memuat naik fail audio.\nAnalisis berlaku sepenuhnya pada iPhone anda.",
     "navSupportHint": "Jika anda perlukan bantuan",
     "navSupport": "Sokongan",
     "navSumHint": "Perkara penting",
@@ -39,12 +52,12 @@
     "navContact": "Hubungi",
     "metaTitle": "Maklumat asas",
     "metaAppK": "Aplikasi",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Berkuat kuasa",
     "metaUpdatedK": "Kemas kini terakhir",
     "metaOwnerK": "Pengawal data",
-    "metaOwnerV": "Pembangun MusicAnalysis (bebas)",
+    "metaOwnerV": "Pembangun SonicLens (bebas)",
     "shortSummary": "Kami tidak mengumpul data peribadi melalui aplikasi. Analisis berlaku pada peranti. Audio, hasil atau sejarah tidak dimuat naik ke pelayan kami. Kami tidak menggunakan SDK analitik, iklan atau penjejakan.",
     "toc1": "1. Skop",
     "toc2": "2. Maklumat yang kami kumpul",
@@ -61,7 +74,7 @@
     "toc13": "13. Undang-undang yang berkuat kuasa",
     "toc14": "Hubungi",
     "s1Title": "1. Skop dasar ini",
-    "s1p1": "Dasar Privasi ini menerangkan cara pembangun (“kami”) memproses maklumat apabila anda menggunakan aplikasi MusicAnalysis untuk iOS (“Aplikasi”).",
+    "s1p1": "Dasar Privasi ini menerangkan cara pembangun (“kami”) memproses maklumat apabila anda menggunakan aplikasi SonicLens untuk iOS (“Aplikasi”).",
     "s1p2": "Aplikasi menganalisis fail muzik yang anda pilih pada peranti — tempo, nada, struktur, instrumen, kelantangan dan ukuran berkaitan. Pengiraan dan storan hasil kekal pada peranti.",
     "s1p3": "Dasar ini hanya terpakai kepada Aplikasi. Ia tidak meliputi fail yang anda eksport ke tempat lain, sandaran yang anda kawal (cth. iCloud), atau perkhidmatan App Store Apple.",
     "s2Title": "2. Maklumat yang kami kumpul",
@@ -120,14 +133,14 @@
     "cEmailLabel": "E-mel kami",
     "cSupportLink": "Halaman sokongan",
     "cNote": "Balasan diberikan dengan usaha terbaik dan masa balasan tidak dijamin. Pada masa ini kami tidak menawarkan perjanjian pemprosesan data (DPA) berasingan atau proses soal selidik keselamatan tersuai.",
-    "mailSubject": "[MusicAnalysis] Privasi",
-    "metaDesc": "Dasar Privasi MusicAnalysis — analisis muzik pada peranti. Tiada akaun, tiada muat naik, tiada penjejakan."
+    "mailSubject": "[SonicLens] Privasi",
+    "metaDesc": "Dasar Privasi SonicLens — analisis muzik pada peranti. Tiada akaun, tiada muat naik, tiada penjejakan."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Sokongan",
+    "pageTitle": "SonicLens — Sokongan",
     "eyebrow": "Sokongan",
     "title": "Perlukan bantuan?",
-    "lead": "MusicAnalysis menganalisis fail muzik secara langsung pada iPhone anda.\nAudio dan data analisis anda tidak meninggalkan peranti.",
+    "lead": "SonicLens menganalisis fail muzik secara langsung pada iPhone anda.\nAudio dan data analisis anda tidak meninggalkan peranti.",
     "navFaqHint": "Soalan lazim",
     "navFaq": "FAQ",
     "navHowHint": "Bermula",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "E-mel sokongan",
     "contactPrivacyLink": "Dasar Privasi",
     "contactNote": "Kami biasanya membalas dalam beberapa hari, tetapi balasan tidak dijamin. Sila jangan lampirkan data peribadi atau fail audio asal.",
-    "mailSubject": "[MusicAnalysis] Sokongan",
+    "mailSubject": "[SonicLens] Sokongan",
     "faq": [
       {
         "q": "Analisis tergantung atau tidak pernah selesai",
@@ -196,6 +209,6 @@
         "a": "Sila semak folder spam. Balasan diberikan dengan usaha terbaik dan masa balasan tidak dijamin."
       }
     ],
-    "metaDesc": "Sokongan MusicAnalysis — FAQ, penyelesaian masalah dan hubungi. Analisis muzik pada peranti untuk iPhone."
+    "metaDesc": "Sokongan SonicLens — FAQ, penyelesaian masalah dan hubungi. Analisis muzik pada peranti untuk iPhone."
   }
 }

@@ -1,71 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="dark" />
-  <meta name="robots" content="index,follow" />
-  <meta name="apple-itunes-app" content="app-id=6811630829" />
-  <title>MusicAnalysis</title>
-  <meta name="description" content="MusicAnalysis — on-device music analysis for iPhone. Tempo, key, structure, instruments." />
-  <link rel="stylesheet" href="assets/styles.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23637A99'/%3E%3Cpath d='M8 16h2l2-5 3 10 3-8 2 3h4' stroke='white' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="../showcase.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="apple-itunes-app" content="app-id=6811630829">
+  <title>SonicLens — 楽曲を解析</title>
+  <meta name="description" content="SonicLensはiPhoneとiPadで楽曲を解析するアプリです。テンポ、キー、曲の構成、音量や楽器の変化を、曲を聴きながら確認できます。">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/styles.css?v=2">
 </head>
-<body data-showcase="analysis" data-page="index">
-  <div class="page">
-    <header class="topbar">
-      <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M3 12h2l2-6 3 12 3-9 2 3h6"/></svg>
-        </span>
-        MusicAnalysis
-      </a>
-      <span class="badge-lock">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-        <span data-i18n="onDevice"></span>
-      </span>
-    </header>
-
-    <div class="lang-switch">
-      <select id="langSelect"></select>
-    </div>
-
-    <section class="hero">
-      <div class="analysis-copy">
-      <p class="hero-eyebrow" data-i18n="eyebrow"></p>
-      <h1 data-i18n="title"></h1>
-      <p class="hero-lead" data-i18n="lead"></p>
-      <p style="margin-top:20px">
-        <a class="btn" data-i18n="storeLabel" href="https://apps.apple.com/app/id6811630829" rel="noopener">App Store</a>
-      </p>
+<body data-page="index">
+  <header class="topbar wrap">
+    <a class="brand" href="./" dir="ltr"><svg width="29" height="26" viewBox="0 0 29 26" fill="currentColor" aria-hidden="true"><path d="M0 8h4v10H0zM6.2 4h4v18h-4zM12.4 0h4v26h-4zM18.6 4h4v18h-4zM24.8 8h4v10h-4z"/></svg>SonicLens</a>
+    <nav>
+      <a href="#results" data-i18n="results">解析結果</a>
+      <a href="support.html" data-i18n="footerSupport">サポート</a>
+      <a href="privacy.html" data-i18n="footerPrivacy">プライバシー</a>
+    </nav>
+    <label class="language">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>
+      <span dir="auto" aria-hidden="true">日本語</span>
+      <select id="langSelect" dir="auto" aria-label="言語"><option value="ja">日本語</option></select>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </label>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="intro">
+        <div class="eyebrow"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.6" y="10" width="14.8" height="11.2" rx="2"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 15v2"/></svg><span data-i18n="onDevice">端末内で解析</span><span class="platform" dir="ltr">iPhone &amp; iPad</span></div>
+        <h1 data-i18n="title">音楽を、<br>読み解く。</h1>
+        <p class="lead" data-i18n="lead">テンポ、キー、曲の構成を端末内で解析。
+区間を選んで、聴き比べられます。</p>
+        <a class="btn download" href="https://apps.apple.com/app/id6811630829" rel="noopener"><span data-i18n="storeLabel">App Store で入手</span><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <p class="formats" data-i18n="formats">音声・動画ファイルに対応</p>
       </div>
-      <div class="analyzer" dir="ltr">
-        <img id="result" src="assets/tempo-ja.webp" alt="BPM / Key" width="565" height="1200">
-        <div class="metrics" role="group" aria-label="MusicAnalysis">
-          <button data-chart="tempo" data-i18n="chartTempo" aria-pressed="true">BPM / Key</button>
-          <button data-chart="timeline" data-i18n="chartStructure" aria-pressed="false">Timeline</button>
-          <button data-chart="loudness" data-i18n="chartLoudness" aria-pressed="false">LUFS</button>
-          <button data-chart="tracks" data-i18n="chartInstruments" aria-pressed="false">Tracks</button>
+      <div class="sleeve" aria-hidden="true">
+        <img src="assets/vinyl.webp" alt="" width="1440" height="1440" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="player" aria-label="Paper Groove">
+      <audio id="sample" preload="none" src="assets/paper-groove.mp3"></audio>
+      <div class="transport wrap" dir="ltr">
+        <div class="track">
+          <strong>Paper Groove</strong>
+          <span>128 BPM <i>·</i> C Major</span>
+        </div>
+        <div class="controls">
+          <button id="back" aria-label="10秒戻る"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 8 5l4 3M8 5h4a8.5 8.5 0 1 1-7.7 4.9"/><text x="12" y="16.5" font-weight="750" font-size="9" stroke="none" fill="currentColor" text-anchor="middle">10</text></svg></button>
+          <button id="play" aria-label="再生"><svg class="play" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.9q0-1.8 1.6-.9l12 7q1.6 1 0 2l-12 7q-1.6.9-1.6-.9Z" fill="currentColor" stroke="none"/></svg><svg class="pause" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14" stroke-width="5" stroke-linecap="butt"/></svg></button>
+          <button id="forward" aria-label="10秒進む"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(24 0) scale(-1 1)"><path d="M12 2 8 5l4 3M8 5h4a8.5 8.5 0 1 1-7.7 4.9"/></g><text x="12" y="16.5" font-weight="750" font-size="9" stroke="none" fill="currentColor" text-anchor="middle">10</text></svg></button>
+        </div>
+        <div class="position">
+          <span id="elapsed">0:00</span>
+          <div class="wave">
+            <canvas aria-hidden="true"></canvas>
+            <input id="seek" aria-label="再生位置" type="range" min="0" max="30" step="0.1" value="0">
+          </div>
+          <span id="total">0:30</span>
         </div>
       </div>
     </section>
 
-    <section class="card">
-      <h2 data-i18n="linksTitle"></h2>
-      <p data-i18n="linksBody"></p>
-      <div class="page-nav" style="margin-top:16px">
-        <a href="support.html"><small data-i18n="supHint"></small><span data-i18n="supLabel"></span></a>
-        <a href="privacy.html"><small data-i18n="privHint"></small><span data-i18n="privLabel"></span></a>
+    <section class="tour wrap" id="results">
+      <div class="tour-top">
+        <h2 data-i18n="results">解析結果</h2>
+        <div class="devices" dir="ltr">
+          <button data-device="iphone" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.8h2"/></svg>iPhone</button>
+          <button data-device="ipad" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="4" width="21" height="16" rx="2"/><path d="M10 17h4"/></svg>iPad</button>
+        </div>
+      </div>
+      <div class="showcase">
+        <div class="panels">
+          <button type="button" data-panel="structure" aria-pressed="true">
+            <span class="number" aria-hidden="true">01</span><span data-i18n="structure">曲の構成</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+          <button type="button" data-panel="rhythm" aria-pressed="false">
+            <span class="number" aria-hidden="true">02</span><span data-i18n="rhythm">拍と小節</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+          <button type="button" data-panel="key" aria-pressed="false">
+            <span class="number" aria-hidden="true">03</span><span data-i18n="key">キーの変化</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+          <button type="button" data-panel="loudness" aria-pressed="false">
+            <span class="number" aria-hidden="true">04</span><span data-i18n="loudness">音量の変化</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+          <button type="button" data-panel="instruments" aria-pressed="false">
+            <span class="number" aria-hidden="true">05</span><span data-i18n="instruments">楽器の出現</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+          <button type="button" data-panel="pace" aria-pressed="false">
+            <span class="number" aria-hidden="true">06</span><span data-i18n="pace">音の密度</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+        <figure>
+          <button class="screen" type="button" aria-haspopup="dialog" data-size="ipad">
+            <img alt="SonicLens · iPad · 曲の構成" width="1668" height="1119" loading="lazy" src="assets/screens/ja/ipad-structure.webp">
+          </button>
+          <figcaption aria-live="polite" aria-atomic="true"></figcaption>
+        </figure>
       </div>
     </section>
 
-    <footer class="footer">
-      <p data-i18n="footerApple"></p>
-      <p data-i18n="footerCopy"></p>
-    </footer>
-  </div>
+    <nav class="resources wrap">
+      <a href="support.html"><small data-i18n="supHint">FAQ・問い合わせ</small><span data-i18n="supLabel">サポート</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      <a href="privacy.html"><small data-i18n="privHint">データの扱い</small><span data-i18n="privLabel">プライバシーポリシー</span><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </nav>
+  </main>
+  <dialog id="viewer" aria-labelledby="preview-title">
+    <form method="dialog">
+      <strong id="preview-title"></strong>
+      <button type="submit" aria-label="閉じる" autofocus>×</button>
+    </form>
+    <div><img alt=""></div>
+  </dialog>
+  <script src="assets/studio.js"></script>
 
-  <script src="assets/i18n.js"></script>
+  <footer class="footer wrap">
+    <div class="footer-top">
+      <a class="brand" href="./" dir="ltr"><svg width="29" height="26" viewBox="0 0 29 26" fill="currentColor" aria-hidden="true"><path d="M0 8h4v10H0zM6.2 4h4v18h-4zM12.4 0h4v26h-4zM18.6 4h4v18h-4zM24.8 8h4v10h-4z"/></svg>SonicLens</a>
+      <nav>
+        <a href="./" data-i18n="footerHome">ホーム</a>
+        <a href="support.html" data-i18n="footerSupport">サポート</a>
+        <a href="privacy.html" data-i18n="footerPrivacy">プライバシー</a>
+      </nav>
+    </div>
+    <p data-i18n="footerApple">Apple および App Store は Apple Inc. の商標です。SonicLens は Apple Inc. とは独立した開発者が提供するアプリです。</p>
+    <p data-i18n="footerCopy">© 2026 SonicLens</p>
+  </footer>
+  <script src="assets/i18n.js?v=2"></script>
 </body>
 </html>

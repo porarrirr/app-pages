@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Phân tích trên thiết bị",
-    "footerApple": "Apple và App Store là nhãn hiệu của Apple Inc. MusicAnalysis được cung cấp bởi một nhà phát triển độc lập và không liên quan đến Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Cập nhật lần cuối {updated}",
+    "footerApple": "Apple và App Store là nhãn hiệu của Apple Inc. SonicLens được cung cấp bởi một nhà phát triển độc lập và không liên quan đến Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Cập nhật lần cuối {updated}",
     "footerHome": "Trang chủ",
     "footerSupport": "Hỗ trợ",
     "footerPrivacy": "Quyền riêng tư",
-    "langLabel": "Ngôn ngữ"
+    "langLabel": "Ngôn ngữ",
+    "results": "Kết quả phân tích"
   },
   "index": {
-    "chartTempo": "Tempo & giọng",
-    "chartStructure": "Cấu trúc",
-    "chartLoudness": "Độ lớn",
-    "chartInstruments": "Nhạc cụ",
-    "eyebrow": "MusicAnalysis cho iPhone",
     "title": "Nhìn thấu âm nhạc.",
-    "lead": "Tempo, tông và cấu trúc bài hát.\nChọn một bản nhạc và nhìn vào bên trong âm thanh.\nPhân tích và lưu trữ ở lại trên thiết bị này.",
+    "lead": "Tempo, giọng và cấu trúc bài hát.\nChọn một bài và nhìn vào bên trong âm thanh.",
     "storeLabel": "Tải trên App Store",
-    "linksTitle": "Hỗ trợ và Quyền riêng tư",
-    "linksBody": "Tìm mẹo sử dụng, câu hỏi thường gặp và thông tin về cách chúng tôi xử lý dữ liệu của bạn. Đổi ngôn ngữ từ menu ở trên.",
     "supHint": "FAQ và liên hệ",
     "supLabel": "Hỗ trợ",
     "privHint": "Xử lý dữ liệu",
     "privLabel": "Chính sách quyền riêng tư",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — phân tích nhạc trên thiết bị cho iPhone. Tempo, tông, cấu trúc, nhạc cụ."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, giọng và cấu trúc bài hát. Chọn một bài và nhìn vào bên trong âm thanh.",
+    "formats": "Từ Tệp · Nhiều bài",
+    "play": "Phát",
+    "pause": "Tạm dừng",
+    "seek_back": "Tua lùi 10 giây",
+    "seek_forward": "Tua tới 10 giây",
+    "playback_position": "Vị trí phát",
+    "structure": "Cấu trúc bài hát",
+    "structureHint": "Chọn một vị trí và so sánh các đoạn lân cận",
+    "rhythm": "Phách và ô nhịp",
+    "rhythmHint": "Vị trí phách và ô nhịp đã phát hiện. Chạm vào thời gian để tua đến.",
+    "key": "Chuyển giọng",
+    "keyHint": "Các giọng được phát hiện và vị trí bắt đầu",
+    "loudness": "Độ lớn theo thời gian",
+    "loudnessHint": "Độ lớn · LUFS",
+    "instruments": "Hoạt động nhạc cụ",
+    "instrumentsHint": "Điểm hoạt động và khoảng phát hiện. Chạm và giữ biểu đồ để xem giá trị.",
+    "pace": "Mật độ nốt",
+    "paceHint": "Sự kiện âm thanh / phút · Khác với tempo",
+    "close": "Đóng"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Chính sách quyền riêng tư",
+    "pageTitle": "SonicLens — Chính sách quyền riêng tư",
     "eyebrow": "Chính sách quyền riêng tư",
     "title": "Nhạc của bạn ở lại trên điện thoại.",
-    "lead": "MusicAnalysis không có tài khoản và không tải lên tệp âm thanh.\nPhân tích diễn ra hoàn toàn trên iPhone của bạn.",
+    "lead": "SonicLens không có tài khoản và không tải lên tệp âm thanh.\nPhân tích diễn ra hoàn toàn trên iPhone của bạn.",
     "navSupportHint": "Nếu bạn cần trợ giúp",
     "navSupport": "Hỗ trợ",
     "navSumHint": "Điểm chính",
@@ -39,12 +52,12 @@
     "navContact": "Liên hệ",
     "metaTitle": "Thông tin cơ bản",
     "metaAppK": "Ứng dụng",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "Có hiệu lực từ",
     "metaUpdatedK": "Cập nhật lần cuối",
     "metaOwnerK": "Bên kiểm soát dữ liệu",
-    "metaOwnerV": "Nhà phát triển MusicAnalysis (độc lập)",
+    "metaOwnerV": "Nhà phát triển SonicLens (độc lập)",
     "shortSummary": "Chúng tôi không thu thập dữ liệu cá nhân qua ứng dụng. Phân tích diễn ra trên thiết bị. Âm thanh, kết quả hoặc lịch sử không được tải lên máy chủ của chúng tôi. Chúng tôi không sử dụng SDK phân tích, quảng cáo hay theo dõi.",
     "toc1": "1. Phạm vi áp dụng",
     "toc2": "2. Thông tin chúng tôi thu thập",
@@ -61,7 +74,7 @@
     "toc13": "13. Luật áp dụng",
     "toc14": "Liên hệ",
     "s1Title": "1. Phạm vi của chính sách này",
-    "s1p1": "Chính sách quyền riêng tư này giải thích cách nhà phát triển (“chúng tôi”) xử lý thông tin khi bạn sử dụng ứng dụng MusicAnalysis cho iOS (“Ứng dụng”).",
+    "s1p1": "Chính sách quyền riêng tư này giải thích cách nhà phát triển (“chúng tôi”) xử lý thông tin khi bạn sử dụng ứng dụng SonicLens cho iOS (“Ứng dụng”).",
     "s1p2": "Ứng dụng phân tích các tệp nhạc bạn chọn trên thiết bị — tempo, tông, cấu trúc, nhạc cụ, độ lớn và các phép đo liên quan. Việc tính toán và lưu trữ kết quả ở lại trên thiết bị.",
     "s1p3": "Chính sách này chỉ áp dụng cho Ứng dụng. Nó không bao gồm các tệp bạn xuất sang nơi khác, bản sao lưu do bạn kiểm soát (ví dụ: iCloud), hoặc dịch vụ App Store của Apple.",
     "s2Title": "2. Thông tin chúng tôi thu thập",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Email cho chúng tôi",
     "cSupportLink": "Trang hỗ trợ",
     "cNote": "Phản hồi được cung cấp với nỗ lực tốt nhất và thời gian phản hồi không được đảm bảo. Hiện tại chúng tôi không cung cấp thỏa thuận xử lý dữ liệu (DPA) riêng hoặc quy trình khảo sát bảo mật tùy chỉnh.",
-    "mailSubject": "[MusicAnalysis] Quyền riêng tư",
-    "metaDesc": "Chính sách quyền riêng tư MusicAnalysis — phân tích nhạc trên thiết bị. Không tài khoản, không tải lên, không theo dõi."
+    "mailSubject": "[SonicLens] Quyền riêng tư",
+    "metaDesc": "Chính sách quyền riêng tư SonicLens — phân tích nhạc trên thiết bị. Không tài khoản, không tải lên, không theo dõi."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Hỗ trợ",
+    "pageTitle": "SonicLens — Hỗ trợ",
     "eyebrow": "Hỗ trợ",
     "title": "Bạn cần trợ giúp?",
-    "lead": "MusicAnalysis phân tích tệp nhạc trực tiếp trên iPhone của bạn.\nÂm thanh và dữ liệu phân tích của bạn không rời thiết bị.",
+    "lead": "SonicLens phân tích tệp nhạc trực tiếp trên iPhone của bạn.\nÂm thanh và dữ liệu phân tích của bạn không rời thiết bị.",
     "navFaqHint": "Câu hỏi thường gặp",
     "navFaq": "FAQ",
     "navHowHint": "Bắt đầu",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Email bộ phận hỗ trợ",
     "contactPrivacyLink": "Chính sách quyền riêng tư",
     "contactNote": "Chúng tôi thường trả lời trong vài ngày, nhưng không đảm bảo sẽ trả lời. Vui lòng không đính kèm dữ liệu cá nhân hoặc tệp âm thanh gốc.",
-    "mailSubject": "[MusicAnalysis] Hỗ trợ",
+    "mailSubject": "[SonicLens] Hỗ trợ",
     "faq": [
       {
         "q": "Phân tích bị treo hoặc không bao giờ hoàn thành",
@@ -196,6 +209,6 @@
         "a": "Vui lòng kiểm tra thư mục spam. Phản hồi được cung cấp với nỗ lực tốt nhất và thời gian phản hồi không được đảm bảo."
       }
     ],
-    "metaDesc": "Hỗ trợ MusicAnalysis — FAQ, khắc phục sự cố và liên hệ. Phân tích nhạc trên thiết bị cho iPhone."
+    "metaDesc": "Hỗ trợ SonicLens — FAQ, khắc phục sự cố và liên hệ. Phân tích nhạc trên thiết bị cho iPhone."
   }
 }

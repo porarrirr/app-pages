@@ -1,36 +1,49 @@
 {
   "shared": {
     "onDevice": "Analiză pe dispozitiv",
-    "footerApple": "Apple și App Store sunt mărci înregistrate ale Apple Inc. MusicAnalysis este oferită de un dezvoltator independent și nu este afiliată cu Apple Inc.",
-    "footerCopy": "© {year} MusicAnalysis · Ultima actualizare: {updated}",
+    "footerApple": "Apple și App Store sunt mărci înregistrate ale Apple Inc. SonicLens este oferită de un dezvoltator independent și nu este afiliată cu Apple Inc.",
+    "footerCopy": "© {year} SonicLens · Ultima actualizare: {updated}",
     "footerHome": "Acasă",
     "footerSupport": "Asistență",
     "footerPrivacy": "Confidențialitate",
-    "langLabel": "Limbă"
+    "langLabel": "Limbă",
+    "results": "Rezultatele analizei"
   },
   "index": {
-    "chartTempo": "Tempo și tonalitate",
-    "chartStructure": "Structură",
-    "chartLoudness": "Intensitate",
-    "chartInstruments": "Instrumente",
-    "eyebrow": "MusicAnalysis pentru iPhone",
     "title": "Descifrați muzica.",
-    "lead": "Tempo, tonalitate și structura piesei.\nAlegeți o piesă și priviți în interiorul sunetului.\nAnaliza și stocarea rămân pe acest dispozitiv.",
+    "lead": "Tempo, tonalitate și structura piesei.\nAlege o piesă și privește în interiorul sunetului.",
     "storeLabel": "Descarcă din App Store",
-    "linksTitle": "Asistență și confidențialitate",
-    "linksBody": "Găsiți sfaturi de utilizare, întrebări frecvente și informații despre modul în care sunt tratate datele dvs. Schimbați limba din meniul de mai sus.",
     "supHint": "FAQ și contact",
     "supLabel": "Asistență",
     "privHint": "Tratamentul datelor",
     "privLabel": "Politica de confidențialitate",
-    "footerCopy": "© {year} MusicAnalysis",
-    "metaDesc": "MusicAnalysis — analiză muzicală pe dispozitiv pentru iPhone. Tempo, tonalitate, structură, instrumente."
+    "footerCopy": "© {year} SonicLens",
+    "metaDesc": "SonicLens · iPhone & iPad — Tempo, tonalitate și structura piesei. Alege o piesă și privește în interiorul sunetului.",
+    "formats": "Din Fișiere · Mai multe piese",
+    "play": "Redă",
+    "pause": "Pauză",
+    "seek_back": "Sari înapoi 10 secunde",
+    "seek_forward": "Sari înainte 10 secunde",
+    "playback_position": "Poziția de redare",
+    "structure": "Structura piesei",
+    "structureHint": "Alege o poziție și compară secțiunile din apropiere",
+    "rhythm": "Timpuri și măsuri",
+    "rhythmHint": "Pozițiile detectate ale timpurilor și măsurilor. Atinge un moment pentru a sări.",
+    "key": "Schimbări de tonalitate",
+    "keyHint": "Tonalitățile detectate și punctele în care încep",
+    "loudness": "Intensitatea în timp",
+    "loudnessHint": "Intensitate · LUFS",
+    "instruments": "Activitatea instrumentelor",
+    "instrumentsHint": "Scoruri de activitate și intervale detectate. Atinge și menține apăsat graficul pentru a inspecta valorile.",
+    "pace": "Densitatea notelor",
+    "paceHint": "Evenimente audio / min · Diferit de tempo",
+    "close": "Închide"
   },
   "privacy": {
-    "pageTitle": "MusicAnalysis — Politica de confidențialitate",
+    "pageTitle": "SonicLens — Politica de confidențialitate",
     "eyebrow": "Politica de confidențialitate",
     "title": "Muzica dvs. rămâne pe telefon.",
-    "lead": "MusicAnalysis nu are cont și nu trimite fișiere audio.\nAnaliza are loc integral pe iPhone-ul dvs.",
+    "lead": "SonicLens nu are cont și nu trimite fișiere audio.\nAnaliza are loc integral pe iPhone-ul dvs.",
     "navSupportHint": "Dacă aveți nevoie de ajutor",
     "navSupport": "Asistență",
     "navSumHint": "Puncte cheie",
@@ -39,12 +52,12 @@
     "navContact": "Contact",
     "metaTitle": "Informații de bază",
     "metaAppK": "Aplicație",
-    "metaAppV": "MusicAnalysis",
+    "metaAppV": "SonicLens",
     "metaBundleK": "Bundle ID",
     "metaEffectiveK": "În vigoare din",
     "metaUpdatedK": "Ultima actualizare",
     "metaOwnerK": "Operator",
-    "metaOwnerV": "Dezvoltatorul MusicAnalysis (independent)",
+    "metaOwnerV": "Dezvoltatorul SonicLens (independent)",
     "shortSummary": "Nu colectăm informații personale prin intermediul aplicației. Analiza are loc pe dispozitiv. Nu există încărcarea audio, rezultatelor sau istoricului pe serverele noastre. Nu folosim SDK-uri de analiză, publicitate sau urmărire.",
     "toc1": "1. Domeniu de aplicare",
     "toc2": "2. Date pe care le colectăm",
@@ -61,7 +74,7 @@
     "toc13": "13. Drept aplicabil",
     "toc14": "Contact",
     "s1Title": "1. Domeniul de aplicare al prezentei politici",
-    "s1p1": "Prezenta politică de confidențialitate explică modul în care dezvoltatorul („noi”) tratează informațiile când utilizați aplicația iOS MusicAnalysis („aplicația”).",
+    "s1p1": "Prezenta politică de confidențialitate explică modul în care dezvoltatorul („noi”) tratează informațiile când utilizați aplicația iOS SonicLens („aplicația”).",
     "s1p2": "Aplicația analizează pe dispozitiv fișierele muzicale pe care le alegeți — tempo, tonalitate, structură, instrumente, volum și măsurători asociate. Calculul și stocarea rezultatelor rămân pe dispozitiv.",
     "s1p3": "Prezenta politică se aplică doar aplicației. Nu acoperă fișierele pe care le exportați în altă parte, copiile de siguranță pe care le controlați (de exemplu iCloud) sau serviciile App Store ale Apple.",
     "s2Title": "2. Informații pe care le colectăm",
@@ -120,14 +133,14 @@
     "cEmailLabel": "Scrieți-ne",
     "cSupportLink": "Pagina de asistență",
     "cNote": "Răspunsurile sunt oferite cu cea mai bună intenție și termenele de răspuns nu sunt garantate. În prezent nu oferim un DPA separat sau un proces personalizat de chestionar de securitate.",
-    "mailSubject": "[MusicAnalysis] Confidențialitate",
-    "metaDesc": "Politica de confidențialitate MusicAnalysis — analiză muzicală pe dispozitiv. Fără conturi, fără încărcări, fără urmărire."
+    "mailSubject": "[SonicLens] Confidențialitate",
+    "metaDesc": "Politica de confidențialitate SonicLens — analiză muzicală pe dispozitiv. Fără conturi, fără încărcări, fără urmărire."
   },
   "support": {
-    "pageTitle": "MusicAnalysis — Asistență",
+    "pageTitle": "SonicLens — Asistență",
     "eyebrow": "Asistență",
     "title": "Aveți nevoie de ajutor?",
-    "lead": "MusicAnalysis analizează fișierele muzicale direct pe iPhone-ul dvs.\nAudio-ul și datele de analiză nu părăsesc dispozitivul.",
+    "lead": "SonicLens analizează fișierele muzicale direct pe iPhone-ul dvs.\nAudio-ul și datele de analiză nu părăsesc dispozitivul.",
     "navFaqHint": "Întrebări frecvente",
     "navFaq": "FAQ",
     "navHowHint": "Primii pași",
@@ -161,7 +174,7 @@
     "contactEmailLabel": "Scrieți asistenței",
     "contactPrivacyLink": "Politica de confidențialitate",
     "contactNote": "De obicei răspundem în câteva zile, dar un răspuns nu este garantat. Vă rugăm să nu atașați date personale sau fișiere audio originale.",
-    "mailSubject": "[MusicAnalysis] Asistență",
+    "mailSubject": "[SonicLens] Asistență",
     "faq": [
       {
         "q": "Analiza se blochează sau nu se termină niciodată",
@@ -196,6 +209,6 @@
         "a": "Verificați dosarul de spam. Răspunsurile sunt oferite cu cea mai bună intenție și termenele nu sunt garantate."
       }
     ],
-    "metaDesc": "Asistență MusicAnalysis — FAQ, depanare și contact. Analiză muzicală pe dispozitiv pentru iPhone."
+    "metaDesc": "Asistență SonicLens — FAQ, depanare și contact. Analiză muzicală pe dispozitiv pentru iPhone."
   }
 }
