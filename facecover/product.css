@@ -10,20 +10,34 @@ body {
   line-height: 1.65;
 }
 .hero {
-  background: linear-gradient(120deg, #fff 10%, #edf4ff);
+  background: linear-gradient(120deg, #fff 15%, #e3f0ff);
   border-bottom: 1px solid #e7edf6;
 }
 .intro {
+  isolation: isolate;
   justify-content: space-between;
   align-items: center;
   gap: 6%;
-  width: min(960px, 88%);
+  width: min(1080px, 88%);
   margin: auto;
   padding: 68px 0;
   display: flex;
 }
+.intro::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-inline-end: -5%;
+  top: 8%;
+  width: 55%;
+  height: 88%;
+  background:
+    conic-gradient(#4996ec20 25%, #3686e036 0 50%, transparent 0 75%, #438bff26 0)
+    center / 82px 82px;
+  mask-image: radial-gradient(ellipse, black 35%, transparent 72%);
+}
 .copy {
-  max-width: 29em;
+  max-width: 33em;
 }
 .icon {
   border-radius: 23%;
@@ -35,8 +49,8 @@ body {
   border-radius: clamp(39px, 3.7vw, 48px);
   width: clamp(245px, 23vw, 294px);
   height: auto;
-  margin-right: 4%;
-  box-shadow: 0 24px 48px #24477524;
+  margin-inline-end: 7%;
+  box-shadow: 0 3px 0 2px #6985ab, 0 30px 50px #24477533;
 }
 h1,
 h2,
@@ -80,6 +94,7 @@ main a:hover {
   background: #0864da;
   border-radius: 28px;
   padding: 13px 26px;
+  box-shadow: 0 7px 16px #0864da2b;
 }
 .button:hover {
   background: #004eb8;
@@ -151,6 +166,12 @@ details p {
   padding: 0 20px 22px 0;
 }
 @media (width<=780px) {
+  .intro::before {
+    inset: auto -5% 1%;
+    height: 59%;
+    width: 110%;
+    background-size: 62px 62px;
+  }
   .intro {
     flex-direction: column;
     gap: 38px;
@@ -169,7 +190,7 @@ details p {
     font-size: clamp(30px, 8vw, 40px);
   }
   .copy p {
-    text-align: left;
+    text-align: start;
     font-size: 16px;
     line-height: 1.85;
   }

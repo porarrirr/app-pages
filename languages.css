@@ -23,7 +23,47 @@ html[data-product][dir=rtl] :is(h1,h2,h3,p,a,button,summary) { letter-spacing: n
 [data-product=facecover] select { position: absolute; inset-block-start: 16px; inset-inline-end: 0; }
 [data-product=facecover] .copy { min-width: 0; }
 [data-product=facecover] .intro { padding-top: 72px; }
+[data-product=meshtoolkit] main > section:first-child {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(40px, 5vw, 74px);
+}
+[data-product=meshtoolkit] main > section:first-child::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(#4179a538 1px, transparent 1px) 0 0 / 18px 18px;
+  mask-image: linear-gradient(to right, transparent 10%, black 64%, transparent);
+}
+[data-product=meshtoolkit] .label { display: flex; align-items: center; gap: 10px; }
+[data-product=meshtoolkit] .label::before { content: ""; width: 23px; height: 2px; background: currentColor; }
+[data-product=meshtoolkit] h1:lang(ja) { font-size: clamp(32px, 3.75vw, 51px); line-height: 1.24; }
+[data-product=meshtoolkit] h1:lang(ja) span { text-wrap: balance; }
+[data-product=meshtoolkit] article { border-top: 3px solid #1379b8; }
+@media (max-width: 800px) {
+  [data-product=meshtoolkit] header .shell { position: relative; gap: 6px; padding-top: 14px; }
+  [data-product=meshtoolkit] header nav { width: 100%; gap: 4px 18px; }
+  [data-product=meshtoolkit] header select {
+    position: absolute;
+    inset-block-start: 14px;
+    inset-inline-end: 0;
+    max-inline-size: 34vw;
+  }
+}
 [data-product=ikudoki] header { flex-wrap: wrap; gap: 12px; }
+[data-product=ikudoki] header select {
+  background: #ffffff75;
+  border-radius: 24px;
+  border-color: #203b6033;
+  padding-inline: 14px;
+  font-weight: 650;
+}
+[data-product=ikudoki] .features article { border: 2px solid #eadfca; }
+[data-product=ikudoki] .features article:nth-child(2) { background: #eef9f1; }
+[data-product=ikudoki] .features article:last-child { background: #fff2e6; }
+[data-product=ikudoki] .faq details { box-shadow: 0 3px 0 var(--line); }
+[data-product=ikudoki] .island img { filter: drop-shadow(0 15px 12px #43371318); }
 [data-product=ikudoki] .start { flex-wrap: wrap; }
 [data-product=ikudoki] .start .cta { white-space: normal; }
 [data-product=ikudoki] .hours { direction: ltr; }
@@ -34,8 +74,35 @@ html[data-product][dir=rtl] :is(h1,h2,h3,p,a,button,summary) { letter-spacing: n
 [data-product=sleepmonitor] header nav a { overflow-wrap: normal; }
 [data-product=sleepmonitor] .brand { margin-inline: 0 auto; }
 [data-product=sleepmonitor] .actions { flex-wrap: wrap; }
+[data-product=sleepmonitor] .hero {
+  background: radial-gradient(ellipse 42% 60% at 74% 48%, color-mix(in srgb, var(--ink) 8%, transparent), transparent);
+}
+[data-product=sleepmonitor] .hero .intro { min-height: min(790px, 90svh); }
+[data-product=sleepmonitor] .waves { opacity: .72; }
+[data-product=sleepmonitor] .grid article { border-top: 1px solid var(--rule); padding-top: 26px; }
+[data-product=sleepmonitor] .cta { box-shadow: 0 8px 24px #0002; }
+[data-product=sleepmonitor] .copy p { font-weight: 500; }
+[data-product=sleepmonitor] .hero .copy h1:not(:lang(ja)) { padding-inline: 0; }
+[data-product=sleepmonitor] .hero .copy h1:lang(ja) { letter-spacing: -.035em; }
 [data-product=sleepmonitor]:not(:lang(ja)) h1 { font-size: clamp(36px, 5vw, 70px); line-height: 1.2; }
 [data-product=tvrimo] .hero h1 { white-space: normal; }
+[data-product=tvrimo] .actions, [data-product=tvrimo] .availability { flex-wrap: wrap; row-gap: 12px; }
+[data-product=tvrimo] .hero .primary {
+  background: var(--orange);
+  color: #17140e;
+  box-shadow: 0 8px 20px #ec531c2e;
+}
+[data-product=tvrimo] .hero .primary:hover { background: #ff804d; }
+[data-product=tvrimo] .hero .primary span { font-weight: bold; }
+[data-product=tvrimo] .availability { font-size: 14px; }
+[data-product=tvrimo] .intro-text { text-wrap: pretty; }
+@media (max-width: 360px) {
+  [data-product=tvrimo] .bar { width: calc(100% - 24px); }
+  [data-product=tvrimo] .bar .wordmark { gap: 5px; font-size: 16px; }
+  [data-product=tvrimo] .bar .wordmark img { width: 30px; height: 30px; }
+  [data-product=tvrimo] .bar select { max-inline-size: 23vw; padding-inline: 4px; }
+  [data-product=tvrimo] .bar, [data-product=tvrimo] .options { gap: 6px; }
+}
 [data-product=tvrimo]:not(:lang(ja), :lang(en)) .hero h1 { font-size: clamp(38px, 5vw, 70px); line-height: 1.15; }
 [data-product=tvrimo] .segments button { min-width: 0; white-space: normal; }
 [data-product=gifrivet] [data-instrument-stage] { direction: ltr; }
@@ -47,13 +114,18 @@ html[data-product][dir=rtl] :is(h1,h2,h3,p,a,button,summary) { letter-spacing: n
   max-inline-size: min(26vw, 8rem);
 }
 @media (max-width: 640px) {
-  [data-product=ikudoki] header a { order: 1; flex-basis: 100%; }
+  [data-product=ikudoki] header a { order: 1; margin: auto; text-align: center; }
   [data-product=ikudoki] .weather div { min-width: 0; }
   [data-product=ikudoki] .weather img { max-width: 18%; }
   [data-product=ikudoki] footer { flex-wrap: wrap; gap: 14px; }
   [data-product=sleepmonitor] header { gap: 8px; }
+  [data-product=sleepmonitor] header.wrap { width: calc(100% - 32px); }
+  [data-product=sleepmonitor] .brand { font-size: clamp(16px, 4.7vw, 20px); gap: 3px; }
+  [data-product=sleepmonitor] .brand img { width: 34px; height: auto; }
+  [data-product=sleepmonitor] .hero .intro { gap: 34px; }
+  [data-product=sleepmonitor] .hero .copy h1:lang(ja) { padding-inline: 0; font-size: clamp(32px, 9.7vw, 52px); }
   [data-product=sleepmonitor] header nav { justify-content: center; }
-  [data-product=sleepmonitor] header select { max-inline-size: 29vw; margin-inline-start: auto; }
+  [data-product=sleepmonitor] header select { max-inline-size: 26vw; margin-inline-start: auto; }
   [data-product=gifrivet] header > div { gap: 6px; }
 }
 /* Allow long translated section titles and their annotations to share a row. */

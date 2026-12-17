@@ -52,11 +52,37 @@
   .features-grid, .formats dl { grid-template-columns: 1fr; }
 }
 
-.editor { display: grid; justify-items: center; gap: 18px; }
-.editor img { width: min(100%, 330px); height: auto; border-radius: 15px; box-shadow: 0 5px 22px #30241418; }
+.editor {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding: clamp(16px, 2vw, 30px);
+  background:
+    repeating-linear-gradient(to right, #ff5a1f18 0 2px, transparent 2px 12px) center / 100% 50% no-repeat,
+    color-mix(in srgb, var(--paper) 88%, var(--accent));
+  border-radius: 28px;
+}
+.editor img { width: min(100%, 330px); height: auto; border-radius: 15px; box-shadow: 0 14px 36px #30241429; }
 .editor .outputs { width: min(100%, 370px); text-align: center; }
 .editor ul { justify-content: center; }
 .editor a { color: inherit; font-size: .9rem; text-underline-offset: 3px; }
 .formats dl div { scroll-margin-top: 5rem; }
 .formats dl div:target { outline: 3px solid var(--accent); }
 .pitch .text-link { padding: .7rem 1rem; }
+.pitch .action { padding: .8rem 1.7rem; box-shadow: 0 6px 18px #ff5a1f22; }
+.formats dt { display: flex; gap: 10px; align-items: center; }
+.formats dt::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+@media (max-width: 52rem) {
+  .marketing .masthead { gap: 10px; padding-block: 14px; }
+  .marketing .masthead nav { order: 1; width: 100%; font-size: .875rem; }
+  .marketing .masthead nav a { padding-inline: .6rem; }
+  .marketing .language > span:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .marketing select { max-width: 39vw; font-size: .875rem; }
+  .marketing .pitch .title:lang(ja) { font-size: clamp(24px, 7.6vw, 42px); }
+}

@@ -1,4 +1,15 @@
-[data-showcase=nagi] main > section:first-child .studio-panel-elevated { max-width: 266px; }
+[data-showcase=nagi] main > section:first-child .studio-panel-elevated {
+  max-width: 284px;
+  box-shadow: 5px 6px 0 #303453, 0 24px 44px -16px #5b3b2f50;
+}
+[data-showcase=nagi] main > section:first-child .studio-panel {
+  max-width: 36rem;
+  row-gap: 8px;
+}
+[data-showcase=nagi] main > section:first-child .studio-btn { justify-content: center; }
+@media (max-width: 520px) {
+  [data-showcase=nagi] main > section:first-child .studio-btn { flex-grow: 1; }
+}
 /* Keep the native carousel controls and expose each voice tool's localized name. */
 [data-showcase=nagi] main > section:first-child .studio-panel-elevated > div:has(button[aria-label="Previous screenshot"]) {
   display: grid;
