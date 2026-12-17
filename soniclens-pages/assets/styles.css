@@ -76,6 +76,7 @@ h2 { font-size: clamp(1.9rem, 3.2vw, 2.85rem); letter-spacing: -.045em; font-wei
 .download svg { stroke-width: 2.2 }
 .formats { margin-top: 11px; font-size: .86rem; color: var(--muted) }
 .sleeve {
+  isolation: isolate;
   position: relative; aspect-ratio: 1; padding: 2.6%; width: 100%;
   --mark: linear-gradient(#807f77,#807f77);
   background:
@@ -85,7 +86,18 @@ h2 { font-size: clamp(1.9rem, 3.2vw, 2.85rem); letter-spacing: -.045em; font-wei
     var(--mark) right 7px bottom / 1px 15px, var(--mark) right bottom 7px / 15px 1px;
   background-repeat: no-repeat;
 }
-.sleeve img { display: block; width: 100%; height: auto; border-radius: 50%; box-shadow: 0 12px 20px #17140c35, 0 3px 6px #17140c26 }
+.sleeve img { display: block; width: 100%; height: auto; border-radius: 50%; box-shadow: 0 20px 28px #17140c38, 0 4px 8px #17140c29 }
+.sleeve::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: repeating-radial-gradient(circle, transparent 0 6px, #1b1b191a 6px 7px);
+  mask-image: radial-gradient(circle, black 66%, transparent 71%);
+}
+.hero .download { box-shadow: 0 4px 0 #bd3b10; transition: background .15s, box-shadow .15s }
+.hero .download:active { box-shadow: 0 1px 0 #bd3b10 }
+.hero .eyebrow svg { color: var(--action) }
 @media (prefers-reduced-motion: no-preference) {
   @keyframes spin { to { transform: rotate(1turn) } }
   .sleeve img { animation: spin 12s linear infinite paused }
@@ -234,7 +246,7 @@ audio[controls] + .transport { display: none }
   .topbar nav a { font-size: .83rem }
   .hero { display: flex; flex-direction: column; text-align: center; gap: 26px; padding-block: 30px 38px }
   .intro { width: 100% }
-  .sleeve { order: -1; width: min(78%, 35svh, 315px); padding: 7px }
+  .sleeve { order: -1; width: min(78%, 32svh, 305px); padding: 9px }
   .eyebrow { justify-content: center; font-size: .79rem }
   .hero h1, :lang(ja) .hero h1 { margin-block: 13px 14px; font-size: clamp(2.25rem,9.45vw,3.4rem); white-space: normal }
   .hero h1 br { display: none }
