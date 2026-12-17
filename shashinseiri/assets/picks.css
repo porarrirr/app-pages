@@ -10,8 +10,9 @@
   overflow: hidden;
 }
 .picks img { width: 100%; }
-.picks button:hover { outline: 2px solid #2c418a; outline-offset: 3px; }
-.picks button[aria-pressed=true] { outline: 2px solid #ac281b; outline-offset: 2px; }
+.picks button:hover { box-shadow: 0 0 0 2px #2c418a; }
+.picks button[aria-pressed=true] { box-shadow: 0 0 0 2px #ac281b; }
+.picks button:focus-visible { outline: 3px solid #2c418a; outline-offset: 4px; }
 .picks button[aria-pressed=true] img { filter: grayscale(1) brightness(.5); }
 .picks span {
   position: absolute;
