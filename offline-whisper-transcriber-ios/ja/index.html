@@ -83,7 +83,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "アプリは無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。現時点ではすべての機能を無料で利用できます。広告、App内課金、サブスクリプション、アカウント登録はありません。"}},
-    {"@type": "Question", "name": "インターネット接続がなくても使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "Whisperの文字起こしはデバイス上で動作するよう設計されています。音声認識モデルのダウンロードには一度インターネット接続が必要ですが、その後はそのモデルでの文字起こしを、通常はオフラインで実行できます。"}},
+    {"@type": "Question", "name": "インターネット接続がなくても使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Whisper Baseモデルを同梱しているため、アプリをダウンロードしてすぐオフラインで文字起こしできます。より高精度な別のモデルを追加ダウンロードする場合やアップデートの確認にはインターネット接続が必要です。"}},
     {"@type": "Question", "name": "音声はサーバーにアップロードされますか？", "acceptedAnswer": {"@type": "Answer", "text": "Whisperの文字起こしはデバイス上で動作し、アプリが音声や文字起こしを開発者に送信することはありません。Apple Intelligenceの任意のPrivate Cloud Compute設定をオンにした場合は、文字起こしのテキストと質問がAppleによって処理されます。このオプションは初期状態でオフです。"}},
     {"@type": "Question", "name": "どのファイル形式を読み込み、書き出せますか？", "acceptedAnswer": {"@type": "Answer", "text": "M4A、WAV、MP3、MP4、MOVなどの一般的な音声・動画ファイルを「ファイル」Appや「写真」から読み込めます。文字起こしはTXT、CSV、JSON、SRT字幕として書き出せます。"}},
     {"@type": "Question", "name": "精度はどれくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "精度は、モデル、言語、音声の品質、周囲のノイズ、話し方によって異なります。大きいモデルほど精度が高い傾向がありますが、処理は遅くなります。重要な文字起こしは元の音声と照らし合わせて確認してください。"}},
@@ -157,7 +157,7 @@
     <div>
       <div class="eyebrow">デバイス上で音声をテキストに</div>
       <h1>音声を<span class="line2">テキストに変換</span></h1>
-      <p class="lead">会議や講義、インタビューを録音するか、音声や動画のファイルを読み込むだけで、iPhoneやiPadで文字起こしを取得できます。</p>
+      <p class="lead">Whisper Baseモデルを同梱しているため、アプリをダウンロードしたらすぐオフラインで文字起こしを始められます。会議や講義、インタビューを録音するか、音声や動画のファイルを読み込むだけで、iPhoneやiPadでテキストに変換できます。</p>
       <p>iOS 26以降の対応端末では、録音しながらリアルタイムで文字を表示できます。iOS 26以降でApple Intelligenceが有効なら、履歴チャットで文字起こしのAI要約を依頼できます。</p>
       <div class="cta">
         <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-hero-ja">
@@ -463,7 +463,7 @@
       </div>
       <div class="card">
         <h3>ストレージとネットワーク</h3>
-        <p>モデルのダウンロードには、インターネット接続と空き容量が必要です(モデルによって約15&nbsp;MB〜1.5&nbsp;GB)。録音にはマイクへのアクセス許可が必要です。</p>
+        <p>Whisper Baseモデルを同梱しているため、追加のダウンロード不要ですぐに使えます。別のWhisperモデルを追加する場合のみ、インターネット接続と空き容量が必要です(モデルによって約15&nbsp;MB〜1.5&nbsp;GB)。録音にはマイクへのアクセス許可が必要です。</p>
       </div>
     </div>
     <div class="callout" style="margin-top:22px">
@@ -486,7 +486,7 @@
       </details>
       <details>
         <summary>オフラインでも使えますか？</summary>
-        <div><p>Whisperの文字起こしはデバイス上で動作するよう設計されています。モデルのダウンロードには一度インターネット接続が必要ですが、その後はそのモデルでの録音と文字起こしを、通常は接続なしで行えます。他のモデルのダウンロード、アップデートの確認、任意のPrivate Cloud Computeモードには接続が必要です。</p></div>
+        <div><p>はい。Whisper Baseモデルを同梱しているため、アプリをダウンロードしたら追加のダウンロードなしですぐにオフラインで録音と文字起こしを始められます。他のモデルのダウンロード、アップデートの確認、任意のPrivate Cloud Computeモードには接続が必要です。</p></div>
       </details>
       <details>
         <summary>音声はサーバーに送信されますか？</summary>
