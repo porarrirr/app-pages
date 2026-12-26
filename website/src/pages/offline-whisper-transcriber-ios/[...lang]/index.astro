@@ -1,0 +1,751 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import '../../../styles/offline-whisper-transcriber-ios.css';
+
+export const getStaticPaths = () => localizedPaths('offline-whisper-transcriber-ios', 'index');
+
+const { lang, languages, root, url, t } = Astro.props;
+const siteUrl = 'https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/';
+---
+
+<!doctype html>
+<html lang={lang.lang} dir={lang.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title2}</title>
+    <meta name="description" content={t.description2} />
+    <link rel="canonical" href={url} />
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.lang} href={siteUrl + pathOf(l, '')} />
+    ))}
+
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/"
+    />
+    <meta name="theme-color" content="#e9eae6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-itunes-app" content="app-id=6771686580" />
+    <link rel="icon" type="image/png" sizes="32x32" href={`${root}assets/img/favicon-32.png`} />
+    <link rel="apple-touch-icon" href={`${root}assets/img/icon-180.png`} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t.ogSiteName2} />
+    <meta property="og:title" content={t.ogTitle} />
+    <meta property="og:description" content={t.ogDescription} />
+    <meta property="og:url" content={url} />
+    <meta
+      property="og:image"
+      content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    {t.ogLocale && <meta property="og:locale" content={t.ogLocale} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={t.twitterTitle} />
+    <meta name="twitter:description" content={t.twitterDescription} />
+    <meta
+      name="twitter:image"
+      content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png"
+    />
+
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(t.jsonLd)} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(t.jsonLd2)} />
+    <script is:inline src={`${root}assets/transcript.js`} defer></script>
+    <script is:inline src={`${root}../preview.js`} defer></script>
+  </head>
+  <body class="wrap-anywhere" data-showcase="whisper">
+    <a class="skip rtl:start-[-999px] focus:left-3 rtl:focus:start-3" href="#main">{t.skip2}</a>
+    <header class="site-header">
+      <div class="wrap flex items-center gap-5 h-16">
+        <a class="brand min-w-0 hover:no-underline" href="./" aria-label={t.siteHeaderLabel2}>{' '}
+          <img src={`${root}assets/img/icon-180.png`} alt="" width="32" height="32" />
+          <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:leading-[1.2]"><b class="font-extrabold max-[1201px]:block">Whisper</b>
+            <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:block max-[1201px]:text-[12.5px] max-[1201px]:font-semibold max-[1201px]:text-muted">{t.siteHeaderBrandSub2}</span></span>{' '}</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">{t.siteHeaderNavToggle2}</button>
+        <nav class="nav" id="nav" aria-label={t.navLabel2}>
+          <a href="#features">{t.navA6}</a>
+          <a href="#all-features">{t.navA7}</a>
+          <a href="#privacy">{t.navA8}</a>
+          <a href="#faq">{t.navA9}</a>
+          <a href={t.navA10}>{t.navA11}</a>
+          <details class="lang-switch relative">
+            <summary class="hover:text-text hover:bg-panel-inset max-[1121px]:p-3 max-[1121px]:text-[15px] focus-visible:[outline:2px_solid_var(--accent)] focus-visible:[outline-offset:2px]">
+              <svg
+                viewBox="0 0 24 24"
+                width="16"
+                height="16"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18" />
+                <path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z" />
+              </svg>
+              <span class="sr-only">{t.navSrOnly2}</span>
+              <span aria-hidden="true">{t.navSpan2}</span>
+            </summary>
+            <ul class="absolute right-0 top-[calc(100%_+_8px)] z-60 m-0 p-1.5 list-none min-w-52.5 bg-panel border border-line-strong rounded-[var(--radius-sm)] shadow-[var(--shadow-lg)] max-[1121px]:static max-[1121px]:min-w-0 max-[1121px]:shadow-none max-[1121px]:border-0 max-[1121px]:bg-none max-[1121px]:bg-transparent max-[1121px]:pt-0 max-[1121px]:px-0 max-[1121px]:pb-1 max-[1121px]:grid max-[1121px]:grid-cols-2 min-[1121px]:max-h-[calc(100dvh_-_90px)] min-[1121px]:[overflow-y:auto] min-[1121px]:[overscroll-behavior:contain] min-[1121px]:rtl:left-0 min-[1121px]:rtl:right-auto">
+              {languages.map((l) => (
+                <li>
+                  <a
+                    href={root + pathOf(l) || './'}
+                    hreflang={l.lang}
+                    lang={l.lang}
+                    aria-current={l === lang ? 'page' : undefined}
+                  >{l.label}</a>
+                </li>
+              ))}
+            </ul>
+          </details>
+          <script is:inline>
+            (function () {
+              var d = document.querySelector('.lang-switch');
+              if (!d) return;
+              document.addEventListener('click', function (e) {
+                if (d.open && !d.contains(e.target)) d.open = false;
+              });
+              document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && d.open) {
+                  d.open = false;
+                  d.querySelector('summary').focus();
+                }
+              });
+            })();
+          </script>
+          <a
+            class="btn small ml-1.5 py-2 px-3.5 text-[14px] text-on-accent bg-none bg-accent-fill hover:text-on-accent hover:bg-none hover:bg-accent-fill max-[1121px]:mt-2 max-[1121px]:mx-0 max-[1121px]:mb-0 max-[1121px]:text-center"
+            href={t.navBtn3}
+          >{t.navBtn4}</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap grid grid-cols-[1.05fr_0.95fr] gap-12 items-center max-[921px]:grid-cols-[1fr] max-[921px]:gap-7.5">
+          <div>
+            <div class="eyebrow">{t.heroEyebrow}</div>
+            <h1
+              class="text-[length:clamp(34px,4.6vw,60px)] lang-ja:[word-break:auto-phrase] lang-ja:leading-[1.35]"
+              set:html={t.heroH1}
+            />
+            <p class="lead">{t.heroLead}</p>
+            <p>{t.heroP}</p>
+            <div class="flex flex-wrap gap-3 mt-7 mx-0 mb-5.5">
+              <a class="btn" href={t.heroBtn}><svg class="w-5 h-5 flex-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></svg> {t.heroBtn2}</a>
+              <a class="btn ghost" href="#all-features">{t.heroBtn3}</a>
+            </div>
+            <ul class="pills" aria-label={t.heroLabel}>
+              <li>{t.heroLi}</li>
+              <li>{t.heroLi2}</li>
+              <li>{t.heroLi3}</li>
+              <li>{t.heroLi4}</li>
+              <li>{t.heroLi5}</li>
+            </ul>
+          </div>
+          <div class="hero-visual max-[541px]:gap-3" aria-hidden="true">
+            <div class="phone max-[541px]:w-[52vw] max-[541px]:p-1.5 max-[541px]:rounded-[26px]">
+              <img class="max-[541px]:rounded-[21px]" src={t.heroImg} alt="" width="600" height="1304" />
+            </div>
+            <div class="phone max-[541px]:w-[52vw] max-[541px]:p-1.5 max-[541px]:rounded-[26px]">
+              <img class="max-[541px]:rounded-[21px]" src={t.heroImg2} alt="" width="600" height="1304" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="free" style="padding-top:24px">
+        <div class="wrap">
+          <div class="free">
+            <div>
+              <div class="eyebrow">{t.freeEyebrow}</div>
+              <h2 class="mb-[.3em]" set:html={t.freeH2} />
+              <p class="muted mb-0">{t.freeMuted}</p>
+            </div>
+            <ul class="list-none m-0 p-0 grid gap-2.5">
+              <li>{t.freeLi}</li>
+              <li>{t.freeLi2}</li>
+              <li>{t.freeLi3}</li>
+              <li>{t.freeLi4}</li>
+              <li>
+                <span set:html={t.freeSpan} />
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="how">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">{t.howEyebrow}</div>
+            <h2>{t.howH2}</h2>
+          </div>
+          <div class="card-grid steps [counter-reset:step] grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]">
+            <div class="card pt-14 before:[counter-increment:step] before:content-['0'_counter(step)] before:absolute before:top-4.5 before:left-6 before:[font-family:var(--mono)] before:text-[14px] before:text-accent before:tracking-[.1em] before:font-semibold">
+              <h3>{t.howH3}</h3>
+              <p>{t.howP}</p>
+            </div>
+            <div class="card pt-14 before:[counter-increment:step] before:content-['0'_counter(step)] before:absolute before:top-4.5 before:left-6 before:[font-family:var(--mono)] before:text-[14px] before:text-accent before:tracking-[.1em] before:font-semibold">
+              <h3>{t.howH32}</h3>
+              <p>{t.howP2}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="features">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">{t.featuresEyebrow}</div>
+            <h2>{t.featuresH2}</h2>
+            <p class="lead">{t.featuresLead}</p>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src={t.heroImg} alt={t.featuresAlt} width="600" height="1304" loading="lazy" />
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">{t.featuresEyebrow2}</div>
+              <h3 style="font-size:28px">{t.featuresH3}</h3>
+              <p class="muted">{t.featuresMuted}</p>
+              <ul>
+                <li>{t.featuresLi}</li>
+                <li>{t.featuresLi2}</li>
+                <li>{t.featuresLi3}</li>
+                <li>{t.featuresLi4}</li>
+                <li>{t.featuresLi5}</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row max-[821px]:grid-cols-[1fr] max-[821px]:gap-7">
+            <div class="feature-media order-2 max-[821px]:order-0">
+              <div class="phone sm">
+                <img src={t.heroImg2} alt={t.featuresAlt2} width="600" height="1304" loading="lazy" />
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">{t.featuresEyebrow3}</div>
+              <h3 style="font-size:28px">{t.featuresH32}</h3>
+              <p class="muted" set:html={t.featuresMuted2} />
+              <ul>
+                <li>{t.featuresLi6}</li>
+                <li>{t.featuresLi7}</li>
+                <li>{t.featuresLi8}</li>
+                <li>{t.featuresLi9}</li>
+                <li>{t.featuresLi10}</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src={t.featuresImg} alt={t.featuresAlt3} width="600" height="1304" loading="lazy" />
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">{t.featuresEyebrow4}</div>
+              <h3 style="font-size:28px">{t.featuresH33}</h3>
+              <p class="muted">{t.featuresMuted3}</p>
+              <ul>
+                <li>{t.featuresLi11}</li>
+                <li>{t.featuresLi12}</li>
+                <li>{t.featuresLi13}</li>
+                <li>{t.featuresLi14}</li>
+                <li>{t.featuresLi15}</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row max-[821px]:grid-cols-[1fr] max-[821px]:gap-7">
+            <div class="feature-media order-2 max-[821px]:order-0">
+              <div class="phone sm">
+                <img src={t.featuresImg2} alt={t.featuresAlt4} width="600" height="1304" loading="lazy" />
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">{t.featuresEyebrow5}</div>
+              <h3 style="font-size:28px">{t.featuresH34}</h3>
+              <p class="muted">{t.featuresMuted4}</p>
+              <ul>
+                <li>{t.featuresLi16}</li>
+                <li>{t.featuresLi17}</li>
+                <li>{t.featuresLi18}</li>
+                <li>{t.featuresLi19}</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src={t.featuresImg3} alt={t.featuresAlt5} width="600" height="1304" loading="lazy" />
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">{t.featuresEyebrow6}</div>
+              <h3 style="font-size:28px">{t.featuresH35}</h3>
+              <p class="muted">{t.featuresMuted5}</p>
+              <ul>
+                <li>{t.featuresLi20}</li>
+                <li>{t.featuresLi21}</li>
+                <li>{t.featuresLi22}</li>
+                <li>{t.featuresLi23}</li>
+                <li>{t.featuresLi24}</li>
+              </ul>
+            </div>
+          </div>
+          <div
+            class="card-grid grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]"
+            style="margin-top:28px"
+          >
+            <div class="card">
+              <div class="w-11 h-11 rounded-[12px] grid place-items-center mb-3.5 text-accent bg-accent-wash">
+                <svg
+                  class="w-5.5 h-5.5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  <path d="M8 9h8M8 13h5" />
+                </svg>
+              </div>
+              <h3 set:html={t.featuresH36} />
+              <p>{t.featuresP}</p>
+            </div>
+            <div class="card">
+              <div class="w-11 h-11 rounded-[12px] grid place-items-center mb-3.5 text-accent bg-accent-wash">
+                <svg
+                  class="w-5.5 h-5.5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+              </div>
+              <h3>{t.featuresH37}</h3>
+              <p>{t.featuresP2}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="all-features">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">{t.allFeaturesEyebrow}</div>
+            <h2>{t.allFeaturesH2}</h2>
+            <p class="lead">{t.allFeaturesLead}</p>
+          </div>
+          <div class="feature-list max-[821px]:grid-cols-[1fr]">
+            <div class="feature-group">
+              <h3>{t.allFeaturesH3}</h3>
+              <ul>
+                <li>
+                  <span>{t.allFeaturesSpan}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan2} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan3}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan4} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan5} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan6} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan7}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan8} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>{t.allFeaturesH32}</h3>
+              <ul>
+                <li>
+                  <span>{t.allFeaturesSpan9}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan10} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan11} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan12}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan13}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan14} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan15}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>{t.allFeaturesH33}</h3>
+              <ul>
+                <li>
+                  <span set:html={t.allFeaturesSpan16} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan17} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan18} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan19} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan20}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>{t.allFeaturesH34}</h3>
+              <ul>
+                <li>
+                  <span>{t.allFeaturesSpan21}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan22}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan23}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan24}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan25}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>{t.allFeaturesH35}</h3>
+              <ul>
+                <li>
+                  <span>{t.allFeaturesSpan26}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan27}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan28}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan29}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan30}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>{t.allFeaturesH36}</h3>
+              <ul>
+                <li>
+                  <span>{t.allFeaturesSpan31}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan32}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan33}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan34}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan35}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan36}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Apple Intelligence</h3>
+              <ul>
+                <li>
+                  <span set:html={t.allFeaturesSpan37} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan38}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan39}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span set:html={t.allFeaturesSpan40} />
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>{t.allFeaturesH37}</h3>
+              <ul>
+                <li>
+                  <span>{t.allFeaturesSpan41}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan42}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan43}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan44}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+                <li>
+                  <span>{t.allFeaturesSpan45}</span>
+                  <span class="free-chip">{t.allFeaturesFreeChip}</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <p class="note" style="margin-top:18px">
+            {t.allFeaturesNote}
+          </p>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="privacy">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">{t.navA8}</div>
+            <h2>{t.privacyH2}</h2>
+            <p class="lead">{t.privacyLead}</p>
+          </div>
+          <div class="card-grid grid-cols-[repeat(3,1fr)] max-[621px]:grid-cols-[1fr] max-[921px]:grid-cols-[repeat(2,1fr)]">
+            <div class="card">
+              <h3>{t.privacyH3}</h3>
+              <p>{t.privacyP}</p>
+            </div>
+            <div class="card">
+              <h3>{t.privacyH32}</h3>
+              <p>{t.privacyP2}</p>
+            </div>
+            <div class="card">
+              <h3>{t.privacyH33}</h3>
+              <p>{t.privacyP3}</p>
+            </div>
+          </div>
+          <p style="margin-top:22px">
+            <a href={t.privacyA}>{t.privacyA2}</a>
+          </p>
+        </div>
+      </section>
+      <section id="requirements">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">{t.requirementsEyebrow}</div>
+            <h2>{t.requirementsH2}</h2>
+          </div>
+          <div class="card-grid grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]">
+            <div class="card">
+              <h3>{t.requirementsH3}</h3>
+              <p>{t.requirementsP}</p>
+            </div>
+            <div class="card">
+              <h3>{t.requirementsH32}</h3>
+              <p>{t.requirementsP2}</p>
+            </div>
+          </div>
+          <div class="callout" style="margin-top:22px" set:html={t.requirementsCallout} />
+        </div>
+      </section>
+      <section class="bg-bg-2" id="faq">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">{t.faqEyebrow}</div>
+            <h2>{t.faqH2}</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>{t.faqSummary}</summary>
+              <div>
+                <p>{t.faqP}</p>
+              </div>
+            </details>
+            <details>
+              <summary>{t.faqSummary2}</summary>
+              <div>
+                <p>{t.faqP2}</p>
+              </div>
+            </details>
+            <details>
+              <summary>{t.faqSummary3}</summary>
+              <div>
+                <p>{t.faqP3}</p>
+              </div>
+            </details>
+            <details>
+              <summary>{t.faqSummary4}</summary>
+              <div>
+                <p>{t.faqP4}</p>
+              </div>
+            </details>
+            <details>
+              <summary>{t.faqSummary5}</summary>
+              <div>
+                <p>{t.faqP5}</p>
+              </div>
+            </details>
+            <details>
+              <summary>{t.faqSummary6}</summary>
+              <div>
+                <p>{t.faqP6}</p>
+              </div>
+            </details>
+            <details>
+              <summary>{t.faqSummary7}</summary>
+              <div>
+                <p>{t.faqP7}</p>
+              </div>
+            </details>
+            <details>
+              <summary>{t.faqSummary8}</summary>
+              <div>
+                <p>{t.faqP8}</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div class="eyebrow">{t.sectionEyebrow}</div>
+            <h2>{t.sectionH2}</h2>
+            <a class="btn" href={t.sectionBtn}><svg class="w-5 h-5 flex-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></svg> {t.heroBtn2}</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap grid grid-cols-[1.4fr_1fr_1fr] gap-7 max-[721px]:grid-cols-[1fr]">
+        <div>
+          <a class="brand hover:no-underline" href="./"><img src={`${root}assets/img/icon-180.png`} alt="" width="32" height="32" />
+            <span><b class="font-extrabold">Whisper</b>
+              <span>{t.siteHeaderBrandSub2}</span></span></a>
+          <p style="margin-top:14px" set:html={t.siteFooterP2} />
+          <p>© 2026 porarrirr</p>
+        </div>
+        <div>
+          <h4 class="[font-family:var(--mono)] text-[12px] tracking-[.12em] uppercase text-muted mb-2.5">
+            {t.siteFooterH43}
+          </h4>
+          <ul class="list-none p-0 m-0 grid gap-1.5">
+            <li>
+              <a href={t.siteFooterA6}>App Store</a>
+            </li>
+            <li>
+              <a href="#all-features">{t.siteFooterA7}</a>
+            </li>
+            <li>
+              <a href="#faq">{t.siteFooterA8}</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="[font-family:var(--mono)] text-[12px] tracking-[.12em] uppercase text-muted mb-2.5">
+            {t.siteFooterH44}
+          </h4>
+          <ul class="list-none p-0 m-0 grid gap-1.5">
+            <li>
+              <a href={t.navA10}>{t.navA11}</a>
+            </li>
+            <li>
+              <a href={t.privacyA}>{t.siteFooterA9}</a>
+            </li>
+            <li>
+              <a href={t.siteFooterA10}>{t.siteFooterA11}</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script is:inline>
+      (function () {
+        var b = document.querySelector('.nav-toggle'),
+          n = document.getElementById('nav');
+        if (!b || !n) return;
+        b.addEventListener('click', function () {
+          var open = n.classList.toggle('open');
+          b.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        n.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            n.classList.remove('open');
+            b.setAttribute('aria-expanded', 'false');
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

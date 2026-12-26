@@ -1,0 +1,65 @@
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities) source(none);
+@source '../pages/facecover/**/privacy/index.astro';
+@source '../pages/facecover/**/support/index.astro';
+
+@layer base {
+  body {
+    color: #192338;
+    overflow-wrap: anywhere;
+    margin: 0;
+    font:
+      16px/1.8 -apple-system,
+      BlinkMacSystemFont,
+      Hiragino Sans,
+      Yu Gothic,
+      sans-serif;
+  }
+  main h2 {
+    margin: 0 0 12px;
+    font-size: clamp(20px, 3vw, 24px);
+    line-height: 1.5;
+  }
+  main section {
+    border-bottom: 1px solid #e0e7ef;
+    padding: 36px 0;
+  }
+  main p {
+    color: #495970;
+    margin: 12px 0 0;
+    line-height: 1.95;
+  }
+  summary {
+    cursor: pointer;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    padding: 15px 0;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:after {
+    content: '+';
+    color: #0864da;
+    font-size: 21px;
+  }
+  details[open] summary:after {
+    content: '−';
+  }
+  details + details {
+    border-top: 1px solid #edf0f4;
+  }
+  details p {
+    margin: 0 0 18px;
+  }
+  @media (width<=540px) {
+    main section {
+      padding: 28px 0;
+    }
+  }
+}

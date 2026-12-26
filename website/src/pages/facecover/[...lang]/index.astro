@@ -1,0 +1,154 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import '../../../styles/facecover.css';
+
+export const getStaticPaths = () => localizedPaths('facecover', 'index');
+
+const { lang, languages, root, url, t } = Astro.props;
+---
+
+<!doctype html>
+<html data-product="facecover" dir={lang.dir} lang={lang.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title}</title>
+    <meta name="description" content={t.description} />
+    <link rel="canonical" href={url} />
+    <link rel="icon" href={`${root}icon.png`} />
+    <meta property="og:type" content="website" />
+    {[''].includes(lang.path) && <meta property="og:locale" content="ja_JP" />}
+    <meta property="og:url" content={url} />
+    <meta property="og:title" content={t.title} />
+    <meta property="og:description" content={t.description} />
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/facecover/icon.png" />
+
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.lang} title={l.label} href={root + pathOf(l) || './'} />
+    ))}
+
+    <link rel="alternate" hreflang="x-default" href={root || './'} />
+
+    <script is:inline defer src={`${root}../languages.js`}></script>
+  </head>
+  <body class="wrap-anywhere">
+    <main>
+      <div class="[background:linear-gradient(120deg,#fff_15%,#e3f0ff)] border-b border-b-[#e7edf6]">
+        <div class="intro relative max-[781px]:before:[inset:auto_-5%_1%] max-[781px]:before:h-[59%] max-[781px]:before:w-[110%] max-[781px]:before:[background-size:62px_62px]">
+          <select
+            class="box-border flex-none [max-inline-size:min(36vw,10.75rem)] [min-block-size:38px] m-0 border border-[color-mix(in_srgb,currentColor_26%,transparent)] rounded-[9px] px-2 font-medium text-[14px] leading-[1.45] [font-family:system-ui,sans-serif] text-inherit bg-transparent [text-overflow:ellipsis] cursor-pointer absolute top-4 end-0 focus-visible:[outline:2px_solid_currentColor] focus-visible:[outline-offset:3px]"
+            data-languages
+            hidden
+            aria-label={t.mainLabel}
+          ></select>
+          <div class="max-w-[33em] min-w-0 max-[781px]:text-center">
+            <img
+              class="rounded-[23%] block shadow-[0_5px_14px_#2354a21a] max-[781px]:w-17.5 max-[781px]:h-17.5 max-[781px]:m-auto"
+              alt=""
+              height="92"
+              src={`${root}icon.png`}
+              width="92"
+            />
+            <h1 class="max-[781px]:mt-3.5 max-[781px]:mx-0 max-[781px]:mb-4.5 max-[781px]:text-[length:clamp(30px,8vw,40px)]">
+              {t.mainH1}
+            </h1>
+            <p class="mt-3 text-[17px] max-[781px]:text-start max-[781px]:text-[16px] max-[781px]:leading-[1.85]">
+              {t.mainP}
+            </p>
+            <p class="mt-3 text-[17px] max-[781px]:text-start max-[781px]:text-[16px] max-[781px]:leading-[1.85]">
+              {t.mainP2}
+            </p>
+            <nav
+              class="flex-wrap items-center gap-6 mt-8 mx-0 mb-3.5 flex max-[781px]:justify-center max-[781px]:gap-4.5 max-[781px]:mt-6"
+              aria-label={t.mainLabel2}
+            >
+              <a
+                class="text-[15px] font-semibold no-underline text-white bg-[#0864da] rounded-[28px] py-[13px] px-6.5 shadow-[0_7px_16px_#0864da2b] hover:bg-[#004eb8] hover:no-underline max-[781px]:py-3 max-[781px]:px-5"
+                href="#how"
+              >{t.navButton}</a>
+              <a class="text-[#0861cf] text-[15px] font-semibold no-underline hover:underline" href="#faq">{t.navA}</a>
+            </nav>
+            <small class="text-[#5e6d85] text-[13px]">{t.mainSmall}</small>
+          </div>
+          <img
+            class="border-7 border-[#20232b] rounded-[clamp(39px,3.7vw,48px)] w-[clamp(245px,23vw,294px)] h-auto me-[7%] shadow-[0_3px_0_2px_#6985ab,0_30px_50px_#24477533] max-[781px]:rounded-[40px] max-[781px]:w-[min(68vw,270px)] max-[781px]:m-0"
+            alt={t.mainAlt}
+            height="1748"
+            src={`${root}home.png`}
+            width="804"
+          />
+        </div>
+      </div>
+      <section class="w-[min(760px,88%)] m-auto pt-19 max-[781px]:pt-13" id="how">
+        <h2 class="max-[781px]:text-[24px]">{t.howH2}</h2>
+        <ol class="m-0 p-0 list-none">
+          <li class="gap-5 mt-8 flex max-[781px]:gap-3.5">
+            <span
+              class="text-[#075dc9] bg-[#eaf3ff] rounded-[50%] flex-none place-items-center w-9 h-9 font-bold grid"
+              aria-hidden="true"
+            >1</span>
+            <div>
+              <h3 class="mt-px mx-0 mb-2 text-[19px] max-[781px]:text-[17px]">{t.howH3}</h3>
+              <p>{t.howP}</p>
+            </div>
+          </li>
+          <li class="gap-5 mt-8 flex max-[781px]:gap-3.5">
+            <span
+              class="text-[#075dc9] bg-[#eaf3ff] rounded-[50%] flex-none place-items-center w-9 h-9 font-bold grid"
+              aria-hidden="true"
+            >2</span>
+            <div>
+              <h3 class="mt-px mx-0 mb-2 text-[19px] max-[781px]:text-[17px]">{t.howH32}</h3>
+              <p>{t.howP2}</p>
+            </div>
+          </li>
+          <li class="gap-5 mt-8 flex max-[781px]:gap-3.5">
+            <span
+              class="text-[#075dc9] bg-[#eaf3ff] rounded-[50%] flex-none place-items-center w-9 h-9 font-bold grid"
+              aria-hidden="true"
+            >3</span>
+            <div>
+              <h3 class="mt-px mx-0 mb-2 text-[19px] max-[781px]:text-[17px]">{t.howH33}</h3>
+              <p>{t.howP3}</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section class="w-[min(760px,88%)] m-auto pt-19 max-[781px]:pt-13" id="faq">
+        <h2 class="max-[781px]:text-[24px]">{t.navA}</h2>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            {t.faqSummary}
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">{t.faqP}</p>
+        </details>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            {t.faqSummary2}
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">{t.faqP2}</p>
+        </details>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            {t.faqSummary3}
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">{t.faqP3}</p>
+        </details>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            {t.faqSummary4}
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">{t.faqP4}</p>
+        </details>
+      </section>
+    </main>
+    <footer class="flex-wrap items-center gap-x-5.5 gap-y-3 flex justify-between w-[min(760px,88%)] mt-16 mx-auto mb-9 text-[14px]">
+      <strong>{t.mainH1}</strong>
+      <nav class="flex-wrap items-center gap-x-5.5 gap-y-3 flex" aria-label={t.footerLabel}>
+        <a class="text-[#0861cf] font-semibold no-underline hover:underline" href={`${root}support/`}>{t.navA2}</a>
+        <a class="text-[#0861cf] font-semibold no-underline hover:underline" href={`${root}privacy/`}>{t.navA3}</a>
+        <a class="text-[#0861cf] font-semibold no-underline hover:underline" href={t.navA4}>{t.navA5}</a>
+      </nav>
+    </footer>
+  </body>
+</html>

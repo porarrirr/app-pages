@@ -1,0 +1,92 @@
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities) source(none);
+@source '../pages/facecover/**/index.astro';
+
+@layer base {
+  body {
+    color: #192338;
+    margin: 0;
+    font-family:
+      -apple-system,
+      BlinkMacSystemFont,
+      Hiragino Sans,
+      Yu Gothic,
+      sans-serif;
+    line-height: 1.65;
+  }
+  .intro {
+    isolation: isolate;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6%;
+    width: min(1080px, 88%);
+    margin: auto;
+    padding: 68px 0;
+    display: flex;
+  }
+  .intro::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset-inline-end: -5%;
+    top: 8%;
+    width: 55%;
+    height: 88%;
+    background: conic-gradient(#4996ec20 25%, #3686e036 0 50%, transparent 0 75%, #438bff26 0) center / 82px
+      82px;
+    mask-image: radial-gradient(ellipse, black 35%, transparent 72%);
+  }
+  h1,
+  h2,
+  p {
+    margin: 0;
+  }
+  h1 {
+    letter-spacing: -0.055em;
+    margin: 20px 0;
+    font-size: clamp(36px, 4.1vw, 53px);
+    line-height: 1.4;
+  }
+  p {
+    color: #495970;
+    line-height: 1.95;
+  }
+  h2 {
+    letter-spacing: -0.03em;
+    margin-bottom: 22px;
+    font-size: 28px;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:after {
+    content: '+';
+    color: #0864dc;
+    font-size: 22px;
+  }
+  details[open] summary:after {
+    content: '−';
+  }
+  @media (width<=780px) {
+    .intro {
+      flex-direction: column;
+      gap: 38px;
+      padding: 44px 0 52px;
+    }
+  }
+  select[data-languages] option {
+    background: Canvas;
+    color: CanvasText;
+  }
+  html[data-product] :is(h1, h2, h3) {
+    text-wrap: balance;
+  }
+  html[data-product][dir='rtl'] :is(h1, h2, h3, p, a, button, summary) {
+    letter-spacing: normal;
+  }
+  [data-product='facecover'] .intro {
+    padding-top: 72px;
+  }
+  /* Allow long translated section titles and their annotations to share a row. */
+}

@@ -1,0 +1,108 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import '../../../styles/musiv-pages.css';
+
+export const getStaticPaths = () => localizedPaths('musiv-pages', 'terms');
+
+const { lang, languages, root, url, t } = Astro.props;
+const siteUrl = 'https://porarrirr.github.io/app-pages/musiv-pages/';
+---
+
+<!doctype html>
+<html lang={lang.lang} dir={lang.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title4}</title>
+    <link rel="canonical" href={`${url}terms.html`} />
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.hreflang} href={siteUrl + pathOf(l, 'terms.html')} />
+    ))}
+
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://porarrirr.github.io/app-pages/musiv-pages/terms.html"
+    />
+  </head>
+  <body>
+    <header class="flex flex-wrap justify-between items-center gap-x-2 gap-y-1 py-4 px-5 border-b border-b-border bg-card">
+      <p class="logo m-0 font-bold text-[1.25rem]">
+        <a class="text-inherit no-underline" href="index.html">Musiv</a>
+      </p>
+      <nav>
+        <a class="ms-4 text-muted no-underline text-[0.95rem] hover:text-accent" href="index.html">{t.navA4}</a>
+        <a class="ms-4 text-muted no-underline text-[0.95rem] hover:text-accent" href="privacy.html">{t.navA}</a>
+        <a class="ms-4 text-muted no-underline text-[0.95rem] hover:text-accent" href="support.html">{t.navA3}</a>
+        <select class="lang-select" aria-label={t.navLabel} onchange="if(this.value)location.href=this.value">
+          {languages.map((l) => (
+            <option
+              value={root + pathOf(l, 'terms.html')}
+              lang={l.lang}
+              hreflang={l.hreflang}
+              selected={l === lang}
+              aria-current={l === lang ? 'true' : undefined}
+            >
+              {l.label}
+            </option>
+          ))}
+        </select>
+      </nav>
+    </header>
+    <main class="prose max-w-168 my-0 mx-auto pt-8 px-5 pb-12">
+      <h1 class="mt-0">{t.proseH12}</h1>
+      <p class="text-muted text-[0.9rem]" set:html={t.proseUpdated} />
+      <p>{t.proseP16}</p>
+      <h2>{t.proseH211}</h2>
+      <ul class="ps-[1.2rem]">
+        <li>{t.proseLi4}</li>
+        <li set:html={t.proseLi5} />
+        <li>{t.proseLi6}</li>
+      </ul>
+      <h2>{t.proseH212}</h2>
+      <p set:html={t.proseP17} />
+      <ul class="ps-[1.2rem]">
+        <li>{t.proseLi7}</li>
+        <li>{t.proseLi8}</li>
+        <li>{t.proseLi9}</li>
+        <li>{t.proseLi10}</li>
+      </ul>
+      <h2>{t.proseH213}</h2>
+      <ul class="ps-[1.2rem]">
+        <li set:html={t.proseLi11} />
+        <li set:html={t.proseLi12} />
+        <li>{t.proseLi13}</li>
+      </ul>
+      <h2>{t.proseH214}</h2>
+      <p>{t.proseP18}</p>
+      {['mr'].includes(lang.path) && (
+        <p>वापरकर्त्यांनी प्रत्येक मालकाच्या ट्रेडमार्क मार्गदर्शक तत्त्वांचा आणि धोरणांचा आदर करावा.</p>
+      )}
+      <h2>{t.proseH215}</h2>
+      <p>{t.proseP19}</p>
+      <h2>{t.proseH216}</h2>
+      <ul class="ps-[1.2rem]">
+        <li>{t.proseLi14}</li>
+        <li>{t.proseLi15}</li>
+        <li>{t.proseLi16}</li>
+      </ul>
+      <h2>{t.proseH217}</h2>
+      <p set:html={t.proseP20} />
+      <h2>{t.proseH218}</h2>
+      <p set:html={t.proseP21} />
+      <h2>{t.proseH219}</h2>
+      <p>{t.proseP22}</p>
+      <h2>{t.proseH220}</h2>
+      <p set:html={t.proseP23} />
+      <h2>{t.proseH221}</h2>
+      <p>
+        <a href={t.proseA3}>ongakulinkapp@rarari.org</a>
+      </p>
+    </main>
+    <footer class="site-footer text-center py-8 px-4 border-t border-t-border text-[0.9rem]">
+      <a href="index.html">{t.navA4}</a>
+      <a href="privacy.html">{t.siteFooterA}</a>
+      <a href="support.html">{t.navA3}</a>
+    </footer>
+  </body>
+</html>

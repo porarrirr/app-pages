@@ -1,0 +1,90 @@
+---
+import { localizedPaths, pathOf } from '../../lib/i18n';
+import '../../styles/catalog.css';
+
+export const getStaticPaths = () => localizedPaths('catalog', 'index');
+
+const { lang, languages, root, t } = Astro.props;
+---
+
+<!doctype html>
+<html dir={lang.dir} lang={lang.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>{t.title}</title>
+    <meta content={t.description} name="description" />
+
+    {languages.map((l) => (
+      <link href={root + pathOf(l) || './'} hreflang={l.lang} rel="alternate" title={l.label} />
+    ))}
+
+    <link href={root || './'} hreflang="x-default" rel="alternate" />
+
+    <script is:inline defer src={`${root}languages.js`}></script>
+  </head>
+  <body class="m-auto max-w-[1220px] pt-[clamp(32px,5vw,74px)] px-[clamp(18px,4vw,52px)] pb-18 bg-paper text-ink font-normal text-[16px] leading-[1.6] [font-family:system-ui,sans-serif] wrap-anywhere">
+    <header>
+      <div class="flex items-center justify-between gap-4 mb-7.5 max-[661px]:mb-5">
+        <h1 class="max-[371px]:text-[22px]">{t.title}</h1>
+        <select
+          class="box-border flex-none [max-inline-size:min(36vw,10.75rem)] m-0 border border-line font-medium text-[14px] leading-[1.45] [font-family:system-ui,sans-serif] text-inherit [text-overflow:ellipsis] cursor-pointer bg-surface px-3.5 rounded-[12px] min-h-10.5 max-[371px]:[max-inline-size:32vw] max-[371px]:px-2 focus-visible:[outline:2px_solid_currentColor] focus-visible:[outline-offset:3px]"
+          aria-label={t.headerLabel}
+          data-languages
+          hidden
+        ></select>
+      </div>
+      <nav class="max-[661px]:mb-5 max-[661px]:gap-1.5" aria-label={t.headerLabel2} hidden>
+        <button data-category="all" aria-pressed="true">{t.navButton}</button>
+        <button data-category="music" aria-pressed="false">{t.navButton2}</button>
+        <button data-category="audio" aria-pressed="false">{t.navButton3}</button>
+        <button data-category="photos" aria-pressed="false">{t.navButton4}</button>
+        <button data-category="study" aria-pressed="false">{t.navButton5}</button>
+        <button data-category="camera" aria-pressed="false">{t.navButton6}</button>
+        <button data-category="health" aria-pressed="false">{t.navButton7}</button>
+        <button data-category="daily" aria-pressed="false">{t.navButton8}</button>
+      </nav>
+    </header>
+    <main class="max-[661px]:grid-cols-[1fr] max-[661px]:gap-2.5 max-[1001px]:grid-cols-2">
+      <a data-category="music" href={t.mainA}><h2 set:html={t.mainH2} />
+        <p>{t.mainP}</p></a>
+      <a data-category="study" href={t.mainA2}><h2 set:html={t.mainH22} />
+        <p>{t.mainP2}</p></a>
+      <a data-category="photos" href={t.mainA3}><h2 set:html={t.mainH23} />
+        <p>{t.mainP3}</p></a>
+      <a data-category="photos" href={t.mainA4}><h2 set:html={t.mainH24} />
+        <p>{t.mainP4}</p></a>
+      <a data-category="study" href={t.mainA5}><h2 set:html={t.mainH25} />
+        <p>{t.mainP5}</p></a>
+      <a data-category="music" href={t.mainA6}><h2 set:html={t.mainH26} />
+        <p>{t.mainP6}</p></a>
+      <a data-category="audio" href={t.mainA7}><h2 set:html={t.mainH27} />
+        <p>{t.mainP7}</p></a>
+      <a data-category="photos" href={t.mainA8}><h2 set:html={t.mainH28} />
+        <p>{t.mainP8}</p></a>
+      <a data-category="audio" href={t.mainA9}><h2 set:html={t.mainH29} />
+        <p>{t.mainP9}</p></a>
+      <a data-category="music" href={t.mainA10}><h2 set:html={t.mainH210} />
+        <p>{t.mainP10}</p></a>
+      <a data-category="photos" href={t.mainA11}><h2 set:html={t.mainH211} />
+        <p>{t.mainP11}</p></a>
+      <a data-category="audio" href={`${root}voicewake/`}><h2 set:html={t.mainH212} />
+        <p>{t.mainP12}</p></a>
+      <a data-category="camera" href={t.mainA12}><h2 set:html={t.mainH213} />
+        <p>{t.mainP13}</p></a>
+      <a data-category="audio" href={t.mainA13}><h2 set:html={t.mainH214} />
+        <p>{t.mainP14}</p></a>
+      <a data-category="camera" href={t.mainA14}><h2 set:html={t.mainH215} />
+        <p>{t.mainP15}</p></a>
+      <a data-category="camera" href={t.mainA15}><h2 set:html={t.mainH216} />
+        <p>{t.mainP16}</p></a>
+      <a data-category="health" href={t.mainA16}><h2 set:html={t.mainH217} />
+        <p>{t.mainP17}</p></a>
+      <a data-category="health" href={t.mainA17}><h2 set:html={t.mainH218} />
+        <p>{t.mainP18}</p></a>
+      <a data-category="daily" href={t.mainA18}><h2 set:html={t.mainH219} />
+        <p>{t.mainP19}</p></a>
+    </main>
+    <script is:inline src={`${root}catalog.js`}></script>
+  </body>
+</html>

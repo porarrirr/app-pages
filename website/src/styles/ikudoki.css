@@ -1,0 +1,164 @@
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities) source(none);
+@source '../pages/ikudoki/**/index.astro';
+
+@custom-variant not-lang-ja (&:not(:lang(ja)));
+
+@theme inline {
+  --color-line: var(--line);
+  --color-paper: var(--paper);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  button,
+  a {
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  button {
+    border: 0;
+    background: transparent;
+    padding: 0;
+  }
+
+  main {
+    --ink: #203b60;
+    --paper: #fffdf7;
+    --line: #ded3b8;
+    overflow: hidden;
+    color: var(--ink);
+    background: #f7f1e1;
+    container-type: inline-size;
+  }
+  h1,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(30px, 5.35cqw, 78px);
+    line-height: 1.36;
+    font-weight: 900;
+    letter-spacing: 0.015em;
+    margin: 0.45em 0;
+  }
+  p {
+    font-size: clamp(14px, 1.85cqw, 20px);
+    line-height: 1.95;
+    font-weight: 500;
+  }
+  article svg {
+    width: clamp(36px, 6cqw, 66px);
+    height: auto;
+    display: block;
+  }
+
+  main {
+    background: linear-gradient(#f7f1e1 42%, #f4f6f5 80%);
+    --paper: white;
+    --line: #dae4e1;
+  }
+  .weather svg {
+    width: 8%;
+  }
+  .hour {
+    text-align: center;
+    width: 17%;
+    padding: 1% 0;
+    border-radius: 14px;
+    line-height: 1.55;
+  }
+  .hour svg {
+    width: 4cqw;
+    margin: auto;
+    display: block;
+  }
+  .hour[aria-pressed='true'] {
+    background: #e5f8ef;
+    color: #176b60;
+  }
+  #demo svg {
+    width: 2.4em;
+    vertical-align: middle;
+    margin-right: 10px;
+  }
+  @container (max-width:560px) {
+    article svg {
+      position: absolute;
+      left: 16px;
+      top: 17px;
+    }
+    .hour svg {
+      width: 7cqw;
+    }
+  }
+  #demo:empty {
+    display: none;
+  }
+  #demo:not(:empty) {
+    margin: 0 5% 1.2em;
+    border-radius: 16px;
+  }
+  .hour {
+    transition: background 0.2s;
+  }
+  .hour:hover {
+    background: #edf7fc;
+  }
+  :focus-visible {
+    outline: 3px solid #176b60;
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+    @keyframes drift {
+      to {
+        translate: -14px 2px;
+      }
+    }
+    #demo svg {
+      animation: bloom 0.45s ease-out;
+    }
+    @keyframes bloom {
+      from {
+        transform: translateY(5px) scale(0.5);
+      }
+      65% {
+        transform: translateY(-3px) scale(1.14);
+      }
+    }
+  }
+  @container (max-width:560px) {
+    .weather img {
+      max-width: 31%;
+      object-fit: contain;
+      object-position: top;
+    }
+  }
+  select[data-languages] option {
+    background: Canvas;
+    color: CanvasText;
+  }
+  html[data-product] :is(h1, h2, h3) {
+    text-wrap: balance;
+  }
+  html[data-product][dir='rtl'] :is(h1, h2, h3, p, a, button, summary) {
+    letter-spacing: normal;
+  }
+  [data-product='ikudoki'] .hour {
+    min-width: 0;
+  }
+  @media (max-width: 640px) {
+    [data-product='ikudoki'] .weather img {
+      max-width: 18%;
+    }
+  }
+  /* Allow long translated section titles and their annotations to share a row. */
+}

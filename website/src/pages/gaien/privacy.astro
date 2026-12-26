@@ -1,0 +1,557 @@
+---
+import '../../styles/gaien.css';
+import Footer from '../../components/gaien/Footer.astro';
+---
+
+<!doctype html>
+<html lang="ja" data-lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>プライバシーポリシー・免責事項｜StudyTrail</title>
+    <meta
+      name="description"
+      content="StudyTrailのプライバシーポリシー、免責事項、オンデバイス処理（カメラ・位置情報・スクリーンタイム）、第三者サービスおよび個人情報に関するお問い合わせ先。"
+    />
+    <meta name="apple-itunes-app" content="app-id=6771300607" />
+    <meta name="theme-color" content="#F2F3F7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141D1A" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://porarrirr.github.io/app-pages/gaien/privacy.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="StudyTrail" />
+    <meta property="og:url" content="https://porarrirr.github.io/app-pages/gaien/privacy.html" />
+    <meta property="og:title" content="プライバシーポリシー・免責事項｜StudyTrail" />
+    <meta property="og:description" content="StudyTrailにおけるデータの取り扱いと免責事項。" />
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/gaien/assets/app-icon.png" />
+    <link rel="icon" href="assets/app-icon.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/vendor/remixicon/remixicon.css" />
+
+    <script is:inline>
+      (() => {
+        try {
+          const t = localStorage.getItem('studytrail-theme');
+          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+          const RTL = new Set(['ar-SA', 'he', 'ur-PK']);
+          const ALIAS = {
+            en: 'en-US',
+            zh: 'zh-Hans',
+            pt: 'pt-BR',
+            ar: 'ar-SA',
+            ur: 'ur-PK',
+            es: 'es-ES',
+            fr: 'fr-FR',
+            de: 'de-DE',
+          };
+          const p = new URLSearchParams(location.search).get('lang');
+          let l = (p || localStorage.getItem('studytrail-lang') || '').trim();
+          l = ALIAS[l.toLowerCase()] || l;
+          if (/^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})?$/.test(l)) {
+            document.documentElement.dataset.lang = l;
+            document.documentElement.lang = l;
+            document.documentElement.dir = RTL.has(l) ? 'rtl' : 'ltr';
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <script is:inline src="assets/site.js" defer></script>
+  </head>
+  <body class="min-h-screen selection:bg-forest-800 selection:text-white dark:selection:bg-forest-300 dark:selection:text-forest-950">
+    <a
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-forest-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+      href="#main"
+    >{' '}
+      <span data-i18n="s010">本文へ移動</span>{' '}</a>
+    <header class="st-glass-nav sticky top-0 z-40">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <a
+          class="flex items-center gap-2.5 text-[17px] font-bold tracking-tight text-[#111815] dark:text-[#F1F5F3]"
+          href="index.html"
+        >{' '}
+          <img
+            class="h-[34px] w-[34px] rounded-[9px] shadow-sm ring-1 ring-black/5 dark:ring-white/10"
+            src="assets/app-icon.webp"
+            alt=""
+            width="34"
+            height="34"
+          />
+          <span>StudyTrail</span>{' '}</a>
+        <nav
+          class="hidden items-center gap-1 rounded-full bg-black/[0.04] p-1 dark:bg-white/[0.06] md:flex"
+          aria-label="Main navigation"
+          data-i18n-aria="aria.mainnav"
+        >
+          <a
+            class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white"
+            href="index.html"
+          >{' '}
+            <span data-i18n="s034">ホーム</span>{' '}</a>
+          <a
+            class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white"
+            href="support.html"
+          >{' '}
+            <span data-i18n="s013">サポート</span>{' '}</a>
+          <a
+            class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-[#111815] shadow-xs dark:bg-[#2A3733] dark:text-[#F1F5F3]"
+            href="privacy.html"
+            aria-current="page"
+          >{' '}
+            <span data-i18n="s014">プライバシー</span>{' '}</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <label class="relative inline-flex h-9 items-center gap-1.5 rounded-full border border-[#DDE2DF] bg-white/80 text-xs font-semibold text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]">{' '}
+            <i class="ri-translate-2 text-sm text-forest-800 dark:text-forest-300" aria-hidden="true"></i>
+            <select
+              class="bg-transparent py-1 text-xs font-semibold"
+              data-lang-select
+              data-i18n-aria="aria.lang"
+              aria-label="Language"
+            ></select>
+            <i
+              class="ri-arrow-down-s-line pointer-events-none absolute right-2.5 text-sm"
+              aria-hidden="true"
+            ></i>{' '}</label>
+          <button
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]"
+            type="button"
+            data-theme-toggle
+            aria-label="Toggle color theme"
+            data-i18n-aria="aria.theme"
+          ><i class="ri-sun-line hidden text-base" data-icon-sun aria-hidden="true"></i>
+            <i class="ri-moon-clear-line text-base" data-icon-moon aria-hidden="true"></i></button>
+          <a
+            class="hidden h-9 items-center gap-1.5 rounded-full bg-forest-800 px-4 text-xs font-semibold text-white transition hover:bg-forest-900 dark:bg-forest-300 dark:text-forest-950 dark:hover:bg-forest-200 sm:inline-flex"
+            href="https://apps.apple.com/jp/app/id6771300607"
+            target="_blank"
+            rel="noopener noreferrer"
+          >{' '}
+            <i class="ri-apple-fill text-sm" aria-hidden="true"></i>
+            <span>App Store</span>{' '}</a>
+          <button
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#111815] dark:border-[#303E37] dark:bg-[#202A27] dark:text-white md:hidden"
+            type="button"
+            data-mobile-menu-toggle
+            aria-expanded="false"
+            aria-label="Menu"
+            data-i18n-aria="aria.menu"
+          ><i class="ri-menu-3-line text-lg" data-menu-open aria-hidden="true"></i>
+            <i class="ri-close-line hidden text-lg" data-menu-close aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <div
+        class="hidden border-t border-[#E8EBE9] bg-white/95 px-4 py-4 backdrop-blur-xl dark:border-[#303E37] dark:bg-[#141D1A]/95 md:hidden"
+        data-mobile-menu
+      >
+        <div class="flex flex-col gap-1.5">
+          <a
+            class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]"
+            href="index.html"
+          ><span data-i18n="s034">ホーム</span></a>
+          <a
+            class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]"
+            href="support.html"
+          ><span data-i18n="s017">サポート・FAQ</span></a>
+          <a
+            class="rounded-2xl bg-[#F2F3F7] px-4 py-2.5 text-sm font-semibold text-[#111815] dark:bg-[#202A27] dark:text-white"
+            href="privacy.html"
+          ><span data-i18n="s018">プライバシーポリシー</span></a>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="st-hero-bg border-b border-[#E4E8E5] py-12 dark:border-[#26322D] sm:py-16">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+            <div>
+              <p class="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
+                <i class="ri-shield-check-line text-sm"></i>
+                <span data-i18n="s183">Legal &amp; Privacy</span>
+              </p>
+              <h1 class="mt-2.5 text-3xl font-extrabold text-[#111815] dark:text-white sm:text-5xl">
+                <span data-i18n="s184">プライバシーポリシー＆免責事項</span>
+              </h1>
+              <p class="mt-3 max-w-xl text-sm text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
+                <span data-i18n="s185">StudyTrail
+                  におけるデータの取り扱い、オンデバイス処理の原則、および免責事項（利用規約）について定めています。</span>
+              </p>
+            </div>
+            <dl class="st-card flex shrink-0 gap-6 px-5 py-3.5 text-xs">
+              <div>
+                <dt class="font-semibold text-[#64756F] dark:text-[#8CA096]">
+                  <span data-i18n="s186">制定日</span>
+                </dt>
+                <dd class="mt-0.5 font-bold tabular-nums-clean text-[#111815] dark:text-white">
+                  <time datetime="2025-05-20">2025-05-20</time>
+                </dd>
+              </div>
+              <div class="border-l border-[#E8EBE9] pl-6 dark:border-[#303E37]">
+                <dt class="font-semibold text-[#64756F] dark:text-[#8CA096]">
+                  <span data-i18n="s187">最終改訂日</span>
+                </dt>
+                <dd class="mt-0.5 font-bold tabular-nums-clean text-[#111815] dark:text-white">
+                  <time datetime="2026-12-14">2026-12-14</time>
+                </dd>
+              </div>
+            </dl>
+          </div>
+          <div class="mt-8 grid gap-4 md:grid-cols-3">
+            <div class="st-card p-5">
+              <div class="flex items-center gap-2.5 text-sm font-bold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-smartphone-line text-base"></i></span>
+                <span data-i18n="s188">ローカルファースト設計</span>
+              </div>
+              <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s189">
+                学習記録は端末内に保存され、アカウント登録なしで利用できます。クラウド同期はユーザーが明示的に有効にした場合のみ動作します。
+              </p>
+            </div>
+            <div class="st-card p-5">
+              <div class="flex items-center gap-2.5 text-sm font-bold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-eye-off-line text-base"></i></span>
+                <span data-i18n="s190">カメラ・位置情報は端末内完結</span>
+              </div>
+              <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s191">
+                見守りペットの人物検出や集中制限の場所判定・スクリーンタイム制御はすべて端末内で完結し、映像や位置情報を外部送信しません。
+              </p>
+            </div>
+            <div class="st-card p-5">
+              <div class="flex items-center gap-2.5 text-sm font-bold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-delete-bin-line text-base"></i></span>
+                <span data-i18n="s192">削除と書き出し</span>
+              </div>
+              <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s193">
+                設定からアカウント削除や記録の書き出しができます。外部に共有済みの情報は共有先で管理してください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <aside class="lg:col-span-4 xl:col-span-3">
+            <div class="st-card p-5 lg:sticky lg:top-24">
+              <p class="text-xs font-bold tracking-wider text-[#64756F] uppercase dark:text-[#8CA096]">
+                <span data-i18n="s194">目次</span>
+              </p>
+              <nav
+                class="mt-3 flex flex-col gap-1 text-sm"
+                aria-label="Privacy policy table of contents"
+                data-i18n-aria="aria.toc"
+              >
+                <a
+                  class="rounded-xl px-3 py-2 font-bold text-[#111815] hover:bg-[#F2F3F7] dark:text-white dark:hover:bg-[#17211E]"
+                  href="#privacy"
+                >{' '}
+                  <span data-i18n="s018">プライバシーポリシー</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#data"
+                >{' '}
+                  <span data-i18n="s195">1. 取得する情報と利用目的</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#services"
+                >{' '}
+                  <span data-i18n="s196">2. 利用する第三者サービス</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#international-transfer"
+                >{' '}
+                  <span data-i18n="s197">3. 外国にある第三者への提供</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#disclosure"
+                >{' '}
+                  <span data-i18n="s198">4. 第三者提供について</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#security"
+                >{' '}
+                  <span data-i18n="s199">5. 安全管理措置</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#requests"
+                >{' '}
+                  <span data-i18n="s200">6. 開示等の請求手続き</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#retention"
+                >{' '}
+                  <span data-i18n="s201">7. データの保管・削除</span>{' '}</a>
+                <a
+                  class="rounded-xl py-1.5 pr-3 pl-6 text-xs font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#identifiers"
+                >{' '}
+                  <span data-i18n="s202">8. Cookie・端末識別子等</span>{' '}</a>
+                <a
+                  class="mt-1 rounded-xl px-3 py-2 font-bold text-[#111815] hover:bg-[#F2F3F7] dark:text-white dark:hover:bg-[#17211E]"
+                  href="#disclaimer"
+                >{' '}
+                  <span data-i18n="s203">免責事項（利用規約）</span>{' '}</a>
+                <a
+                  class="rounded-xl px-3 py-2 font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#changes"
+                >{' '}
+                  <span data-i18n="s204">ポリシーの変更</span>{' '}</a>
+                <a
+                  class="rounded-xl px-3 py-2 font-medium text-[#54645E] hover:bg-[#F2F3F7] hover:text-[#111815] dark:text-[#9CB0A6] dark:hover:bg-[#17211E] dark:hover:text-white"
+                  href="#contact"
+                >{' '}
+                  <span data-i18n="s205">お問い合わせ・苦情窓口</span>{' '}</a>
+              </nav>
+            </div>
+          </aside>
+          <div class="st-prose space-y-8 lg:col-span-8 xl:col-span-9">
+            <div
+              class="rounded-2xl border border-forest-800/20 bg-forest-50 px-5 py-4 text-xs leading-relaxed text-forest-900 dark:border-forest-300/20 dark:bg-[#1A2A24] dark:text-forest-200"
+              data-i18n="s247"
+            ></div>
+            <section class="st-card p-6 sm:p-9" id="privacy">
+              <h2 class="text-2xl font-extrabold text-[#111815] dark:text-white">
+                <span data-i18n="s018">プライバシーポリシー</span>
+              </h2>
+              <div class="mt-5 rounded-2xl border border-[#DDE2DF] bg-[#F6F8F7] p-4 text-sm text-[#2A3934] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#D1DFD8]">
+                <p data-i18n="s206"><strong>個人情報取扱事業者:</strong> StudyTrail 開発者（以下「開発者」）<br /><strong>お問い合わせ先:</strong> <a class="font-semibold text-forest-800 underline underline-offset-4 dark:text-forest-300" href="mailto:toiawasestudyapp@rarari.org">toiawasestudyapp@rarari.org</a><br />開発者の氏名・住所、安全管理措置など法令に定める事項は、ご本人からの求めに応じ遅滞なくお知らせします。お問い合わせで受け取る情報は回答・調査に必要な期間に限り扱います。</p>
+              </div>
+              <p class="mt-5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s207">
+                開発者は、個人情報の保護に関する法律（平成15年法律第57号。以下「個人情報保護法」）その他の関連法令を遵守し、ユーザーの個人情報を適切に取り扱います。
+              </p>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="data">
+                <span data-i18n="s222">1. 取得する情報および利用目的</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s208">
+                開発者は、以下の情報を取得し、それぞれ記載の目的の範囲内で利用します（個人情報保護法第17条・第18条）。
+              </p>
+              <ul
+                class="mt-3 list-disc space-y-2.5 pl-5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]"
+                data-i18n="s209"
+              >
+                <li><strong>アカウント情報（メールアドレス・パスワード）:</strong> クラウド同期機能をご利用の場合、Firebase Authentication を通じたユーザー認証およびクラウド同期機能の提供に利用します。パスワードは Firebase のサーバー上でハッシュ化され、開発者が直接閲覧・取得することはありません。</li>
+                <li><strong>学習記録データ（科目、教材名、問題進捗、タイマー記録、時間割、学習目標、テスト日程等）:</strong> アプリ内での学習記録の保存・表示、およびクラウド同期機能をご利用の場合はサーバーへの保管に利用します。</li>
+                <li><strong>カメラ（ISBN バーコード読取・見守りペット機能をご利用の場合）:</strong> 教材登録時のバーコード読み取り、および見守りペット機能におけるオンデバイス人物検出のみに使用します。カメラ映像の表示（見守りペット時）・録画・保存・外部送信は一切行いません。</li>
+                <li><strong>位置情報（iOS の集中制限・場所ルールをご利用の場合）:</strong> ユーザーが指定した場所（学校・図書館等）にいるあいだ、許可したアプリ以外を制限するために、端末上でジオフェンス判定を行います。位置情報は端末内のみで処理し、開発者のサーバーおよび Firebase へ送信しません。この機能はユーザーが明示的に有効にした場合に限り動作し、バックグラウンドでの判定には OS の「位置情報の常に許可」が必要です。</li>
+                <li><strong>スクリーンタイム設定（iOS の集中制限機能をご利用の場合）:</strong> Apple Family Controls を用いて、選択されたアプリ・カテゴリの使用制限を端末内のみで実行します。制限対象アプリの一覧や使用状況が開発者のサーバーへ送信されることはありません。</li>
+                <li><strong>書籍検索クエリ（ISBN・書名検索をご利用の場合）:</strong> 教材の書誌情報を自動入力する目的で、入力または読み取った ISBN やキーワードを Google Books API へ送信する場合があります。</li>
+                <li>
+                  Google Analytics for Firebase や Firebase Crashlytics
+                  を有効にしたバージョンでは、品質改善・不具合調査のため、アプリのインスタンス識別子、端末やOSの情報、画面遷移、操作やクラッシュの記録等が有効な機能に応じてGoogle
+                  LLCへ送信されることがあります。
+                </li>
+                <li><strong>不正利用の防止</strong>　対応する機能ではFirebase App Checkを利用し、アプリや端末の正当性を確認するための認証情報を処理します。</li>
+                <li><strong>任意のChatGPT連携</strong>　対応版で接続を許可すると、ChatGPTから要求があったとき、科目、教材、自由記述のメモを含む学習記録、予定、目標、試験、時間割などを閲覧・集計するため、クラウド同期データのうち許可した範囲をOpenAIに送ります。編集も許可すると、追加・変更・削除が同期先にも反映されます。教材の削除で関連する予定や記録が消える場合があります。接続前に共有先のアカウントとワークスペースを確認し、第三者の個人情報や機密事項を含めないでください。</li>
+              </ul>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="services">
+                <span data-i18n="s223">2. 利用する第三者サービス（SDK / API）</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s210">
+                当アプリは以下の第三者サービスを利用しており、各サービスにおいて情報が処理されます。各サービスの詳細は、それぞれのプライバシーポリシーをご確認ください。
+              </p>
+              <div class="mt-4 overflow-x-auto rounded-2xl border border-[#E8EBE9] dark:border-[#303E37]">
+                <table class="w-full text-left text-sm">
+                  <thead class="bg-[#F4F6F5] text-xs font-bold text-[#44544E] dark:bg-[#17211E] dark:text-[#A4B7AE]">
+                    <tr>
+                      <th class="px-4 py-3">
+                        <span data-i18n="s224">サービス名</span>
+                      </th>
+                      <th class="px-4 py-3">
+                        <span data-i18n="s225">提供元</span>
+                      </th>
+                      <th class="px-4 py-3">
+                        <span data-i18n="s226">利用目的</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#E8EBE9] text-[#2F3F39] dark:divide-[#303E37] dark:text-[#C5D5CD]">
+                    <tr>
+                      <td class="px-4 py-3 font-medium">Firebase Authentication</td>
+                      <td class="px-4 py-3">Google LLC</td>
+                      <td class="px-4 py-3">
+                        <span data-i18n="s227">ユーザー認証（クラウド同期利用時）</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3 font-medium">Cloud Firestore</td>
+                      <td class="px-4 py-3">Google LLC</td>
+                      <td class="px-4 py-3">
+                        <span data-i18n="s228">クラウドデータ同期・保管</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3 font-medium">Firebase App Check</td>
+                      <td class="px-4 py-3">Google LLC</td>
+                      <td class="px-4 py-3">
+                        <span data-i18n="s229">アプリの正当性の確認</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3 font-medium">ChatGPT / Cloudflare Workers</td>
+                      <td class="px-4 py-3">OpenAI / Cloudflare, Inc.</td>
+                      <td class="px-4 py-3">
+                        <span data-i18n="s230">任意のAI連携の承認・処理</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3 font-medium">Google Books API</td>
+                      <td class="px-4 py-3">Google LLC</td>
+                      <td class="px-4 py-3">
+                        <span data-i18n="s231">教材登録時の書誌情報検索（任意利用時）</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="mt-3 text-xs text-[#54645E] dark:text-[#9CB0A6]"><span data-i18n="s232">各サービスのプライバシーポリシー:</span> <a class="font-semibold text-forest-800 underline underline-offset-4 dark:text-forest-300" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> · <a class="underline" href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> · <a class="underline" href="https://openai.com/policies/privacy-policy/">OpenAI</a></p>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="international-transfer">
+                <span data-i18n="s233">3. 外国にある第三者への提供（個人情報保護法第28条）</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s211">
+                同期・連携には米国の事業者が関与します。契約主体、処理場所や保存条件はサービスにより異なります。
+              </p>
+              <ul
+                class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]"
+                data-i18n="s212"
+              >
+                <li>
+                  Google LLCは認証・同期を、Cloudflare,
+                  Inc.は任意のAI連携の承認・通信処理を、OpenAIは許可されたデータを使った回答生成などを担います。接続状態はGoogle
+                  Cloudの東京リージョンに保存します。
+                </li>
+                <li>米国には州や分野ごとに異なる個人情報保護制度があり、日本と同一ではありません。通信の暗号化やアクセス制御を利用します。各社の取扱いは上記リンク、外国の制度は<a class="underline" href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/">個人情報保護委員会の資料</a>も参照してください。外国への提供について法令上必要な情報や保護措置の確認は下記窓口で受け付けます。</li>
+              </ul>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="disclosure">
+                <span data-i18n="s234">4. 第三者提供について</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s213">
+                開発者は、以下の場合を除き、取得した個人情報をユーザーの同意なしに第三者に提供・開示することはありません。
+              </p>
+              <ul
+                class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]"
+                data-i18n="s214"
+              >
+                <li>法令に基づく場合</li>
+                <li>
+                  人の生命、身体または財産の保護のために必要がある場合であって、本人の同意を得ることが困難であるとき
+                </li>
+                <li>
+                  公衆衛生の向上または児童の健全な育成の推進のために特に必要がある場合であって、本人の同意を得ることが困難であるとき
+                </li>
+                <li>
+                  国の機関もしくは地方公共団体またはその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合であって、本人の同意を得ることにより当該事務の遂行に支障を及ぼすおそれがあるとき
+                </li>
+              </ul>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="security">
+                <span data-i18n="s235">5. 安全管理措置（個人情報保護法第23条）</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s215">
+                開発者は、取り扱う個人データの漏えい、滅失または毀損の防止その他の安全管理のため、以下の措置を講じています。
+              </p>
+              <ul
+                class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]"
+                data-i18n="s216"
+              >
+                <li><strong>通信の暗号化:</strong> アプリとサーバー間の通信は SSL/TLS により暗号化されています。</li>
+                <li><strong>アクセス制御:</strong> Firebase Security Rules により、ユーザーは自身のデータにのみアクセスできるよう制御しています。</li>
+                <li><strong>認証情報の保護:</strong> パスワードは Firebase Authentication によりハッシュ化して保管され、開発者が平文のパスワードにアクセスすることはありません。</li>
+                <li><strong>データ保管:</strong> クラウドデータは Google LLC が運営するデータセンターに保管され、同社の物理的・技術的セキュリティ措置により保護されています。</li>
+              </ul>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="requests">
+                <span data-i18n="s236">6. 開示等の請求手続き（個人情報保護法第33条〜第39条）</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s217">
+                ユーザーは、開発者に対して、個人情報保護法に基づき、以下の請求を行うことができます。
+              </p>
+              <ul
+                class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]"
+                data-i18n="s218"
+              >
+                <li>保有個人データの利用目的の通知</li>
+                <li>保有個人データの開示</li>
+                <li>保有個人データの内容の訂正、追加または削除</li>
+                <li>保有個人データの利用の停止または消去</li>
+                <li>保有個人データの第三者への提供の停止</li>
+              </ul>
+              <p class="mt-3 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s219">
+                上記の請求を希望される場合は、本人確認のうえ、下記お問い合わせ先までメールにてご連絡ください。合理的な期間内に対応いたします。なお、アプリ内の設定画面から、ご自身のアカウントおよび登録データを直接削除することも可能です。
+              </p>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="retention">
+                <span data-i18n="s237">7. データの保管・削除</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s220">
+                必要な記録を先にJSONで書き出してください。サインインして設定の「クラウド同期」から「アカウントを削除」を選び、求められた場合は現在のパスワードを入力します。アカウント、同期データとこの端末の学習データが削除対象になります。AI連携は設定から解除できます。解除後の新規アクセス停止と保存済みデータの消去は別です。同期の反映、バックアップや処理記録の消去には時間がかかる場合があります。送信済みの会話はChatGPT側で管理・削除してください。
+                設定で連携を解除しても、すでに共有したデータはChatGPT側に残る場合があります。
+              </p>
+              <h3 class="mt-8 text-lg font-bold text-[#111815] dark:text-white" id="identifiers">
+                <span data-i18n="s238">8. Cookie・端末識別子等の利用</span>
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s221">
+                AI連携の承認ページでは接続開始ブラウザの確認用に有効期間5分のCookieを使います。二重処理の防止のため接続識別子、操作種別や件数等の処理記録には7日の期限を設定し、期限後に順次消去します。ウェブサイトでは言語・表示設定をブラウザに保存します。GitHub
+                Pagesは安全管理のためIPアドレスを記録します。Webフォントの読み込み時にGoogleにも接続します。
+              </p>
+            </section>
+            <section class="st-card p-6 sm:p-9" id="disclaimer">
+              <h2 class="text-2xl font-extrabold text-[#111815] dark:text-white">
+                <span data-i18n="s239">免責事項（利用規約）</span>
+              </h2>
+              <div class="mt-5 rounded-2xl border border-study-amber/30 bg-study-amber-soft/60 p-4 text-sm text-[#5E3C00] dark:border-[#FFB340]/25 dark:bg-[#332512] dark:text-[#F4D08B]">
+                <p data-i18n="s240">利用条件の改定を2026年12月14日に公表しました。責任範囲・未成年者の利用・変更手続の改定は2027年1月14日から適用し、個別の同意が必要な場合は同意を得た方に適用します。個人情報の提供に必要な同意は別途確認します。 <a class="underline" href="https://github.com/porarrirr/app-pages/blob/6857831/gaien/assets/i18n/ja.json">改定前の文面</a></p>
+              </div>
+              <ol
+                class="mt-5 list-decimal space-y-3.5 pl-5 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]"
+                data-i18n="s241"
+              >
+                <li><strong>保証の否認:</strong> 当アプリは「現状有姿（As-Is）」で提供されます。開発者は、当アプリに事実上または法律上の瑕疵（安全性、信頼性、正確性、完全性、有効性、特定の目的への適合性、セキュリティなどに関する欠陥、エラーやバグ、権利侵害などを含みますがこれらに限りません）がないことを明示的にも黙示的にも保証しません。開発者は、当アプリに関していかなる種類の保証（商品性、特定目的への適合性、非侵害性を含むがこれらに限らない）も行いません。</li>
+                <li>
+                  開発者の軽過失による債務不履行または不法行為の場合に限り、賠償範囲を現実に生じた直接かつ通常の損害に限ります。開発者、代表者または使用者の故意・重過失、生命・身体への損害、法令上制限できない責任には、いずれの制限も適用しません。
+                </li>
+                <li>
+                  重要な記録は定期的に書き出してください。外部サービスの障害や通信の中断によりデータが同期されない場合があります。復旧や外部サービスの継続は保証しません。
+                </li>
+                <li><strong>知的財産権:</strong> 当アプリのソフトウェア、デザイン、ロゴ、アイコン、テキスト、画像その他一切のコンテンツに関する著作権、商標権その他の知的財産権は、開発者または正当な権利を有する第三者に帰属します。ユーザーは、法律で認められた私的使用の範囲を超えて、これらを複製、改変、配布、公衆送信等することはできません。</li>
+                <li>
+                  未成年の方は保護者と一緒に内容を確認し、同意を得てご利用ください。情報の共有による結果を理解できない場合は、保護者の確認と必要な同意を得るまで同期・AI連携を使わないでください。
+                </li>
+                <li><strong>準拠法および管轄:</strong> 本免責事項およびプライバシーポリシーの解釈・適用は、日本法に準拠するものとします。当アプリに関する一切の紛争については、札幌地方裁判所を第一審の管轄裁判所とします。ただし、ユーザーが消費者契約法上の「消費者」に該当する場合、本条項はユーザーの法律上の権利（民事訴訟法に基づく管轄裁判所の選択権を含む）を制限するものではありません。</li>
+                <li><strong>分離可能性:</strong> 本免責事項またはプライバシーポリシーの一部の条項が法令等により無効または執行不能と判断された場合であっても、その他の条項は引き続き完全に有効であるものとします。</li>
+              </ol>
+            </section>
+            <section class="st-card p-6 sm:p-9" id="changes">
+              <h2 class="text-xl font-extrabold text-[#111815] dark:text-white">
+                <span data-i18n="s242">ポリシーの変更</span>
+              </h2>
+              <p class="mt-3 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s243">
+                利用者一般の利益に適合する場合、または契約の目的に反せず、必要性・内容などに照らして合理的な場合に、変更内容と効力発生日を事前に周知して変更します。それ以外の変更は個別に合意を得ます。
+                重要な変更は内容と適用日をあらかじめ掲載します。法令上必要な同意は、変更後の取扱いを始める前に別途取得します。
+              </p>
+            </section>
+            <section class="st-card p-6 sm:p-9" id="contact">
+              <h2 class="text-xl font-extrabold text-[#111815] dark:text-white">
+                <span data-i18n="s244">お問い合わせ・苦情窓口</span>
+              </h2>
+              <p class="mt-3 text-sm leading-relaxed text-[#3E4E48] dark:text-[#B5C6BE]" data-i18n="s245">
+                当ポリシー、免責事項、または個人情報の取扱いに関するお問い合わせ・苦情は、以下のメールアドレスまでご連絡ください。
+              </p>
+              <div class="mt-4 flex flex-wrap items-center gap-3">
+                <a
+                  class="inline-flex items-center gap-2 rounded-full bg-forest-800 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-forest-900 dark:bg-forest-300 dark:text-forest-950"
+                  href="mailto:toiawasestudyapp@rarari.org"
+                >{' '}
+                  <i class="ri-mail-line text-base"></i>
+                  <span>toiawasestudyapp@rarari.org</span>{' '}</a>
+                <span class="text-xs font-medium text-[#64756F] dark:text-[#8CA096]">{' '}
+                  <span data-i18n="s246">個人情報取扱事業者: StudyTrail 開発者</span>{' '}</span>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

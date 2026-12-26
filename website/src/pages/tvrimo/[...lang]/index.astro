@@ -1,0 +1,320 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import '../../../styles/tvrimo.css';
+
+export const getStaticPaths = () => localizedPaths('tvrimo', 'index');
+
+const { lang, languages, root, url, t } = Astro.props;
+---
+
+<!doctype html>
+<html data-product="tvrimo" dir={lang.dir} lang={lang.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title}</title>
+    <meta name="description" content={t.description} />
+    <link rel="canonical" href={url} />
+    <meta name="theme-color" content="#f5f4ef" />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={t.title} />
+    <meta property="og:description" content={t.description} />
+    <meta property="og:url" content={url} />
+    {t.ogLocale && <meta property="og:locale" content={t.ogLocale} />}
+    <meta property="og:image" content={t.ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href={`${root}assets/icon.png`} />
+    <link rel="apple-touch-icon" href={`${root}assets/icon.png`} />
+
+    <script is:inline src={`${root}site.js`} defer></script>
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.lang} title={l.label} href={root + pathOf(l) || './'} />
+    ))}
+
+    <link rel="alternate" hreflang="x-default" href={root || './'} />
+
+    <script is:inline defer src={`${root}../languages.js`}></script>
+  </head>
+  <body class="front m-0 wrap-anywhere" id="top">
+    <a class="absolute z-30 [transform:translateY(-150%)] p-3 bg-key focus:[transform:none]" href="#main">{t.skip}</a>
+    <header class="wrap flex items-center h-24.5 z-6 gap-9.5 absolute [inset:0_0_auto] max-[361px]:w-[calc(100%_-_24px)] max-[361px]:gap-1.5 max-[393px]:gap-2.5 max-[711px]:h-19 max-[711px]:gap-3.5 max-[831px]:gap-4.5 max-[1051px]:h-21.5 max-[1051px]:gap-6.5">
+      <a
+        class="wordmark max-[361px]:gap-[5px] max-[361px]:text-[16px] max-[393px]:text-[18px] max-[711px]:text-[20px] max-[711px]:gap-2 max-[831px]:text-[21px]"
+        href="./"
+      ><img class="max-[361px]:w-7.5 max-[361px]:h-7.5 max-[711px]:w-9 max-[711px]:h-9" alt="" height="42" src={`${root}assets/icon.png`} width="42" />{t.barWordmark}</a>
+      <details class="menu hidden max-[711px]:block max-[711px]:order-3">
+        <summary class="max-[711px]:w-9.5 max-[711px]:h-9.5" aria-label={t.barLabel}>
+          <span></span>
+        </summary>
+        <nav class="max-[711px]:absolute max-[711px]:right-0 max-[711px]:top-[calc(100%_-_4px)] max-[711px]:bg-key max-[711px]:py-1.5 max-[711px]:px-5 max-[711px]:w-55 max-[711px]:rounded-[18px] max-[711px]:shadow-[0_12px_42px_#19120d30,0_2px_4px_#19120d18]">
+          <a class="max-[711px]:min-h-13" href="./#features">{t.navA}</a>
+          <a
+            class="max-[711px]:min-h-13 max-[711px]:border-t max-[711px]:border-t-rule"
+            href="./#televisions"
+          >{t.navA2}</a>
+          <a class="max-[711px]:min-h-13 max-[711px]:border-t max-[711px]:border-t-rule" href={t.navA3}>{t.navA4}</a>
+        </nav>
+      </details>
+      <nav class="navigation flex items-center gap-[37px] ml-auto max-[711px]:hidden max-[831px]:gap-[21px] max-[1051px]:gap-[25px]">
+        <a href="./#features">{t.navA}</a>
+        <a href="./#televisions">{t.navA2}</a>
+        <a href={t.navA3}>{t.navA4}</a>
+      </nav>
+      <div class="flex items-center gap-[23px] before:content-[''] before:block before:w-px before:h-4.5 before:bg-rule max-[361px]:gap-1.5 max-[393px]:gap-2.5 max-[711px]:ml-auto max-[711px]:gap-3.5 max-[831px]:gap-4 max-[711px]:before:hidden">
+        <select
+          class="box-border flex-none [min-block-size:38px] m-0 border border-[color-mix(in_srgb,currentColor_26%,transparent)] rounded-[9px] px-2 font-medium text-[14px] leading-[1.45] [font-family:system-ui,sans-serif] text-inherit bg-transparent [text-overflow:ellipsis] cursor-pointer [max-inline-size:min(26vw,8rem)] max-[361px]:[max-inline-size:23vw] max-[361px]:px-1 focus-visible:[outline:2px_solid_currentColor] focus-visible:[outline-offset:3px]"
+          data-languages
+          hidden
+          aria-label={t.barLabel2}
+        ></select>
+        <button
+          class="lighting hover:[transform:translateY(-2px)] active:[transform:translateY(1px)]"
+          aria-label={t.barLabel3}
+          aria-pressed="false"
+          hidden
+          type="button"
+        ><span aria-hidden="true"></span></button>
+      </div>
+    </header>
+    <main id="main">
+      <div class="intro relative isolate pt-24.5 max-[711px]:pt-19 max-[1051px]:pt-21.5 max-[711px]:before:[mask-image:linear-gradient(transparent_22%,black_75%)]">
+        <section class="hero wrap grid grid-cols-[48%_52%] items-center relative min-h-[clamp(610px,52.8vw,736px)] pt-7 px-0 pb-[55px] max-[393px]:pt-5.5 max-[393px]:gap-9 max-[711px]:flex max-[711px]:flex-col max-[711px]:pt-8 max-[711px]:px-0 max-[711px]:pb-9.5 max-[711px]:gap-[39px] max-[831px]:min-h-[500px] max-[1051px]:min-h-[565px] max-[1051px]:grid-cols-[49%_51%]">
+          <div class="copy pt-3 pr-0 pb-0 pl-0.5 relative z-1 max-[711px]:w-full max-[711px]:text-center max-[711px]:p-0">
+            <div
+              class="eyebrow max-[711px]:text-[10px] max-[711px]:gap-[9px] max-[711px]:justify-center"
+              set:html={t.heroEyebrow}
+            />
+            <h1 class="text-balance whitespace-normal" set:html={t.heroH1} />
+            <p class="intro-text text-pretty" set:html={t.heroIntroText} />
+            <div class="actions flex items-center max-[711px]:justify-center">
+              <a
+                class="primary bg-none bg-orange text-[#17140e] shadow-[0_8px_20px_#ec531c2e] hover:[transform:translateY(-2px)] hover:bg-none hover:bg-[#ff804d] active:[transform:translateY(1px)] max-[356px]:py-0 max-[356px]:px-3 max-[356px]:lang-en:text-[12px] max-[711px]:lang-en:gap-[5px] max-[711px]:lang-en:py-0 max-[711px]:lang-en:px-2.5 max-[711px]:lang-ja:text-[14px]"
+                href="#televisions"
+                set:html={t.heroPrimary}
+              />
+              <a
+                class="secondary hover:text-accent max-[356px]:lang-en:text-[12px]"
+                href="#features"
+                set:html={t.heroSecondary}
+              />
+            </div>
+            <p
+              class="availability flex items-center text-[14px] max-[711px]:justify-center"
+              set:html={t.heroAvailability}
+            />
+          </div>
+          <div class="pair relative my-0 mr-0 ml-[1%] w-full aspect-[1] isolate text-[length:min(1vw,13.5px)] max-[711px]:w-[min(80vw,430px)] max-[711px]:my-0 max-[711px]:mx-0 max-[711px]:text-[length:min(1.7vw,9px)]">
+            <div class="phone graphite after:absolute after:[background:var(--edge)] after:w-[0.25em] after:rounded-[0.08em] after:-z-1 after:shadow-[0_0_0_0.05em_#141210] after:content-[''] after:left-[-0.22em] after:h-[7.2%] after:top-[33%] before:absolute before:[background:var(--edge)] before:w-[0.25em] before:rounded-[0.08em] before:-z-1 before:shadow-[0_0_0_0.05em_#141210] before:content-[''] before:left-[-0.22em] before:top-[24%] before:h-[7.2%] max-[711px]:w-[46%] max-[711px]:left-[47%]">
+              <div class="glass relative h-full p-[0.46em] [border-radius:15.3%_/_7.47%] bg-[#0b0b0b] shadow-[0_0_0_0.065em_#171615,inset_0_0_0.07em_0.07em_#252524]">
+                <img
+                  class="screen night"
+                  alt={t.heroAlt}
+                  height="1888"
+                  loading="eager"
+                  src={t.heroScreen}
+                  width="868"
+                />
+              </div>
+              <i
+                class="absolute [background:var(--edge)] w-[0.25em] rounded-[0.08em] -z-1 shadow-[0_0_0_0.05em_#141210] content-[''] right-[-0.19em] top-[30%] h-[11%]"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <div class="phone light after:absolute after:[background:var(--edge)] after:w-[0.25em] after:rounded-[0.08em] after:-z-1 after:shadow-[0_0_0_0.05em_#141210] after:content-[''] after:left-[-0.22em] after:h-[7.2%] after:top-[33%] before:absolute before:[background:var(--edge)] before:w-[0.25em] before:rounded-[0.08em] before:-z-1 before:shadow-[0_0_0_0.05em_#141210] before:content-[''] before:left-[-0.22em] before:top-[24%] before:h-[7.2%] max-[711px]:w-[48%] max-[711px]:left-[5%]">
+              <div class="glass relative h-full p-[0.46em] [border-radius:15.3%_/_7.47%] bg-[#0b0b0b] shadow-[0_0_0_0.065em_#171615,inset_0_0_0.07em_0.07em_#252524]">
+                <img
+                  class="screen day"
+                  alt={t.heroAlt2}
+                  height="1888"
+                  loading="eager"
+                  src={t.heroScreen2}
+                  width="868"
+                />
+              </div>
+              <i
+                class="absolute [background:var(--edge)] w-[0.25em] rounded-[0.08em] -z-1 shadow-[0_0_0_0.05em_#141210] content-[''] right-[-0.19em] top-[30%] h-[11%]"
+                aria-hidden="true"
+              ></i>
+            </div>
+          </div>
+        </section>
+        <div class="family wrap border-t border-t-rule flex items-center justify-between py-0 px-[4%] min-h-[clamp(96px,8.7vw,132px)] text-body gap-5 max-[393px]:gap-x-2.5 max-[393px]:gap-y-0 max-[711px]:grid max-[711px]:grid-cols-[1fr_1.24fr] max-[711px]:text-center max-[711px]:gap-x-[15px] max-[711px]:gap-y-0 max-[711px]:pt-[15px] max-[711px]:px-0 max-[711px]:pb-5.5 max-[831px]:py-0 max-[831px]:px-[2%]">
+          <a href="#lg">LG webOS</a>
+          <a
+            class="max-[711px]:text-[length:clamp(14px,3.8vw,19px)] max-[711px]:py-[13px] max-[711px]:px-0"
+            href="#samsung"
+          >Samsung</a>
+          <a href="#sony">Sony BRAVIA</a>
+          <a class="font-medium max-[711px]:text-[length:clamp(12px,3.48vw,17px)]" href="#android">Android TV / Google TV</a>
+        </div>
+      </div>
+      <section class="functions" aria-labelledby="features-title" id="features">
+        <div class="wrap inner max-[711px]:py-12 max-[831px]:grid-cols-[44%_1fr]">
+          <div class="choices [grid-column:2] [grid-row:1] max-[711px]:w-full">
+            <div class="eyebrow text-accent max-[711px]:text-[10px] max-[711px]:gap-[9px]">
+              {t.featuresEyebrow}
+            </div>
+            <h2
+              class="mt-4.5 mx-0 mb-10 text-balance max-[711px]:mt-3.5 max-[711px]:mx-0 max-[711px]:mb-[25px]"
+              id="features-title"
+            >
+              {t.featuresTitleH2}
+            </h2>
+            <div class="segments" aria-label={t.featuresLabel} role="group">
+              <button
+                class="min-w-0 whitespace-normal max-[356px]:text-[12px] max-[711px]:[flex:1_1_auto] max-[711px]:min-h-10.5 max-[711px]:p-1 max-[711px]:text-[length:clamp(12px,3.32vw,15px)] max-[711px]:rounded-[11px] max-[711px]:font-semibold"
+                aria-pressed="true"
+                type="button"
+              >{t.featuresButton}</button>
+              <button
+                class="min-w-0 whitespace-normal max-[356px]:text-[12px] max-[711px]:[flex:1_1_auto] max-[711px]:min-h-10.5 max-[711px]:p-1 max-[711px]:text-[length:clamp(12px,3.32vw,15px)] max-[711px]:rounded-[11px] max-[711px]:font-semibold"
+                aria-pressed="false"
+                type="button"
+              >{t.featuresButton2}</button>
+              <button
+                class="min-w-0 whitespace-normal max-[356px]:text-[12px] max-[711px]:[flex:1_1_auto] max-[711px]:min-h-10.5 max-[711px]:p-1 max-[711px]:text-[length:clamp(12px,3.32vw,15px)] max-[711px]:rounded-[11px] max-[711px]:font-semibold"
+                aria-pressed="false"
+                type="button"
+              >{t.featuresButton3}</button>
+              <button
+                class="min-w-0 whitespace-normal max-[356px]:text-[12px] max-[711px]:[flex:1_1_auto] max-[711px]:min-h-10.5 max-[711px]:p-1 max-[711px]:text-[length:clamp(12px,3.32vw,15px)] max-[711px]:rounded-[11px] max-[711px]:font-semibold"
+                aria-pressed="false"
+                type="button"
+              >{t.featuresButton4}</button>
+            </div>
+            <div class="folds" aria-live="polite">
+              <details data-shot="touch" name="show" open>
+                <summary set:html={t.featuresSummary} />
+                <p>{t.featuresP}</p>
+              </details>
+              <details data-shot="keyboard" name="show">
+                <summary set:html={t.featuresSummary2} />
+                <p>{t.featuresP2}</p>
+              </details>
+              <details data-shot="favorites" name="show">
+                <summary set:html={t.featuresSummary3} />
+                <p>{t.featuresP3}</p>
+              </details>
+              <details data-shot="night" name="show">
+                <summary set:html={t.featuresSummary4} />
+                <p>{t.featuresP4}</p>
+              </details>
+            </div>
+          </div>
+          <div
+            class="preview [grid-column:1] [grid-row:1] grid place-items-center relative text-[length:clamp(10px,1vw,13px)] isolate max-[711px]:text-[9.6px] max-[711px]:w-full"
+            data-current="touch"
+          >
+            <div class="phone sample after:absolute after:[background:var(--edge)] after:w-[0.25em] after:rounded-[0.08em] after:-z-1 after:shadow-[0_0_0_0.05em_#141210] after:content-[''] after:left-[-0.22em] after:h-[7.2%] after:top-[33%] before:absolute before:[background:var(--edge)] before:w-[0.25em] before:rounded-[0.08em] before:-z-1 before:shadow-[0_0_0_0.05em_#141210] before:content-[''] before:left-[-0.22em] before:top-[24%] before:h-[7.2%] max-[393px]:text-[8px] max-[711px]:w-[min(58vw,250px)]">
+              <div class="glass relative h-full p-[0.46em] [border-radius:15.3%_/_7.47%] bg-[#0b0b0b] shadow-[0_0_0_0.065em_#171615,inset_0_0_0.07em_0.07em_#252524]">
+                <img
+                  class="screen touch"
+                  alt={t.featuresAlt}
+                  fetchpriority="low"
+                  height="1888"
+                  loading="eager"
+                  src={t.featuresScreen}
+                  width="868"
+                />
+                <img
+                  class="screen keyboard"
+                  alt={t.featuresAlt2}
+                  fetchpriority="low"
+                  height="1888"
+                  loading="eager"
+                  src={t.featuresScreen2}
+                  width="868"
+                />
+                <img
+                  class="screen favorites"
+                  alt={t.featuresAlt3}
+                  fetchpriority="low"
+                  height="1888"
+                  loading="eager"
+                  src={t.featuresScreen3}
+                  width="868"
+                />
+                <img
+                  class="screen night"
+                  alt={t.featuresAlt4}
+                  fetchpriority="low"
+                  height="1888"
+                  loading="eager"
+                  src={t.heroScreen}
+                  width="868"
+                />
+              </div>
+              <i
+                class="absolute [background:var(--edge)] w-[0.25em] rounded-[0.08em] -z-1 shadow-[0_0_0_0.05em_#141210] content-[''] right-[-0.19em] top-[30%] h-[11%]"
+                aria-hidden="true"
+              ></i>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="models wrap grid grid-cols-[1fr_1fr] gap-[clamp(42px,7.5vw,128px)] py-[clamp(90px,9vw,142px)] items-start max-[711px]:py-16 max-[711px]:flex max-[711px]:flex-col max-[711px]:gap-[33px] max-[831px]:grid-cols-[44%_1fr] max-[1051px]:gap-[5vw]"
+        aria-labelledby="tv-title"
+        id="televisions"
+      >
+        <div class="max-[711px]:w-full">
+          <div class="eyebrow text-accent max-[711px]:text-[10px] max-[711px]:gap-[9px]">
+            {t.televisionsEyebrow}
+          </div>
+          <h2 class="mt-4.5 mx-0 mb-5.5 text-balance max-[711px]:my-3.5 max-[711px]:mx-0" id="tv-title">
+            {t.navA2}
+          </h2>
+          <p set:html={t.televisionsP} />
+          <a
+            class="secondary mt-5 hover:text-accent max-[711px]:mt-2"
+            href={t.navA3}
+            set:html={t.televisionsSecondary}
+          />
+        </div>
+        <div class="max-[711px]:w-full">
+          <div class="folds">
+            <details id="lg" name="brand">
+              <summary class="max-[831px]:text-[21px]">LG webOS<i aria-hidden="true"></i></summary>
+              <p>{t.lgP}</p>
+            </details>
+            <details id="samsung" name="brand">
+              <summary class="max-[831px]:text-[21px]">Samsung<i aria-hidden="true"></i></summary>
+              <p>{t.samsungP}</p>
+            </details>
+            <details id="sony" name="brand">
+              <summary class="max-[831px]:text-[21px]">Sony BRAVIA<i aria-hidden="true"></i></summary>
+              <p>{t.sonyP}</p>
+            </details>
+            <details id="android" name="brand">
+              <summary class="max-[831px]:text-[21px]">Android TV / Google TV<i aria-hidden="true"></i></summary>
+              <p>{t.androidP}</p>
+            </details>
+          </div>
+          <p class="text-[13px] leading-[1.85] mt-5.5 text-muted">{t.televisionsFine}</p>
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-t-rule">
+      <div class="wrap foot flex items-center pt-10.5 px-0 pb-7 gap-12.5 max-[711px]:grid max-[711px]:grid-cols-[1fr_auto] max-[711px]:gap-4 max-[711px]:pt-7.5 max-[711px]:px-0 max-[711px]:pb-3">
+        <a class="wordmark text-[21px] max-[711px]:gap-2" href="./"><img class="w-9 h-9 max-[711px]:w-9 max-[711px]:h-9" alt="" height="42" src={`${root}assets/icon.png`} width="42" />{t.barWordmark}</a>
+        <nav
+          class="flex items-center gap-[37px] ml-auto max-[711px]:[grid-row:2] max-[711px]:[grid-column:span_2] max-[711px]:m-0 max-[711px]:gap-6"
+          aria-label={t.footerLabel}
+        >
+          <a class="max-[711px]:text-[13px]" href={t.navA3}>{t.navA4}</a>
+          <a class="max-[711px]:text-[13px]" href={t.navA5}>{t.navA6}</a>
+        </nav>
+        <a
+          class="up font-medium leading-[1] [font-family:Arial,sans-serif] [transition:transform_0.21s] text-[22px] hover:[transform:translateY(-2px)] active:[transform:translateY(1px)]"
+          aria-label={t.footerLabel2}
+          href="#top"
+        >↑</a>
+      </div>
+      <div class="wrap text-[12px] leading-[1.8] text-muted pb-10.5">{t.footerWrap}</div>
+    </footer>
+  </body>
+</html>

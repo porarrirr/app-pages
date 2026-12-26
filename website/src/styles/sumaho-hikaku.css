@@ -1,0 +1,125 @@
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities) source(none);
+@source '../pages/sumaho-hikaku/**/index.astro';
+
+@custom-variant lang-ja (&:lang(ja));
+
+@theme inline {
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-surface: var(--surface);
+}
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+    --accent: #2563eb;
+    --text: #172033;
+    --muted: #5b6578;
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --border: #d7deea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #f4f7fb;
+      --muted: #bcc7d8;
+      --bg: #10141d;
+      --surface: #171d29;
+      --border: #2b3546;
+    }
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', sans-serif;
+    line-height: 1.75;
+    color: var(--text);
+    background: var(--bg);
+  }
+  a {
+    color: var(--accent);
+  }
+  .lang a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .lang a[aria-current='true'] {
+    color: var(--text);
+    border-color: var(--accent);
+  }
+
+  /* Landing pages share text and focus rules while retaining each app's theme. */
+  [data-showcase] :is(p, li) {
+    text-wrap: pretty;
+  }
+  [data-showcase] :is(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+  [data-showcase='sensor'] .lang a {
+    background: transparent;
+    border: 0;
+    padding: 0 clamp(4px, 2vw, 9px);
+    font-size: 13px;
+  }
+  [data-showcase='sensor'] .lang a[aria-current] {
+    background: #1757b3;
+    color: white;
+  }
+  [data-showcase='sensor'] .overview::before {
+    display: block;
+    content: '';
+    width: 76px;
+    height: 76px;
+    border-radius: 23%;
+    background: url('/app-pages/catalog/icons/sumaho-hikaku.webp') center / cover;
+    box-shadow: 0 8px 24px #10234b24;
+    margin-bottom: 24px;
+  }
+  [data-showcase='sensor'] .panel li::marker {
+    color: var(--accent);
+  }
+  @media (prefers-color-scheme: dark) {
+    [data-showcase='sensor'] {
+      --accent: #8cb8ff;
+    }
+  }
+  html:has(.screen-view[open]) {
+    overflow: hidden;
+  }
+  .lens-comparison {
+    width: 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5%;
+    max-width: 490px;
+    padding: 36px 6%;
+    border-radius: 28px;
+    background-color: #4378de18;
+    background-image:
+      linear-gradient(#528ee51a 1px, transparent 1px), linear-gradient(90deg, #528ee51a 1px, transparent 1px);
+    background-size: 24px 24px;
+    margin: auto;
+  }
+
+  body:lang(en) {
+    font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  }
+  body:lang(zh) {
+    font-family:
+      -apple-system, BlinkMacSystemFont, 'PingFang TC', 'PingFang SC', 'Microsoft JhengHei', sans-serif;
+  }
+}

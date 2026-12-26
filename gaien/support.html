@@ -1,530 +1,559 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja" data-lang="ja">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>サポート・FAQ｜StudyTrail</title>
-  <meta name="description" content="StudyTrailの勉強タイマー、参考書・自動復習、スマホ集中制限（スクリーンタイム）、時間割、ウィジェット、クラウド同期、アカウント削除、バックアップに関するよくある質問とお問い合わせ先。">
-  <meta name="apple-itunes-app" content="app-id=6771300607">
-  <meta name="theme-color" content="#F2F3F7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141D1A" media="(prefers-color-scheme: dark)">
-  <link rel="canonical" href="https://porarrirr.github.io/app-pages/gaien/support.html">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="StudyTrail">
-  <meta property="og:url" content="https://porarrirr.github.io/app-pages/gaien/support.html">
-  <meta property="og:title" content="サポート・FAQ｜StudyTrail">
-  <meta property="og:description" content="StudyTrailの使い方、よくある質問、お問い合わせ窓口。">
-  <meta property="og:image" content="https://porarrirr.github.io/app-pages/gaien/assets/app-icon.png">
-  <link rel="icon" href="assets/app-icon.webp" type="image/webp">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/vendor/remixicon/remixicon.css">
-  <link rel="stylesheet" href="assets/style.css">
-  <script>
-    (() => {
-      try {
-        const t = localStorage.getItem('studytrail-theme');
-        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-          document.documentElement.classList.add('dark');
-        }
-        const RTL = new Set(['ar-SA', 'he', 'ur-PK']);
-        const ALIAS = { en: 'en-US', zh: 'zh-Hans', pt: 'pt-BR', ar: 'ar-SA', ur: 'ur-PK', es: 'es-ES', fr: 'fr-FR', de: 'de-DE' };
-        const p = new URLSearchParams(location.search).get('lang');
-        let l = (p || localStorage.getItem('studytrail-lang') || '').trim();
-        l = ALIAS[l.toLowerCase()] || l;
-        if (/^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})?$/.test(l)) {
-          document.documentElement.dataset.lang = l;
-          document.documentElement.lang = l;
-          document.documentElement.dir = RTL.has(l) ? 'rtl' : 'ltr';
-        }
-      } catch (_) {}
-    })();
-  </script>
-  <script src="assets/site.js" defer></script>
-  <style>
-    #main { overflow-wrap: anywhere; }
-    #main .grid > * { min-width: 0; }
-    @media (max-width: 480px) {
-      .st-glass-nav select[data-lang-select] { max-width: clamp(3rem, 100vw - 286px, 8rem); }
-    }
-    @media (max-width: 359px) {
-      .st-glass-nav a[href="index.html"] > img + span { display: none; }
-    }
-  </style>
-</head>
-<body class="min-h-screen selection:bg-forest-800 selection:text-white dark:selection:bg-forest-300 dark:selection:text-forest-950">
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-forest-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">
-    <span data-i18n="s010">本文へ移動</span>  </a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>サポート・FAQ｜StudyTrail</title>
+    <meta name="description" content="StudyTrailの勉強タイマー、参考書・自動復習、スマホ集中制限（スクリーンタイム）、時間割、ウィジェット、クラウド同期、アカウント削除、バックアップに関するよくある質問とお問い合わせ先。">
+    <meta name="apple-itunes-app" content="app-id=6771300607">
+    <meta name="theme-color" content="#F2F3F7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141D1A" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://porarrirr.github.io/app-pages/gaien/support.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StudyTrail">
+    <meta property="og:url" content="https://porarrirr.github.io/app-pages/gaien/support.html">
+    <meta property="og:title" content="サポート・FAQ｜StudyTrail">
+    <meta property="og:description" content="StudyTrailの使い方、よくある質問、お問い合わせ窓口。">
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/gaien/assets/app-icon.png">
+    <link rel="icon" href="assets/app-icon.webp" type="image/webp">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/remixicon/remixicon.css">
 
-
-  <header class="st-glass-nav sticky top-0 z-40">
-    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-      <a href="index.html" class="flex items-center gap-2.5 text-[17px] font-bold tracking-tight text-[#111815] dark:text-[#F1F5F3]">
-        <img src="assets/app-icon.webp" alt="" width="34" height="34" class="h-[34px] w-[34px] rounded-[9px] shadow-sm ring-1 ring-black/5 dark:ring-white/10">
-        <span>StudyTrail</span>
-      </a>
-
-      <nav class="hidden items-center gap-1 rounded-full bg-black/[0.04] p-1 dark:bg-white/[0.06] md:flex" aria-label="Main navigation" data-i18n-aria="aria.mainnav">
-        <a href="index.html" class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white">
-          <span data-i18n="s034">ホーム</span>        </a>
-        <a href="support.html" aria-current="page" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-[#111815] shadow-xs dark:bg-[#2A3733] dark:text-[#F1F5F3]">
-          <span data-i18n="s013">サポート</span>        </a>
-        <a href="privacy.html" class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white">
-          <span data-i18n="s014">プライバシー</span>        </a>
-      </nav>
-
-      <div class="flex items-center gap-2">
-        <label class="relative inline-flex h-9 items-center gap-1.5 rounded-full border border-[#DDE2DF] bg-white/80 pl-3 pr-1.5 text-xs font-semibold text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]">
-          <i class="ri-translate-2 text-sm text-forest-800 dark:text-forest-300" aria-hidden="true"></i>
-          <select data-lang-select data-i18n-aria="aria.lang" aria-label="Language" class="cursor-pointer appearance-none bg-transparent py-1 pl-0.5 pr-5 text-xs font-semibold text-inherit outline-none"></select>
-          <i class="ri-arrow-down-s-line pointer-events-none absolute right-2.5 text-sm" aria-hidden="true"></i>
-        </label>
-        <button type="button" data-theme-toggle aria-label="Toggle color theme" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]" data-i18n-aria="aria.theme">
-          <i class="ri-sun-line hidden text-base" data-icon-sun aria-hidden="true"></i>
-          <i class="ri-moon-clear-line text-base" data-icon-moon aria-hidden="true"></i>
-        </button>
-        <a href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer" class="hidden h-9 items-center gap-1.5 rounded-full bg-forest-800 px-4 text-xs font-semibold text-white transition hover:bg-forest-900 dark:bg-forest-300 dark:text-forest-950 dark:hover:bg-forest-200 sm:inline-flex">
-          <i class="ri-apple-fill text-sm" aria-hidden="true"></i>
-          <span>App Store</span>
-        </a>
-        <button type="button" data-mobile-menu-toggle aria-expanded="false" aria-label="Menu" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#111815] dark:border-[#303E37] dark:bg-[#202A27] dark:text-white md:hidden" data-i18n-aria="aria.menu">
-          <i class="ri-menu-3-line text-lg" data-menu-open aria-hidden="true"></i>
-          <i class="ri-close-line hidden text-lg" data-menu-close aria-hidden="true"></i>
-        </button>
+    <script>
+      (() => {
+        try {
+          const t = localStorage.getItem('studytrail-theme');
+          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+          const RTL = new Set(['ar-SA', 'he', 'ur-PK']);
+          const ALIAS = {
+            en: 'en-US',
+            zh: 'zh-Hans',
+            pt: 'pt-BR',
+            ar: 'ar-SA',
+            ur: 'ur-PK',
+            es: 'es-ES',
+            fr: 'fr-FR',
+            de: 'de-DE',
+          };
+          const p = new URLSearchParams(location.search).get('lang');
+          let l = (p || localStorage.getItem('studytrail-lang') || '').trim();
+          l = ALIAS[l.toLowerCase()] || l;
+          if (/^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})?$/.test(l)) {
+            document.documentElement.dataset.lang = l;
+            document.documentElement.lang = l;
+            document.documentElement.dir = RTL.has(l) ? 'rtl' : 'ltr';
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="/app-pages/_astro/gaien.Mcd4rW8O.css"></head>
+  <body class="min-h-screen selection:bg-forest-800 selection:text-white dark:selection:bg-forest-300 dark:selection:text-forest-950">
+    <a class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-forest-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white" href="#main"> 
+      <span data-i18n="s010">本文へ移動</span> </a>
+    <header class="st-glass-nav sticky top-0 z-40">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <a class="flex items-center gap-2.5 text-[17px] font-bold tracking-tight text-[#111815] dark:text-[#F1F5F3]" href="index.html"> 
+          <img class="h-[34px] w-[34px] rounded-[9px] shadow-sm ring-1 ring-black/5 dark:ring-white/10" src="assets/app-icon.webp" alt="" width="34" height="34">
+          <span>StudyTrail</span> </a>
+        <nav class="hidden items-center gap-1 rounded-full bg-black/[0.04] p-1 dark:bg-white/[0.06] md:flex" aria-label="Main navigation" data-i18n-aria="aria.mainnav">
+          <a class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white" href="index.html"> 
+            <span data-i18n="s034">ホーム</span> </a>
+          <a class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-[#111815] shadow-xs dark:bg-[#2A3733] dark:text-[#F1F5F3]" href="support.html" aria-current="page"> 
+            <span data-i18n="s013">サポート</span> </a>
+          <a class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white" href="privacy.html"> 
+            <span data-i18n="s014">プライバシー</span> </a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <label class="relative inline-flex h-9 items-center gap-1.5 rounded-full border border-[#DDE2DF] bg-white/80 text-xs font-semibold text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]"> 
+            <i class="ri-translate-2 text-sm text-forest-800 dark:text-forest-300" aria-hidden="true"></i>
+            <select class="bg-transparent py-1 text-xs font-semibold" data-lang-select data-i18n-aria="aria.lang" aria-label="Language"></select>
+            <i class="ri-arrow-down-s-line pointer-events-none absolute right-2.5 text-sm" aria-hidden="true"></i> </label>
+          <button class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]" type="button" data-theme-toggle aria-label="Toggle color theme" data-i18n-aria="aria.theme"><i class="ri-sun-line hidden text-base" data-icon-sun aria-hidden="true"></i>
+            <i class="ri-moon-clear-line text-base" data-icon-moon aria-hidden="true"></i></button>
+          <a class="hidden h-9 items-center gap-1.5 rounded-full bg-forest-800 px-4 text-xs font-semibold text-white transition hover:bg-forest-900 dark:bg-forest-300 dark:text-forest-950 dark:hover:bg-forest-200 sm:inline-flex" href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer"> 
+            <i class="ri-apple-fill text-sm" aria-hidden="true"></i>
+            <span>App Store</span> </a>
+          <button class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#111815] dark:border-[#303E37] dark:bg-[#202A27] dark:text-white md:hidden" type="button" data-mobile-menu-toggle aria-expanded="false" aria-label="Menu" data-i18n-aria="aria.menu"><i class="ri-menu-3-line text-lg" data-menu-open aria-hidden="true"></i>
+            <i class="ri-close-line hidden text-lg" data-menu-close aria-hidden="true"></i></button>
+        </div>
       </div>
-    </div>
-
-    <div data-mobile-menu class="hidden border-t border-[#E8EBE9] bg-white/95 px-4 py-4 backdrop-blur-xl dark:border-[#303E37] dark:bg-[#141D1A]/95 md:hidden">
-      <div class="flex flex-col gap-1.5">
-        <a href="index.html" class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]"><span data-i18n="s034">ホーム</span></a>
-        <a href="support.html" class="rounded-2xl bg-[#F2F3F7] px-4 py-2.5 text-sm font-semibold text-[#111815] dark:bg-[#202A27] dark:text-white"><span data-i18n="s017">サポート・FAQ</span></a>
-        <a href="privacy.html" class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]"><span data-i18n="s018">プライバシーポリシー</span></a>
+      <div class="hidden border-t border-[#E8EBE9] bg-white/95 px-4 py-4 backdrop-blur-xl dark:border-[#303E37] dark:bg-[#141D1A]/95 md:hidden" data-mobile-menu>
+        <div class="flex flex-col gap-1.5">
+          <a class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]" href="index.html"><span data-i18n="s034">ホーム</span></a>
+          <a class="rounded-2xl bg-[#F2F3F7] px-4 py-2.5 text-sm font-semibold text-[#111815] dark:bg-[#202A27] dark:text-white" href="support.html"><span data-i18n="s017">サポート・FAQ</span></a>
+          <a class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]" href="privacy.html"><span data-i18n="s018">プライバシーポリシー</span></a>
+        </div>
       </div>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <section class="st-hero-bg border-b border-[#E4E8E5] py-12 dark:border-[#26322D] sm:py-16">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="grid items-end gap-8 lg:grid-cols-12">
-          <div class="lg:col-span-7">
-            <p class="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
-              <i class="ri-customer-service-2-line text-sm"></i>
-              <span data-i18n="s248">StudyTrail ヘルプセンター</span>
-                          </p>
-            <h1 class="mt-2.5 text-3xl font-extrabold text-[#111815] dark:text-white sm:text-5xl">
-              <span data-i18n="s249">サポート＆よくある質問</span>
-                          </h1>
-            <p class="mt-3 max-w-xl text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
-              <span data-i18n="s250">学習の始め方から、参考書の自動復習、スマホ集中制限の設定、データの引き継ぎ・アカウント削除まで解決できます。</span>
-                          </p>
-          </div>
-
-          <div class="lg:col-span-5">
-            <div class="st-card p-2">
-              <label for="support-search" class="sr-only">
-                <span data-i18n="s251">よくある質問を検索</span>
-                              </label>
-              <div class="relative flex items-center">
-                <i class="ri-search-line pointer-events-none absolute left-3.5 text-lg text-[#6B7C76] dark:text-[#8CA096]" aria-hidden="true"></i>
-                <input
-                  type="search"
-                  id="support-search"
-                  placeholder="キーワードで検索（例：集中制限、同期、削除、復習）"
-                  class="w-full rounded-2xl bg-transparent py-3 pr-10 pl-11 text-sm text-[#111815] placeholder:text-[#7A8A84] focus:outline-none dark:text-white dark:placeholder:text-[#7D9188]"
-                 data-i18n-ph="ph.search">
-                <button type="button" id="support-search-clear" aria-label="Clear search" class="hidden absolute right-2.5 h-7 w-7 items-center justify-center rounded-full bg-[#ECEFEF] text-[#4C5C56] hover:bg-[#DFE4E2] dark:bg-[#2C3A35] dark:text-[#C5D5CD]" data-i18n-aria="aria.clearsearch">
-                  <i class="ri-close-line text-sm"></i>
-                </button>
+    </header>
+    <main id="main">
+      <section class="st-hero-bg border-b border-[#E4E8E5] py-12 dark:border-[#26322D] sm:py-16">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid items-end gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-7">
+              <p class="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
+                <i class="ri-customer-service-2-line text-sm"></i>
+                <span data-i18n="s248">StudyTrail ヘルプセンター</span>
+              </p>
+              <h1 class="mt-2.5 text-3xl font-extrabold text-[#111815] dark:text-white sm:text-5xl">
+                <span data-i18n="s249">サポート＆よくある質問</span>
+              </h1>
+              <p class="mt-3 max-w-xl text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
+                <span data-i18n="s250">学習の始め方から、参考書の自動復習、スマホ集中制限の設定、データの引き継ぎ・アカウント削除まで解決できます。</span>
+              </p>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="st-card p-2">
+                <label class="sr-only" for="support-search"> 
+                  <span data-i18n="s251">よくある質問を検索</span> </label>
+                <div class="relative flex items-center">
+                  <i class="ri-search-line pointer-events-none absolute left-3.5 text-lg text-[#6B7C76] dark:text-[#8CA096]" aria-hidden="true"></i>
+                  <input class="w-full rounded-2xl bg-transparent py-3 pr-10 pl-11 text-sm text-[#111815] placeholder:text-[#7A8A84] focus:outline-none dark:text-white dark:placeholder:text-[#7D9188]" type="search" id="support-search" placeholder="キーワードで検索（例：集中制限、同期、削除、復習）" data-i18n-ph="ph.search">
+                  <button class="hidden absolute right-2.5 h-7 w-7 items-center justify-center rounded-full bg-[#ECEFEF] text-[#4C5C56] hover:bg-[#DFE4E2] dark:bg-[#2C3A35] dark:text-[#C5D5CD]" type="button" id="support-search-clear" aria-label="Clear search" data-i18n-aria="aria.clearsearch"><i class="ri-close-line text-sm"></i></button>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-
-    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-      <div class="grid gap-10 lg:grid-cols-12">
-
-        <aside class="lg:col-span-4 xl:col-span-3">
-          <div class="st-card p-5 lg:sticky lg:top-24">
-            <p class="text-xs font-bold tracking-wider text-[#64756F] uppercase dark:text-[#8CA096]">
-              <span data-i18n="s252">質問のカテゴリ</span>
-                          </p>
-            <nav class="mt-3 flex flex-col gap-1 text-sm font-medium" aria-label="FAQ categories" data-i18n-aria="aria.faqcats">
-              <a href="#faq-start" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-sparkling-2-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s253">はじめかた</span>              </a>
-              <a href="#faq-timer" id="guide-timer" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-timer-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s254">タイマー・集中・見守りペット</span>              </a>
-              <a href="#faq-materials" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-book-open-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s255">教材・問題集・自動復習</span>              </a>
-              <a href="#faq-screentime" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-shield-keyhole-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s256">スマホの集中制限</span>              </a>
-              <a href="#faq-timetable" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-table-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s257">時間割・試験・目標</span>              </a>
-              <a href="#faq-widget" id="guide-widget" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-layout-masonry-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s258">ウィジェット＆Live Activities</span>              </a>
-              <a href="#faq-sync" id="guide-sync" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-cloud-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s259">クラウド同期とアカウント</span>              </a>
-              <a href="#faq-export" id="guide-export" class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]">
-                <i class="ri-download-cloud-2-line text-forest-800 dark:text-forest-300"></i>
-                <span data-i18n="s260">バックアップと書き出し</span>              </a>
-              <hr class="my-2 border-[#E8EBE9] dark:border-[#303E37]">
-              <a href="#contact" class="flex items-center gap-2.5 rounded-xl bg-forest-800/8 px-3 py-2 font-semibold text-forest-800 transition hover:bg-forest-800/15 dark:bg-forest-300/12 dark:text-forest-300">
-                <i class="ri-mail-send-line"></i>
-                <span data-i18n="s261">お問い合わせ</span>              </a>
-            </nav>
+      </section>
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <aside class="lg:col-span-4 xl:col-span-3">
+            <div class="st-card p-5 lg:sticky lg:top-24">
+              <p class="text-xs font-bold tracking-wider text-[#64756F] uppercase dark:text-[#8CA096]">
+                <span data-i18n="s252">質問のカテゴリ</span>
+              </p>
+              <nav class="mt-3 flex flex-col gap-1 text-sm font-medium" aria-label="FAQ categories" data-i18n-aria="aria.faqcats">
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-start"> 
+                  <i class="ri-sparkling-2-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s253">はじめかた</span> </a>
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-timer" id="guide-timer"> 
+                  <i class="ri-timer-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s254">タイマー・集中・見守りペット</span> </a>
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-materials"> 
+                  <i class="ri-book-open-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s255">教材・問題集・自動復習</span> </a>
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-screentime"> 
+                  <i class="ri-shield-keyhole-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s256">スマホの集中制限</span> </a>
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-timetable"> 
+                  <i class="ri-table-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s257">時間割・試験・目標</span> </a>
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-widget" id="guide-widget"> 
+                  <i class="ri-layout-masonry-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s258">ウィジェット＆Live Activities</span> </a>
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-sync" id="guide-sync"> 
+                  <i class="ri-cloud-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s259">クラウド同期とアカウント</span> </a>
+                <a class="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[#2E3D38] transition hover:bg-[#F2F3F7] dark:text-[#CBE0D5] dark:hover:bg-[#17211E]" href="#faq-export" id="guide-export"> 
+                  <i class="ri-download-cloud-2-line text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s260">バックアップと書き出し</span> </a>
+                <hr class="my-2 border-[#E8EBE9] dark:border-[#303E37]">
+                <a class="flex items-center gap-2.5 rounded-xl bg-forest-800/8 px-3 py-2 font-semibold text-forest-800 transition hover:bg-forest-800/15 dark:bg-forest-300/12 dark:text-forest-300" href="#contact"> 
+                  <i class="ri-mail-send-line"></i>
+                  <span data-i18n="s261">お問い合わせ</span> </a>
+              </nav>
+            </div>
+          </aside>
+          <div class="space-y-10 lg:col-span-8 xl:col-span-9">
+            <p class="hidden rounded-2xl bg-forest-800/8 px-4 py-3 text-sm font-semibold text-forest-800 dark:bg-forest-300/15 dark:text-forest-200" id="search-status" role="status"></p>
+            <div class="hidden st-card p-8 text-center" id="faq-empty">
+              <i class="ri-search-eye-line text-3xl text-[#7A8A84]"></i>
+              <p class="mt-2 text-sm font-semibold text-[#111815] dark:text-white" data-i18n="s262">
+                該当する質問が見つかりませんでした。
+              </p>
+              <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s263">
+                別のキーワードでお試しいただくか、ページ下部のお問い合わせ窓口までご連絡ください。
+              </p>
+            </div>
+            <section class="scroll-mt-24" data-faq-group id="faq-start">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-sparkling-2-line text-base"></i></span>
+                <span data-i18n="s253">はじめかた</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group" id="faq-account">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s264">アカウントを作らずに使えますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s265">
+                      はい。学習タイマー、教材管理、自動復習、カレンダー、時間割、集中制限などの基本機能をすべてアカウントなし・広告なしで使えます。複数端末で記録を共有したいときだけ、設定の「クラウド同期」からアカウントを作成してください。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s266">最初の学習記録をつけるには？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s267">
+                      「タイマー」タブを開いて科目（および任意で教材）を選び、計測を開始します。勉強が終わったら「終了して記録」を押すと、学習時間・評価・問題進捗が自動集計されます。ホーム画面の「学習をはじめる」ボタンからもすぐ開始できます。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s268">ダークモードや対応OS・対応言語は？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s269">
+                      設定からライト／ダーク／システム設定に合わせる表示を選べます。iPhone・iPad（iOS
+                      16以降、Split View・サイドバー対応）および
+                      Android（8.0以降）に対応しており、アプリは50言語にネイティブ対応しています。
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24" data-faq-group id="faq-timer">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-timer-line text-base"></i></span>
+                <span data-i18n="s270">タイマー・集中表示・見守りペット</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s271">ストップウォッチ・カウントダウン・手動入力の違いは？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s272">
+                      経過時間を測る「ストップウォッチ」、25分ポモドーロなど時間を決める「カウントダウン」、あとから勉強時間を追加できる「手動入力」の3方式に対応しています。計測中でも「問題の進捗を記録」から正誤をつけられます。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s273">アプリを閉じてもタイマーは続きますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s274">
+                      はい。別のアプリに切り替えたり画面をロックしたりしても計測は継続します。iOS版では対応端末のロック画面や
+                      Dynamic Island
+                      にライブアクティビティとして進行状況を表示できます。端末を横向きにすると集中用の全画面表示・置き時計モードも使えます。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s275">「見守りペット」はカメラ映像を録画・送信しますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s276">
+                      いいえ、一切ありません。見守りペットは端末内（オンデバイス）での人物検出のみを行い、カメラ映像の表示・保存・外部サーバーへの送信は一切行いません。機能自体も任意でオフのまま利用できます。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s277">削除した学習記録を元に戻せますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s278">
+                      削除前に作成したバックアップがあれば、設定の「バックアップ」から復元できます。復元を実行すると現在のデータも事前に自動バックアップされるため安心です。
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24" data-faq-group id="faq-materials">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-study-amber-soft text-[#B46900] dark:bg-[#3E2B12] dark:text-[#FFB340]"><i class="ri-book-open-line text-base"></i></span>
+                <span data-i18n="s279">教材・問題集・自動復習</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s280">問題集グリッドの5段階の色分けと自動復習はどう動きますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s281">
+                      問題集を登録して各問題の正解・不正解を記録すると、誤答履歴のある問題は「1日後 → 3日後 →
+                      7日後 →
+                      14日後」の間隔で復習対象として自動スケジュールされ、ホーム画面の「次の一歩（今日の復習）」に表示されます。連続正解に応じて色が赤から黄・緑へと変化し、定着度が一目でわかります。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s282">バーコードを読み取れないときはどうすればいいですか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s283">
+                      端末の設定で StudyTrail
+                      のカメラアクセスが許可されているか確認し、明るい場所で上段のISBNバーコード（978または979から始まる13桁）を枠内に合わせてください。読み取れない場合は検索画面からISBN番号や書名を直接入力して登録できます。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s284">科目のアイコンや色を変更できますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s285">
+                      はい。「科目」タブから各科目の編集メニューを開くと、科目名・アイコン・カラーを自由に変更できます。設定した色はレポートグラフや時間割にも自動で反映されます。
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24" data-faq-group id="faq-screentime">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800 text-forest-100 dark:bg-forest-300/20 dark:text-forest-300"><i class="ri-shield-keyhole-line text-base"></i></span>
+                <span data-i18n="s286">スマホの集中制限（iOS スクリーンタイム）</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s287">集中制限ではどんなルールを組み合わせられますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s288">
+                      「タイマー計測中」「指定した時間帯（使用禁止・無料開放）」「1日の学習目標未達成の間」「地図で指定した場所（学校・図書館など）」の4つのルールを独立してオン／オフできます。さらに、勉強した分だけスマホの持ち時間が増える交換レート・目標達成ボーナス・時間制解除チケットにも対応しています。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s289">場所ルールで使う位置情報は外部に送信されますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s290">
+                      いいえ。場所ルールのジオフェンス判定は端末内のみで完結し、位置情報が開発者のサーバーや
+                      Firebase
+                      へ送信されることはありません。アプリを閉じた状態でエリアの出入りを検知するため、iOS
+                      の設定で「位置情報を常に許可」にする必要があります。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s291">「設定の期間固定ロック」を有効にすると解除できますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s292">
+                      期間固定ロックは、自分でルールを緩めてしまうのを防ぐための機能です。指定した期限までは集中制限の設定変更や無効化ができなくなりますので、必要な連絡アプリや学習アプリを「許可するアプリ」に登録してから有効にしてください。
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24" data-faq-group id="faq-timetable">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-[#EFEAFE] text-[#5B3CC4] dark:bg-[#2C2446] dark:text-[#C5B3FF]"><i class="ri-table-line text-base"></i></span>
+                <span data-i18n="s293">時間割・試験カウントダウン・目標</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s294">時間割の授業復習機能はどう使いますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s295">
+                      「学習管理」→「時間割」から学期と時限を設定し、各コマに授業を登録します。画面上部の「復習」タブへ切り替えると授業ごとの復習状況を確認でき、未復習の授業があるときに通知でリマインドすることもできます。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s296">曜日によって1日の目標時間を変えられますか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s297">
+                      はい。「学習管理」→「目標」から、月〜日それぞれ別の1日目標時間と週間目標を設定できます。平日は短め、休日は長めといった無理のないスケジュール設定が可能です。
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24" data-faq-group id="faq-widget">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-study-blue-soft text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]"><i class="ri-layout-masonry-line text-base"></i></span>
+                <span data-i18n="s298">ウィジェット＆ライブアクティビティ</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s299">iPhone・iPadでウィジェットを追加するには？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s300">
+                      ホーム画面の空いている場所を長押しし、「編集」→「ウィジェットを追加」を選びます。「StudyTrail」を検索すると、今日の学習・目標・連続学習・試験カウントダウンなど9種類のウィジェットから選んで配置できます。ロック画面のカスタマイズからも追加可能です。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s301">Androidでウィジェットを追加するには？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s302">
+                      ホーム画面の空いている場所を長押しして「ウィジェット」一覧を開き、StudyTrail
+                      のウィジェットを選んでホーム画面へドラッグして配置してください。
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24" data-faq-group id="faq-sync">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-cloud-line text-base"></i></span>
+                <span data-i18n="s259">クラウド同期とアカウント</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s303">クラウド同期を使い始めるには？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s304">
+                      設定の「クラウド同期」にある「サインイン /
+                      アカウント作成」を選びます。iPhone・iPad・Android
+                      など別の端末でも同じアカウントでサインインすると、差分同期でデータを共有できます。万一オフライン編集で競合が起きた場合は、競合解決画面で残す内容を選択できます。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s305">機種変更したら何をすればいいですか？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s306">
+                      クラウド同期を使っていた場合は、新しい端末で同じアカウントにサインインするだけで引き継げます。ローカルのみで使っていた場合は、古い端末の設定から
+                      JSON 形式でバックアップを書き出し、新しい端末でインポートしてください。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group" id="delete-account">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s307">アカウントを削除するには？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 space-y-2 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s308">
+                      必要な記録を先にJSONで書き出してください。サインインして設定の「クラウド同期」から「アカウントを削除」を選び、求められた場合は現在のパスワードを入力します。アカウント、同期データとこの端末の学習データが削除対象になります。AI連携は設定から解除できます。解除後の新規アクセス停止と保存済みデータの消去は別です。同期の反映、バックアップや処理記録の消去には時間がかかる場合があります。送信済みの会話はChatGPT側で管理・削除してください。
+                      設定で連携を解除しても、すでに共有したデータはChatGPT側に残る場合があります。
+                    </p>
+                    <p data-i18n="s309">アプリから手続きできない場合は、<a class="font-semibold text-forest-800 underline underline-offset-4 dark:text-forest-300" href="#contact">お問い合わせ窓口</a>へご連絡ください。</p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24" data-faq-group id="faq-export">
+              <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
+                <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-download-cloud-2-line text-base"></i></span>
+                <span data-i18n="s260">バックアップと書き出し</span>
+              </h2>
+              <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s310">学習記録を JSON / CSV に書き出すには？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s311">
+                      設定の「バックアップ」で「エクスポート」を選び、形式を指定します。完全なバックアップ・別端末への移行には
+                      JSON を、Excel や Google スプレッドシートでの集計には CSV を選んでください。
+                    </p>
+                  </div>
+                </details>
+                <details class="st-faq group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
+                    <span data-i18n="s312">書き出した JSON データを読み込むには？</span>
+                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
+                  </summary>
+                  <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
+                    <p data-i18n="s313">
+                      設定の「バックアップ」で「インポート」を選び、保存しておいた JSON
+                      ファイルを指定してください。復元前には現在の状態が自動バックアップされるため、万一間違えた場合も復元画面から元に戻せます。
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+            <section class="scroll-mt-24 st-forest-card p-6 sm:p-9" id="contact">
+              <div class="grid items-center gap-6 md:grid-cols-12">
+                <div class="md:col-span-7">
+                  <p class="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-forest-300 uppercase">
+                    <i class="ri-mail-send-line text-sm"></i>
+                    <span data-i18n="s314">お問い合わせ窓口</span>
+                  </p>
+                  <h2 class="mt-2 text-2xl font-extrabold text-white">
+                    <span data-i18n="s315">解決しないときは、<br class="hidden sm:inline">メールでご相談ください</span>
+                  </h2>
+                  <p class="mt-2.5 text-sm leading-relaxed text-[#CFE0D7]">
+                    <span data-i18n="s316">お問い合わせの際は、以下の情報を添えていただくとスムーズにご案内できます。</span>
+                  </p>
+                  <ul class="mt-3 space-y-1 text-xs text-[#B8D0C3]">
+                    <li class="flex items-center gap-2">
+                      <i class="ri-check-line text-study-lime"></i>
+                      <span data-i18n="s317">StudyTrail のアプリバージョン</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <i class="ri-check-line text-study-lime"></i>
+                      <span data-i18n="s318">ご利用の端末名と OS バージョン（例：iPhone 16 / iOS 18）</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <i class="ri-check-line text-study-lime"></i>
+                      <span data-i18n="s319">困っている画面や操作手順</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="flex flex-col gap-2.5 md:col-span-5 md:items-end">
+                  <a class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-forest-100 px-5 py-3.5 text-sm font-extrabold text-forest-950 transition hover:bg-white md:w-auto" href="mailto:toiawasestudyapp@rarari.org"> 
+                    <i class="ri-mail-line text-base"></i>
+                    <span data-i18n="s320">メールで問い合わせる</span> </a>
+                  <button class="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/8 px-4 py-2.5 text-xs font-semibold text-[#E1ECE6] transition hover:bg-white/15 md:w-auto" type="button" data-copy-text="toiawasestudyapp@rarari.org"><i class="ri-file-copy-line text-sm"></i>
+                    <span data-copy-default data-i18n="s321">toiawasestudyapp@rarari.org をコピー</span>
+                    <span class="hidden text-study-lime" data-copy-feedback data-i18n="s322">コピーしました！</span></button>
+                </div>
+              </div>
+            </section>
+            <p class="text-sm text-[#54645E] dark:text-[#9CB0A6]" id="privacy">
+              <span data-i18n="s323">個人情報の取り扱い・免責事項については、<a class="font-semibold text-forest-800 underline underline-offset-4 dark:text-forest-300" href="privacy.html">プライバシーポリシー</a>をご覧ください。</span>
+            </p>
           </div>
-        </aside>
-
-
-        <div class="space-y-10 lg:col-span-8 xl:col-span-9">
-          <p id="search-status" role="status" class="hidden rounded-2xl bg-forest-800/8 px-4 py-3 text-sm font-semibold text-forest-800 dark:bg-forest-300/15 dark:text-forest-200"></p>
-          <div id="faq-empty" class="hidden st-card p-8 text-center">
-            <i class="ri-search-eye-line text-3xl text-[#7A8A84]"></i>
-            <p class="mt-2 text-sm font-semibold text-[#111815] dark:text-white" data-i18n="s262">該当する質問が見つかりませんでした。</p>
-                        <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s263">別のキーワードでお試しいただくか、ページ下部のお問い合わせ窓口までご連絡ください。</p>
-                      </div>
-
-
-          <section data-faq-group id="faq-start" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-sparkling-2-line text-base"></i></span>
-              <span data-i18n="s253">はじめかた</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group" id="faq-account">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s264">アカウントを作らずに使えますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s265">はい。学習タイマー、教材管理、自動復習、カレンダー、時間割、集中制限などの基本機能をすべてアカウントなし・広告なしで使えます。複数端末で記録を共有したいときだけ、設定の「クラウド同期」からアカウントを作成してください。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s266">最初の学習記録をつけるには？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s267">「タイマー」タブを開いて科目（および任意で教材）を選び、計測を開始します。勉強が終わったら「終了して記録」を押すと、学習時間・評価・問題進捗が自動集計されます。ホーム画面の「学習をはじめる」ボタンからもすぐ開始できます。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s268">ダークモードや対応OS・対応言語は？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s269">設定からライト／ダーク／システム設定に合わせる表示を選べます。iPhone・iPad（iOS 16以降、Split View・サイドバー対応）および Android（8.0以降）に対応しており、アプリは50言語にネイティブ対応しています。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section data-faq-group id="faq-timer" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-timer-line text-base"></i></span>
-              <span data-i18n="s270">タイマー・集中表示・見守りペット</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s271">ストップウォッチ・カウントダウン・手動入力の違いは？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s272">経過時間を測る「ストップウォッチ」、25分ポモドーロなど時間を決める「カウントダウン」、あとから勉強時間を追加できる「手動入力」の3方式に対応しています。計測中でも「問題の進捗を記録」から正誤をつけられます。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s273">アプリを閉じてもタイマーは続きますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s274">はい。別のアプリに切り替えたり画面をロックしたりしても計測は継続します。iOS版では対応端末のロック画面や Dynamic Island にライブアクティビティとして進行状況を表示できます。端末を横向きにすると集中用の全画面表示・置き時計モードも使えます。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s275">「見守りペット」はカメラ映像を録画・送信しますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s276">いいえ、一切ありません。見守りペットは端末内（オンデバイス）での人物検出のみを行い、カメラ映像の表示・保存・外部サーバーへの送信は一切行いません。機能自体も任意でオフのまま利用できます。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s277">削除した学習記録を元に戻せますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s278">削除前に作成したバックアップがあれば、設定の「バックアップ」から復元できます。復元を実行すると現在のデータも事前に自動バックアップされるため安心です。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section data-faq-group id="faq-materials" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-study-amber-soft text-[#B46900] dark:bg-[#3E2B12] dark:text-[#FFB340]"><i class="ri-book-open-line text-base"></i></span>
-              <span data-i18n="s279">教材・問題集・自動復習</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s280">問題集グリッドの5段階の色分けと自動復習はどう動きますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s281">問題集を登録して各問題の正解・不正解を記録すると、誤答履歴のある問題は「1日後 → 3日後 → 7日後 → 14日後」の間隔で復習対象として自動スケジュールされ、ホーム画面の「次の一歩（今日の復習）」に表示されます。連続正解に応じて色が赤から黄・緑へと変化し、定着度が一目でわかります。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s282">バーコードを読み取れないときはどうすればいいですか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s283">端末の設定で StudyTrail のカメラアクセスが許可されているか確認し、明るい場所で上段のISBNバーコード（978または979から始まる13桁）を枠内に合わせてください。読み取れない場合は検索画面からISBN番号や書名を直接入力して登録できます。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s284">科目のアイコンや色を変更できますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s285">はい。「科目」タブから各科目の編集メニューを開くと、科目名・アイコン・カラーを自由に変更できます。設定した色はレポートグラフや時間割にも自動で反映されます。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section data-faq-group id="faq-screentime" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800 text-forest-100 dark:bg-forest-300/20 dark:text-forest-300"><i class="ri-shield-keyhole-line text-base"></i></span>
-              <span data-i18n="s286">スマホの集中制限（iOS スクリーンタイム）</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s287">集中制限ではどんなルールを組み合わせられますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s288">「タイマー計測中」「指定した時間帯（使用禁止・無料開放）」「1日の学習目標未達成の間」「地図で指定した場所（学校・図書館など）」の4つのルールを独立してオン／オフできます。さらに、勉強した分だけスマホの持ち時間が増える交換レート・目標達成ボーナス・時間制解除チケットにも対応しています。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s289">場所ルールで使う位置情報は外部に送信されますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s290">いいえ。場所ルールのジオフェンス判定は端末内のみで完結し、位置情報が開発者のサーバーや Firebase へ送信されることはありません。アプリを閉じた状態でエリアの出入りを検知するため、iOS の設定で「位置情報を常に許可」にする必要があります。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s291">「設定の期間固定ロック」を有効にすると解除できますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s292">期間固定ロックは、自分でルールを緩めてしまうのを防ぐための機能です。指定した期限までは集中制限の設定変更や無効化ができなくなりますので、必要な連絡アプリや学習アプリを「許可するアプリ」に登録してから有効にしてください。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section data-faq-group id="faq-timetable" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-[#EFEAFE] text-[#5B3CC4] dark:bg-[#2C2446] dark:text-[#C5B3FF]"><i class="ri-table-line text-base"></i></span>
-              <span data-i18n="s293">時間割・試験カウントダウン・目標</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s294">時間割の授業復習機能はどう使いますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s295">「学習管理」→「時間割」から学期と時限を設定し、各コマに授業を登録します。画面上部の「復習」タブへ切り替えると授業ごとの復習状況を確認でき、未復習の授業があるときに通知でリマインドすることもできます。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s296">曜日によって1日の目標時間を変えられますか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s297">はい。「学習管理」→「目標」から、月〜日それぞれ別の1日目標時間と週間目標を設定できます。平日は短め、休日は長めといった無理のないスケジュール設定が可能です。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section data-faq-group id="faq-widget" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-study-blue-soft text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]"><i class="ri-layout-masonry-line text-base"></i></span>
-              <span data-i18n="s298">ウィジェット＆ライブアクティビティ</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s299">iPhone・iPadでウィジェットを追加するには？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s300">ホーム画面の空いている場所を長押しし、「編集」→「ウィジェットを追加」を選びます。「StudyTrail」を検索すると、今日の学習・目標・連続学習・試験カウントダウンなど9種類のウィジェットから選んで配置できます。ロック画面のカスタマイズからも追加可能です。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s301">Androidでウィジェットを追加するには？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s302">ホーム画面の空いている場所を長押しして「ウィジェット」一覧を開き、StudyTrail のウィジェットを選んでホーム画面へドラッグして配置してください。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section data-faq-group id="faq-sync" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-cloud-line text-base"></i></span>
-              <span data-i18n="s259">クラウド同期とアカウント</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s303">クラウド同期を使い始めるには？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s304">設定の「クラウド同期」にある「サインイン / アカウント作成」を選びます。iPhone・iPad・Android など別の端末でも同じアカウントでサインインすると、差分同期でデータを共有できます。万一オフライン編集で競合が起きた場合は、競合解決画面で残す内容を選択できます。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s305">機種変更したら何をすればいいですか？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s306">クラウド同期を使っていた場合は、新しい端末で同じアカウントにサインインするだけで引き継げます。ローカルのみで使っていた場合は、古い端末の設定から JSON 形式でバックアップを書き出し、新しい端末でインポートしてください。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group" id="delete-account">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s307">アカウントを削除するには？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 space-y-2 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s308">必要な記録を先にJSONで書き出してください。サインインして設定の「クラウド同期」から「アカウントを削除」を選び、求められた場合は現在のパスワードを入力します。アカウント、同期データとこの端末の学習データが削除対象になります。AI連携は設定から解除できます。解除後の新規アクセス停止と保存済みデータの消去は別です。同期の反映、バックアップや処理記録の消去には時間がかかる場合があります。送信済みの会話はChatGPT側で管理・削除してください。 設定で連携を解除しても、すでに共有したデータはChatGPT側に残る場合があります。</p>
-                                    <p data-i18n="s309">アプリから手続きできない場合は、<a href="#contact" class="font-semibold text-forest-800 underline underline-offset-4 dark:text-forest-300">お問い合わせ窓口</a>へご連絡ください。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section data-faq-group id="faq-export" class="scroll-mt-24">
-            <h2 class="flex items-center gap-2.5 text-xl font-extrabold text-[#111815] dark:text-white">
-              <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"><i class="ri-download-cloud-2-line text-base"></i></span>
-              <span data-i18n="s260">バックアップと書き出し</span>            </h2>
-            <div class="mt-4 st-card divide-y divide-[#E8EBE9] overflow-hidden dark:divide-[#303E37]">
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s310">学習記録を JSON / CSV に書き出すには？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s311">設定の「バックアップ」で「エクスポート」を選び、形式を指定します。完全なバックアップ・別端末への移行には JSON を、Excel や Google スプレッドシートでの集計には CSV を選んでください。</p>
-                                  </div>
-              </details>
-              <details class="st-faq group">
-                <summary class="flex items-center justify-between gap-4 px-5 py-4 text-sm font-bold text-[#111815] hover:bg-[#F8FAF9] dark:text-white dark:hover:bg-[#25312D] sm:px-6">
-                  <span data-i18n="s312">書き出した JSON データを読み込むには？</span>
-                                    <i class="ri-arrow-down-s-line faq-chevron shrink-0 text-lg text-[#6A7B75]"></i>
-                </summary>
-                <div class="px-5 pb-5 text-sm leading-relaxed text-[#4D5D57] dark:text-[#A9BCB2] sm:px-6">
-                  <p data-i18n="s313">設定の「バックアップ」で「インポート」を選び、保存しておいた JSON ファイルを指定してください。復元前には現在の状態が自動バックアップされるため、万一間違えた場合も復元画面から元に戻せます。</p>
-                                  </div>
-              </details>
-            </div>
-          </section>
-
-
-          <section id="contact" class="scroll-mt-24 st-forest-card p-6 sm:p-9">
-            <div class="grid items-center gap-6 md:grid-cols-12">
-              <div class="md:col-span-7">
-                <p class="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-forest-300 uppercase">
-                  <i class="ri-mail-send-line text-sm"></i>
-                  <span data-i18n="s314">お問い合わせ窓口</span>                </p>
-                <h2 class="mt-2 text-2xl font-extrabold text-white">
-                  <span data-i18n="s315">解決しないときは、<br class="hidden sm:inline">メールでご相談ください</span>
-                                  </h2>
-                <p class="mt-2.5 text-sm leading-relaxed text-[#CFE0D7]">
-                  <span data-i18n="s316">お問い合わせの際は、以下の情報を添えていただくとスムーズにご案内できます。</span>
-                                  </p>
-                <ul class="mt-3 space-y-1 text-xs text-[#B8D0C3]">
-                  <li class="flex items-center gap-2"><i class="ri-check-line text-study-lime"></i><span data-i18n="s317">StudyTrail のアプリバージョン</span></li>
-                  <li class="flex items-center gap-2"><i class="ri-check-line text-study-lime"></i><span data-i18n="s318">ご利用の端末名と OS バージョン（例：iPhone 16 / iOS 18）</span></li>
-                  <li class="flex items-center gap-2"><i class="ri-check-line text-study-lime"></i><span data-i18n="s319">困っている画面や操作手順</span></li>
-                </ul>
-              </div>
-
-              <div class="flex flex-col gap-2.5 md:col-span-5 md:items-end">
-                <a href="mailto:toiawasestudyapp@rarari.org" class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-forest-100 px-5 py-3.5 text-sm font-extrabold text-forest-950 transition hover:bg-white md:w-auto">
-                  <i class="ri-mail-line text-base"></i>
-                  <span data-i18n="s320">メールで問い合わせる</span>
-                                  </a>
-                <button type="button" data-copy-text="toiawasestudyapp@rarari.org" class="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/8 px-4 py-2.5 text-xs font-semibold text-[#E1ECE6] transition hover:bg-white/15 md:w-auto">
-                  <i class="ri-file-copy-line text-sm"></i>
-                  <span data-copy-default data-i18n="s321">toiawasestudyapp@rarari.org をコピー</span>
-                  <span data-copy-feedback class="hidden text-study-lime" data-i18n="s322">コピーしました！</span>
-                                                    </button>
-              </div>
-            </div>
-          </section>
-
-          <p id="privacy" class="text-sm text-[#54645E] dark:text-[#9CB0A6]">
-            <span data-i18n="s323">個人情報の取り扱い・免責事項については、<a href="privacy.html" class="font-semibold text-forest-800 underline underline-offset-4 dark:text-forest-300">プライバシーポリシー</a>をご覧ください。</span>
-                      </p>
         </div>
       </div>
+    </main>
+    <footer class="border-t border-[#E4E8E5] bg-white/70 py-10 dark:border-[#26322D] dark:bg-[#141D1A]">
+  <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+    <div>
+      <a class="flex items-center gap-2.5 text-base font-bold text-[#111815] dark:text-white" href="index.html"> 
+        <img class="h-7 w-7 rounded-lg" src="assets/app-icon.webp" alt="" width="28" height="28">
+        <span>StudyTrail</span> </a>
+      <p class="mt-2 text-xs text-[#64756F] dark:text-[#8CA096]">© 2025–2026 StudyTrail</p>
     </div>
-  </main>
-
-  <footer class="border-t border-[#E4E8E5] bg-white/70 py-10 dark:border-[#26322D] dark:bg-[#141D1A]">
-    <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
-      <div>
-        <a href="index.html" class="flex items-center gap-2.5 text-base font-bold text-[#111815] dark:text-white">
-          <img src="assets/app-icon.webp" alt="" width="28" height="28" class="h-7 w-7 rounded-lg">
-          <span>StudyTrail</span>
-        </a>
-        <p class="mt-2 text-xs text-[#64756F] dark:text-[#8CA096]">© 2025–2026 StudyTrail</p>
-      </div>
-      <nav class="flex flex-wrap items-center gap-5 text-sm font-medium text-[#4D5D57] dark:text-[#A9BCB2]" aria-label="Footer navigation" data-i18n-aria="aria.footnav">
-        <a href="index.html" class="hover:text-forest-800 dark:hover:text-forest-300"><span data-i18n="s034">ホーム</span></a>
-        <a href="support.html" class="hover:text-forest-800 dark:hover:text-forest-300"><span data-i18n="s013">サポート</span></a>
-        <a href="privacy.html" class="hover:text-forest-800 dark:hover:text-forest-300"><span data-i18n="s018">プライバシーポリシー</span></a>
-      </nav>
-    </div>
-  </footer>
-</body>
+    <nav class="flex flex-wrap items-center gap-5 text-sm font-medium text-[#4D5D57] dark:text-[#A9BCB2]" aria-label="Footer navigation" data-i18n-aria="aria.footnav">
+      <a class="hover:text-forest-800 dark:hover:text-forest-300" href="index.html"><span data-i18n="s034">ホーム</span></a>
+      <a class="hover:text-forest-800 dark:hover:text-forest-300" href="support.html"><span data-i18n="s013">サポート</span></a>
+      <a class="hover:text-forest-800 dark:hover:text-forest-300" href="privacy.html"><span data-i18n="s018">プライバシーポリシー</span></a>
+    </nav>
+  </div>
+</footer>
+  </body>
 </html>

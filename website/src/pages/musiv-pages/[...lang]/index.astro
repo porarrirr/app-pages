@@ -1,0 +1,128 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import '../../../styles/musiv-pages.css';
+
+export const getStaticPaths = () => localizedPaths('musiv-pages', 'index');
+
+const { lang, languages, root, url, t } = Astro.props;
+const siteUrl = 'https://porarrirr.github.io/app-pages/musiv-pages/';
+---
+
+<!doctype html>
+<html lang={lang.lang} dir={lang.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title}</title>
+    <meta name="description" content={t.description} />
+    <meta name="apple-itunes-app" content="app-id=6772124004" />
+    <link rel="canonical" href={`${url}index.html`} />
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.hreflang} href={siteUrl + pathOf(l, 'index.html')} />
+    ))}
+
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://porarrirr.github.io/app-pages/musiv-pages/index.html"
+    />
+  </head>
+  <body class="wrap-anywhere" data-showcase="musiv">
+    <header class="flex flex-wrap justify-between items-center py-4 px-5 border-b border-b-border max-w-[1112px] mx-auto relative gap-3 bg-none bg-transparent">
+      <p class="logo m-0 font-bold flex items-center gap-2.5 text-[24px] tracking-[-.035em]">Musiv</p>
+      <nav class="flex flex-wrap items-center gap-x-4.5 gap-y-2.5 min-w-0 max-[681px]:w-full">
+        <a
+          class="text-muted no-underline text-[0.95rem] m-0 max-w-full hover:text-accent"
+          href="privacy.html"
+        >{t.navA}</a>
+        <a class="text-muted no-underline text-[0.95rem] m-0 max-w-full hover:text-accent" href="terms.html">{t.navA2}</a>
+        <a
+          class="text-muted no-underline text-[0.95rem] m-0 max-w-full hover:text-accent"
+          href="support.html"
+        >{t.navA3}</a>
+        <select
+          class="lang-select m-0 max-w-full min-h-9.5 px-2.5 max-[681px]:absolute max-[681px]:[inset:16px_20px_auto_auto] max-[681px]:max-w-[40%] max-[681px]:rtl:left-5 max-[681px]:rtl:right-auto"
+          aria-label={t.navLabel}
+          onchange="if(this.value)location.href=this.value"
+        >
+          {languages.map((l) => (
+            <option
+              value={root + pathOf(l, 'index.html')}
+              lang={l.lang}
+              hreflang={l.hreflang}
+              selected={l === lang}
+              aria-current={l === lang ? 'true' : undefined}
+            >
+              {l.label}
+            </option>
+          ))}
+        </select>
+      </nav>
+    </header>
+    <main class="my-0 mx-auto pt-8 px-5 pb-12 max-w-[1112px]">
+      <section class="scroll-mt-22 grid grid-cols-[minmax(0,1fr)_minmax(235px,40%)] items-center gap-9 mt-3 max-[681px]:flex max-[681px]:flex-col max-[681px]:items-start">
+        <div class="link-example max-[681px]:order-1 max-[681px]:w-full">
+          <div
+            class="flex items-center justify-center flex-wrap gap-[9px] text-[#45246b] text-[14px] font-bold mb-4.5"
+            dir="ltr"
+          >
+            <span class="bg-white py-[5px] px-2 rounded-[7px]">Spotify</span> → <span class="bg-white py-[5px] px-2 rounded-[7px]">Apple Music</span>
+          </div>
+          <img
+            class="block w-[min(78%,238px)] h-auto my-0 mx-auto rounded-[20px] shadow-[0_16px_40px_#35205842]"
+            src={t.heroImg}
+            alt="Musiv"
+            width="440"
+            height="929"
+          />
+        </div>
+        <div class="grid gap-5">
+          <h1
+            class="my-0 mx-0 leading-[1.25] text-balance text-[length:clamp(30px,4.1vw,54px)] tracking-[-.035em] lang-ja:leading-[1.35] lang-ja:text-[length:clamp(25px,3.8vw,50px)] max-[681px]:lang-ja:text-[length:min(7.8vw,40px)]"
+            set:html={t.heroH1}
+          />
+          <p class="text-[1.05rem] m-0 leading-[1.9] max-w-[31em]" set:html={t.heroLead} />
+          <a
+            class="inline-block rounded-[999px] text-white font-semibold no-underline my-1.5 mx-0 bg-none bg-[#6628b3] py-3.5 px-[27px] max-w-full shadow-[0_8px_22px_#6222ad30] justify-self-start hover:[filter:brightness(1.08)] hover:no-underline"
+            href="https://apps.apple.com/app/id6772124004"
+            rel="noopener"
+          >{t.heroStoreLink}</a>
+          <p class="text-muted m-0 text-[14px] max-w-[37em]">{t.heroNote}</p>
+        </div>
+      </section>
+      <section class="mt-8 scroll-mt-22 border-t border-t-border pt-6">
+        <h2 class="mb-2 text-balance text-[24px]">{t.sectionH2}</h2>
+        <ul class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] p-0 gap-3.5 list-none">
+          <li class="p-6 rounded-[18px] bg-card shadow-[0_4px_20px_#32143a0a] before:block before:content-[''] before:h-1 before:w-8 before:rounded-[2px] before:bg-accent before:mb-4">
+            {t.sectionLi}
+          </li>
+          <li class="p-6 rounded-[18px] bg-card shadow-[0_4px_20px_#32143a0a] before:block before:content-[''] before:h-1 before:w-8 before:rounded-[2px] before:bg-accent before:mb-4">
+            {t.sectionLi2}
+          </li>
+          <li class="p-6 rounded-[18px] bg-card shadow-[0_4px_20px_#32143a0a] before:block before:content-[''] before:h-1 before:w-8 before:rounded-[2px] before:bg-accent before:mb-4">
+            {t.sectionLi3}
+          </li>
+        </ul>
+      </section>
+      <section class="mt-8 scroll-mt-22">
+        <h2 class="mb-2 text-balance text-[24px]">App Store</h2>
+        <p>{t.sectionP}</p>
+      </section>
+      <section class="mt-8 text-[0.92rem] py-4 px-[1.1rem] border border-border rounded-[12px] bg-card scroll-mt-22">
+        <h2 class="mb-2 text-balance text-[24px] mt-0">{t.legalBoxH2}</h2>
+        <ul>
+          <li set:html={t.legalBoxLi} />
+          <li>{t.legalBoxLi2}</li>
+          <li>{t.legalBoxLi3}</li>
+          <li set:html={t.legalBoxLi4} />
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer text-center py-8 px-4 border-t border-t-border text-[0.9rem]">
+      <a href="privacy.html">{t.siteFooterA}</a>
+      <a href="terms.html">{t.siteFooterA2}</a>
+      <a href="support.html">{t.navA3}</a>
+      <p class="mt-4 mx-0 mb-0 text-[0.85rem] text-muted" set:html={t.siteFooterFooterContact} />
+    </footer>
+  </body>
+</html>

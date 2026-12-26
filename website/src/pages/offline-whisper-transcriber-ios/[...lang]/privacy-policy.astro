@@ -1,0 +1,233 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import Footer from '../../../components/offline-whisper-transcriber-ios/Footer.astro';
+import '../../../styles/offline-whisper-transcriber-ios.css';
+
+export const getStaticPaths = () => localizedPaths('offline-whisper-transcriber-ios', 'privacy-policy');
+
+const { lang, languages, root, url, t } = Astro.props;
+const siteUrl = 'https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/';
+---
+
+<!doctype html>
+<html lang={lang.lang} dir={lang.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title3}</title>
+    <meta name="description" content={t.description3} />
+    <link rel="canonical" href={`${url}privacy-policy.html`} />
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.lang} href={siteUrl + pathOf(l, 'privacy-policy.html')} />
+    ))}
+
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/privacy-policy.html"
+    />
+    <meta name="theme-color" content="#e9eae6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" sizes="32x32" href={`${root}assets/img/favicon-32.png`} />
+    <link rel="apple-touch-icon" href={`${root}assets/img/icon-180.png`} />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content={t.ogSiteName} />
+    <meta property="og:title" content={t.title3} />
+    <meta property="og:description" content={t.description3} />
+    <meta property="og:url" content={`${url}privacy-policy.html`} />
+    <meta
+      property="og:image"
+      content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip focus:left-3" href="#main">{t.skip}</a>
+    <header class="site-header">
+      <div class="wrap flex items-center gap-5 h-16">
+        <a class="brand min-w-0 hover:no-underline" href="./" aria-label={t.siteHeaderLabel}>{' '}
+          <img src={`${root}assets/img/icon-180.png`} alt="" width="32" height="32" />
+          <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:leading-[1.2]"><b class="font-extrabold max-[1201px]:block">Whisper</b>
+            <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:block max-[1201px]:text-[12.5px] max-[1201px]:font-semibold max-[1201px]:text-muted">{t.siteHeaderBrandSub}</span></span>{' '}</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">{t.siteHeaderNavToggle}</button>
+        <nav class="nav" id="nav" aria-label={t.navLabel}>
+          <a href="./#features">{t.navA}</a>
+          <a href="./#all-features">{t.navA2}</a>
+          <a href="./#faq">{t.navA3}</a>
+          <a href="support.html">{t.navA4}</a>
+          <a href="privacy-policy.html">{t.navA5}</a>
+          <details class="lang-switch relative">
+            <summary class="hover:text-text hover:bg-panel-inset max-[1121px]:p-3 max-[1121px]:text-[15px] focus-visible:[outline:2px_solid_var(--accent)] focus-visible:[outline-offset:2px]">
+              <svg
+                viewBox="0 0 24 24"
+                width="16"
+                height="16"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18" />
+                <path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z" />
+              </svg>
+              <span class="sr-only">{t.navSrOnly}</span>
+              <span aria-hidden="true">{t.navSpan}</span>
+            </summary>
+            <ul class="absolute right-0 top-[calc(100%_+_8px)] z-60 m-0 p-1.5 list-none min-w-52.5 bg-panel border border-line-strong rounded-[var(--radius-sm)] shadow-[var(--shadow-lg)] max-[1121px]:static max-[1121px]:min-w-0 max-[1121px]:shadow-none max-[1121px]:border-0 max-[1121px]:bg-none max-[1121px]:bg-transparent max-[1121px]:pt-0 max-[1121px]:px-0 max-[1121px]:pb-1 max-[1121px]:grid max-[1121px]:grid-cols-2 min-[1121px]:max-h-[calc(100dvh_-_90px)] min-[1121px]:[overflow-y:auto] min-[1121px]:[overscroll-behavior:contain] min-[1121px]:rtl:left-0 min-[1121px]:rtl:right-auto">
+              {languages.map((l) => (
+                <li>
+                  <a
+                    href={root + pathOf(l, 'privacy-policy.html')}
+                    hreflang={l.lang}
+                    lang={l.lang}
+                    aria-current={l === lang ? 'page' : undefined}
+                  >{l.label}</a>
+                </li>
+              ))}
+            </ul>
+          </details>
+          <script is:inline>
+            (function () {
+              var d = document.querySelector('.lang-switch');
+              if (!d) return;
+              document.addEventListener('click', function (e) {
+                if (d.open && !d.contains(e.target)) d.open = false;
+              });
+              document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && d.open) {
+                  d.open = false;
+                  d.querySelector('summary').focus();
+                }
+              });
+            })();
+          </script>
+          <a
+            class="btn small ml-1.5 py-2 px-3.5 text-[14px] text-on-accent bg-none bg-accent-fill hover:text-on-accent hover:bg-none hover:bg-accent-fill max-[1121px]:mt-2 max-[1121px]:mx-0 max-[1121px]:mb-0 max-[1121px]:text-center"
+            href={t.navBtn}
+          >{t.navBtn2}</a>
+        </nav>
+      </div>
+    </header>
+    <main class="doc" id="main">
+      <div class="wrap max-w-[860px]">
+        <div class="eyebrow">{t.mainEyebrow}</div>
+        <h1 class="text-[length:clamp(34px,5vw,52px)] lang-ja:[word-break:auto-phrase]">{t.siteFooterA4}</h1>
+        <p class="[font-family:var(--mono)] text-[13px] text-dim mb-6.5">2026-12-14</p>
+        <p set:html={t.mainP6} />
+        <div
+          class="callout [border-left-color:var(--accent-fill)] bg-none bg-panel"
+          set:html={t.mainCallout}
+        />
+        <h2>{t.mainH210}</h2>
+        <p>{t.mainP7}</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>{t.mainTh3}</th>
+                <th>{t.mainTh4}</th>
+                <th>{t.mainTh5}</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>{t.mainTd9}</td>
+                <td>{t.mainTd10}</td>
+                <td>{t.mainTd11}</td>
+              </tr>
+              <tr>
+                <td>{t.mainTd12}</td>
+                <td>{t.mainTd13}</td>
+                <td>{t.mainTd14}</td>
+              </tr>
+              <tr>
+                <td>{t.mainTd15}</td>
+                <td>{t.mainTd13}</td>
+                <td>{t.mainTd16}</td>
+              </tr>
+              <tr>
+                <td>{t.mainTd17}</td>
+                <td>{t.mainTd18}</td>
+                <td>{t.mainTd19}</td>
+              </tr>
+              <tr>
+                <td>{t.mainTd20}</td>
+                <td>{t.mainTd21}</td>
+                <td>{t.mainTd19}</td>
+              </tr>
+              <tr>
+                <td>{t.mainTd22}</td>
+                <td>{t.mainTd23}</td>
+                <td>{t.mainTd19}</td>
+              </tr>
+              <tr>
+                <td class="border-b-0">{t.mainTd24}</td>
+                <td class="border-b-0">{t.mainTd25}</td>
+                <td class="border-b-0">{t.mainTd26}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note" style="margin-top:10px">
+          {t.mainNote}
+        </p>
+        <h2>{t.mainH211}</h2>
+        <p>{t.mainP8}</p>
+        <ul>
+          <li set:html={t.mainLi17} />
+          <li set:html={t.mainLi18} />
+          <li set:html={t.mainLi19} />
+          <li set:html={t.mainLi20} />
+          <li set:html={t.mainLi21} />
+        </ul>
+        <p>{t.mainP9}</p>
+        <h2>{t.mainH212}</h2>
+        <ul>
+          <li>{t.mainLi22}</li>
+          <li>{t.mainLi23}</li>
+          <li>{t.mainLi24}</li>
+          <li>{t.mainLi25}</li>
+        </ul>
+        <p>{t.mainP10}</p>
+        <h2>{t.mainH213}</h2>
+        <p>{t.mainP11}</p>
+        <h2>{t.mainH214}</h2>
+        <ul>
+          <li set:html={t.mainLi26} />
+          <li set:html={t.mainLi27} />
+          <li set:html={t.mainLi28} />
+        </ul>
+        <p>{t.mainP12}</p>
+        <h2>{t.mainH215}</h2>
+        <ul>
+          <li set:html={t.mainLi29} />
+          <li set:html={t.mainLi30} />
+          <li set:html={t.mainLi31} />
+          <li set:html={t.mainLi32} />
+          <li set:html={t.mainLi33} />
+        </ul>
+        <h2>{t.mainH216}</h2>
+        <p>{t.mainP13}</p>
+        <h2>{t.mainH217}</h2>
+        <p>{t.mainP14}</p>
+        <h2>{t.mainH29}</h2>
+        <p set:html={t.mainP15} />
+        <p set:html={t.mainP16} />
+      </div>
+    </main>
+    <Footer {...Astro.props} />
+    <script is:inline>
+      (function () {
+        var b = document.querySelector('.nav-toggle'),
+          n = document.getElementById('nav');
+        if (!b || !n) return;
+        b.addEventListener('click', function () {
+          var o = n.classList.toggle('open');
+          b.setAttribute('aria-expanded', o ? 'true' : 'false');
+        });
+      })();
+    </script>
+  </body>
+</html>

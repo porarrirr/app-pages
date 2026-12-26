@@ -1,575 +1,732 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Whisper: транскрибация аудио — распознавание речи на устройстве для iPhone и iPad</title>
-<meta name="description" content="Бесплатное приложение для iPhone и iPad, которое расшифровывает записи, аудиофайлы и видео на вашем устройстве с помощью Whisper. Без рекламы, без встроенных покупок, без аккаунта.">
-<link rel="canonical" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Whisper: транскрибация аудио — распознавание речи на устройстве для iPhone и iPad</title>
+    <meta name="description" content="Бесплатное приложение для iPhone и iPad, которое расшифровывает записи, аудиофайлы и видео на вашем устройстве с помощью Whisper. Без рекламы, без встроенных покупок, без аккаунта.">
+    <link rel="canonical" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/">
+    <link rel="alternate" hreflang="en" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/"><link rel="alternate" hreflang="ja" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ja/"><link rel="alternate" hreflang="zh-Hans" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hans/"><link rel="alternate" hreflang="zh-Hant" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hant/"><link rel="alternate" hreflang="ko" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ko/"><link rel="alternate" hreflang="es" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/es/"><link rel="alternate" hreflang="fr" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/fr/"><link rel="alternate" hreflang="de" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/de/"><link rel="alternate" hreflang="it" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/it/"><link rel="alternate" hreflang="pt-BR" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pt-br/"><link rel="alternate" hreflang="ru" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/"><link rel="alternate" hreflang="bn-BD" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/bn/"><link rel="alternate" hreflang="gu-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/gu/"><link rel="alternate" hreflang="hi" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/hi/"><link rel="alternate" hreflang="kn-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/kn/"><link rel="alternate" hreflang="ml-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ml/"><link rel="alternate" hreflang="mr-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mr/"><link rel="alternate" hreflang="or-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/or/"><link rel="alternate" hreflang="pa-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pa/"><link rel="alternate" hreflang="ta-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ta/"><link rel="alternate" hreflang="te-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/te/"><link rel="alternate" hreflang="ur-PK" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ur/"><link rel="alternate" hreflang="ne" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ne/"><link rel="alternate" hreflang="mai" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mai/"><link rel="alternate" hreflang="ks" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ks/">
 
-<link rel="alternate" hreflang="en" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
-<link rel="alternate" hreflang="ja" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ja/">
-<link rel="alternate" hreflang="zh-Hans" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hans/">
-<link rel="alternate" hreflang="zh-Hant" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hant/">
-<link rel="alternate" hreflang="ko" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ko/">
-<link rel="alternate" hreflang="es" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/es/">
-<link rel="alternate" hreflang="fr" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/fr/">
-<link rel="alternate" hreflang="de" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/de/">
-<link rel="alternate" hreflang="it" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/it/">
-<link rel="alternate" hreflang="pt-BR" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pt-br/">
-<link rel="alternate" hreflang="ru" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/">
-<link rel="alternate" hreflang="bn-BD" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/bn/">
-<link rel="alternate" hreflang="gu-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/gu/">
-<link rel="alternate" hreflang="hi" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/hi/">
-<link rel="alternate" hreflang="kn-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/kn/">
-<link rel="alternate" hreflang="ml-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ml/">
-<link rel="alternate" hreflang="mr-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mr/">
-<link rel="alternate" hreflang="or-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/or/">
-<link rel="alternate" hreflang="pa-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pa/">
-<link rel="alternate" hreflang="ta-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ta/">
-<link rel="alternate" hreflang="te-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/te/">
-<link rel="alternate" hreflang="ur-PK" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ur/">
-<link rel="alternate" hreflang="ne" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ne/">
-<link rel="alternate" hreflang="mai" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mai/">
-<link rel="alternate" hreflang="ks" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ks/">
-<link rel="alternate" hreflang="x-default" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
+    <link rel="alternate" hreflang="x-default" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
+    <meta name="theme-color" content="#e9eae6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+    <meta name="apple-itunes-app" content="app-id=6771686580">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Whisper: транскрибация аудио">
+    <meta property="og:title" content="Whisper: транскрибация аудио — распознавание речи на устройстве">
+    <meta property="og:description" content="Запишите или импортируйте аудио и видео, а затем превратите речь в текст на iPhone или iPad. Бесплатно, без рекламы и встроенных покупок.">
+    <meta property="og:url" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/">
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Whisper: транскрибация аудио">
+    <meta name="twitter:description" content="Распознавание речи на устройстве для iPhone и iPad. Бесплатно, без рекламы, без встроенных покупок.">
+    <meta name="twitter:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
 
-<meta name="theme-color" content="#e9eae6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
-<meta name="apple-itunes-app" content="app-id=6771686580">
-<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
-<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Whisper: транскрибация аудио">
-<meta property="og:title" content="Whisper: транскрибация аудио — распознавание речи на устройстве">
-<meta property="og:description" content="Запишите или импортируйте аудио и видео, а затем превратите речь в текст на iPhone или iPad. Бесплатно, без рекламы и встроенных покупок.">
-<meta property="og:url" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/">
-<meta property="og:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="ru_RU">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Whisper: транскрибация аудио">
-<meta name="twitter:description" content="Распознавание речи на устройстве для iPhone и iPad. Бесплатно, без рекламы, без встроенных покупок.">
-<meta name="twitter:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
-<link rel="stylesheet" href="../assets/css/site.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Whisper: транскрибация аудио",
-  "alternateName": ["Whisper Transcriber", "Whisper文字起こし"],
-  "url": "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/",
-  "image": "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/icon-512.png",
-  "screenshot": [
-    "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/ru/screen-result.jpg",
-    "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/ru/screen-home.jpg",
-    "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/ru/screen-history.jpg"
-  ],
-  "description": "Приложение для iPhone и iPad, которое расшифровывает записи с микрофона, аудиофайлы и видео на устройстве с помощью Whisper (whisper.cpp). Экспорт в TXT, CSV, JSON и SRT.",
-  "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
-  "applicationCategory": "ProductivityApplication",
-  "installUrl": "https://apps.apple.com/app/id6771686580",
-  "downloadUrl": "https://apps.apple.com/app/id6771686580",
-  "inLanguage": ["en", "ja", "zh-Hans", "zh-Hant", "ko", "es", "fr", "de", "it", "pt-BR", "ru", "bn-BD", "gu-IN", "hi", "kn-IN", "ml-IN", "mr-IN", "or-IN", "pa-IN", "ta-IN", "te-IN", "ur-PK", "ne", "mai", "ks"],
-  "isAccessibleForFree": true,
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "porarrirr" }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Приложение бесплатное?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сейчас все функции доступны бесплатно. В приложении нет рекламы, встроенных покупок, подписок и регистрации аккаунта."}},
-    {"@type": "Question", "name": "Приложение работает без интернета?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Модель Whisper Base встроена в приложение, поэтому транскрибировать офлайн можно сразу после загрузки. Интернет нужен только для загрузки дополнительных моделей или проверки обновлений."}},
-    {"@type": "Question", "name": "Моё аудио загружается на сервер?", "acceptedAnswer": {"@type": "Answer", "text": "Транскрибация Whisper выполняется на вашем устройстве, и приложение не отправляет аудио или расшифровки разработчику. Если вы включите необязательную настройку Private Cloud Compute для Apple Intelligence, текст расшифровки и ваш вопрос обрабатываются Apple. По умолчанию эта функция выключена."}},
-    {"@type": "Question", "name": "Какие форматы файлов можно импортировать и экспортировать?", "acceptedAnswer": {"@type": "Answer", "text": "Можно импортировать распространённые аудио- и видеофайлы, например M4A, WAV, MP3, MP4 и MOV, из приложения «Файлы» или «Фото». Расшифровки можно экспортировать в TXT, CSV, JSON или субтитры SRT."}},
-    {"@type": "Question", "name": "Насколько это точно?", "acceptedAnswer": {"@type": "Answer", "text": "Точность зависит от модели, языка, качества аудио, фонового шума и манеры речи. Модели побольше обычно точнее, но работают медленнее. Пожалуйста, сверяйте важные расшифровки с исходным аудио."}},
-    {"@type": "Question", "name": "Какие языки поддерживаются?", "acceptedAnswer": {"@type": "Answer", "text": "Можно выбрать автоопределение или один из 18 языков, включая английский, японский, китайский, корейский, испанский, французский, немецкий и другие. Интерфейс приложения доступен на 25 языках."}}
-  ]
-}
-</script>
-<link rel="stylesheet" href="../../showcase.css">
-<script src="../assets/transcript.js" defer></script>
-<script src="../../preview.js" defer></script>
-</head>
-<body data-showcase="whisper">
-<a class="skip" href="#main">Перейти к содержимому</a>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="./" aria-label="Whisper: транскрибация аудио — главная">
-      <img src="../assets/img/icon-180.png" alt="" width="32" height="32">
-      <span><b>Whisper</b> <span class="brand-sub">Транскрибация</span></span>
-    </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Меню</button>
-    <nav class="nav" id="nav" aria-label="Основная навигация">
-      <a href="#features">Функции</a>
-      <a href="#all-features">Все функции</a>
-      <a href="#privacy">Приватность</a>
-      <a href="#faq">FAQ</a>
-      <a href="support.html">Поддержка</a>
-
-      <details class="lang-switch">
-        <summary><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"/></svg><span class="sr-only">Язык: Русский</span><span aria-hidden="true">RU</span></summary>
-        <ul>
-          <li><a href="../" hreflang="en" lang="en">English</a></li>
-          <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
-          <li><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
-          <li><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
-          <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
-          <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
-          <li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
-          <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
-          <li><a href="../it/" hreflang="it" lang="it">Italiano</a></li>
-          <li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
-          <li><a href="./" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
-                  <li><a href="../bn/" hreflang="bn-BD" lang="bn-BD">বাংলা</a></li>
-          <li><a href="../gu/" hreflang="gu-IN" lang="gu-IN">ગુજરાતી</a></li>
-          <li><a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
-          <li><a href="../kn/" hreflang="kn-IN" lang="kn-IN">ಕನ್ನಡ</a></li>
-          <li><a href="../ml/" hreflang="ml-IN" lang="ml-IN">മലയാളം</a></li>
-          <li><a href="../mr/" hreflang="mr-IN" lang="mr-IN">मराठी</a></li>
-          <li><a href="../or/" hreflang="or-IN" lang="or-IN">ଓଡ଼ିଆ</a></li>
-          <li><a href="../pa/" hreflang="pa-IN" lang="pa-IN">ਪੰਜਾਬੀ</a></li>
-          <li><a href="../ta/" hreflang="ta-IN" lang="ta-IN">தமிழ்</a></li>
-          <li><a href="../te/" hreflang="te-IN" lang="te-IN">తెలుగు</a></li>
-          <li><a href="../ur/" hreflang="ur-PK" lang="ur-PK">اردو</a></li>
-          <li><a href="../ne/" hreflang="ne" lang="ne">नेपाली</a></li>
-          <li><a href="../mai/" hreflang="mai" lang="mai">मैथिली</a></li>
-          <li><a href="../ks/" hreflang="ks" lang="ks">کٲشُر</a></li>
-        </ul>
-      </details>
-      <script>(function(){var d=document.querySelector(".lang-switch");if(!d)return;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();</script>
-
-      <a class="btn small" href="https://apps.apple.com/app/id6771686580?ct=official-site-header-ru">Скачать</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-
-
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow">Распознавание речи на устройстве</div>
-      <h1>Ваш голос —<span class="line2">теперь текст.</span></h1>
-      <p class="lead">Модель Whisper Base встроена в приложение — вы можете начать транскрибацию офлайн сразу после загрузки. Запишите встречу, лекцию или интервью — или импортируйте аудио- или видеофайл — и получите расшифровку на iPhone или iPad.</p>
-      <p>Получайте текст в реальном времени во время записи на совместимых устройствах с iOS 26 или новее. Если включён Apple Intelligence, запросите ИИ-резюме в чате расшифровки.</p>
-      <div class="cta">
-        <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-hero-ru">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Загрузить в App Store
-        </a>
-        <a class="btn ghost" href="#all-features">Все возможности</a>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Whisper: транскрибация аудио","alternateName":["Whisper Transcriber","Whisper文字起こし"],"url":"https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/","image":"https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/icon-512.png","screenshot":["https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/ru/screen-result.jpg","https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/ru/screen-home.jpg","https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/ru/screen-history.jpg"],"description":"Приложение для iPhone и iPad, которое расшифровывает записи с микрофона, аудиофайлы и видео на устройстве с помощью Whisper (whisper.cpp). Экспорт в TXT, CSV, JSON и SRT.","operatingSystem":"iOS 17.0 or later, iPadOS 17.0 or later","applicationCategory":"ProductivityApplication","installUrl":"https://apps.apple.com/app/id6771686580","downloadUrl":"https://apps.apple.com/app/id6771686580","inLanguage":["en","ja","zh-Hans","zh-Hant","ko","es","fr","de","it","pt-BR","ru","bn-BD","gu-IN","hi","kn-IN","ml-IN","mr-IN","or-IN","pa-IN","ta-IN","te-IN","ur-PK","ne","mai","ks"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"porarrirr"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Приложение бесплатное?","acceptedAnswer":{"@type":"Answer","text":"Да. Сейчас все функции доступны бесплатно. В приложении нет рекламы, встроенных покупок, подписок и регистрации аккаунта."}},{"@type":"Question","name":"Приложение работает без интернета?","acceptedAnswer":{"@type":"Answer","text":"Да. Модель Whisper Base встроена в приложение, поэтому транскрибировать офлайн можно сразу после загрузки. Интернет нужен только для загрузки дополнительных моделей или проверки обновлений."}},{"@type":"Question","name":"Моё аудио загружается на сервер?","acceptedAnswer":{"@type":"Answer","text":"Транскрибация Whisper выполняется на вашем устройстве, и приложение не отправляет аудио или расшифровки разработчику. Если вы включите необязательную настройку Private Cloud Compute для Apple Intelligence, текст расшифровки и ваш вопрос обрабатываются Apple. По умолчанию эта функция выключена."}},{"@type":"Question","name":"Какие форматы файлов можно импортировать и экспортировать?","acceptedAnswer":{"@type":"Answer","text":"Можно импортировать распространённые аудио- и видеофайлы, например M4A, WAV, MP3, MP4 и MOV, из приложения «Файлы» или «Фото». Расшифровки можно экспортировать в TXT, CSV, JSON или субтитры SRT."}},{"@type":"Question","name":"Насколько это точно?","acceptedAnswer":{"@type":"Answer","text":"Точность зависит от модели, языка, качества аудио, фонового шума и манеры речи. Модели побольше обычно точнее, но работают медленнее. Пожалуйста, сверяйте важные расшифровки с исходным аудио."}},{"@type":"Question","name":"Какие языки поддерживаются?","acceptedAnswer":{"@type":"Answer","text":"Можно выбрать автоопределение или один из 18 языков, включая английский, японский, китайский, корейский, испанский, французский, немецкий и другие. Интерфейс приложения доступен на 25 языках."}}]}</script><script src="../assets/transcript.js" defer></script>
+    <script src="../../preview.js" defer></script>
+  <link rel="stylesheet" href="/app-pages/_astro/offline-whisper-transcriber-ios.DiQ4WLlZ.css"></head>
+  <body class="wrap-anywhere" data-showcase="whisper">
+    <a class="skip rtl:start-[-999px] focus:left-3 rtl:focus:start-3" href="#main">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="wrap flex items-center gap-5 h-16">
+        <a class="brand min-w-0 hover:no-underline" href="./" aria-label="Whisper: транскрибация аудио — главная"> 
+          <img src="../assets/img/icon-180.png" alt="" width="32" height="32">
+          <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:leading-[1.2]"><b class="font-extrabold max-[1201px]:block">Whisper</b>
+            <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:block max-[1201px]:text-[12.5px] max-[1201px]:font-semibold max-[1201px]:text-muted">Транскрибация</span></span> </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Меню</button>
+        <nav class="nav" id="nav" aria-label="Основная навигация">
+          <a href="#features">Функции</a>
+          <a href="#all-features">Все функции</a>
+          <a href="#privacy">Приватность</a>
+          <a href="#faq">FAQ</a>
+          <a href="support.html">Поддержка</a>
+          <details class="lang-switch relative">
+            <summary class="hover:text-text hover:bg-panel-inset max-[1121px]:p-3 max-[1121px]:text-[15px] focus-visible:[outline:2px_solid_var(--accent)] focus-visible:[outline-offset:2px]">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3 12h18"></path>
+                <path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"></path>
+              </svg>
+              <span class="sr-only">Язык: Русский</span>
+              <span aria-hidden="true">RU</span>
+            </summary>
+            <ul class="absolute right-0 top-[calc(100%_+_8px)] z-60 m-0 p-1.5 list-none min-w-52.5 bg-panel border border-line-strong rounded-[var(--radius-sm)] shadow-[var(--shadow-lg)] max-[1121px]:static max-[1121px]:min-w-0 max-[1121px]:shadow-none max-[1121px]:border-0 max-[1121px]:bg-none max-[1121px]:bg-transparent max-[1121px]:pt-0 max-[1121px]:px-0 max-[1121px]:pb-1 max-[1121px]:grid max-[1121px]:grid-cols-2 min-[1121px]:max-h-[calc(100dvh_-_90px)] min-[1121px]:[overflow-y:auto] min-[1121px]:[overscroll-behavior:contain] min-[1121px]:rtl:left-0 min-[1121px]:rtl:right-auto">
+              <li>
+                  <a href="../" hreflang="en" lang="en">English</a>
+                </li><li>
+                  <a href="../ja/" hreflang="ja" lang="ja">日本語</a>
+                </li><li>
+                  <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                </li><li>
+                  <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+                </li><li>
+                  <a href="../ko/" hreflang="ko" lang="ko">한국어</a>
+                </li><li>
+                  <a href="../es/" hreflang="es" lang="es">Español</a>
+                </li><li>
+                  <a href="../fr/" hreflang="fr" lang="fr">Français</a>
+                </li><li>
+                  <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+                </li><li>
+                  <a href="../it/" hreflang="it" lang="it">Italiano</a>
+                </li><li>
+                  <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+                </li><li>
+                  <a href="../ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a>
+                </li><li>
+                  <a href="../bn/" hreflang="bn-BD" lang="bn-BD">বাংলা</a>
+                </li><li>
+                  <a href="../gu/" hreflang="gu-IN" lang="gu-IN">ગુજરાતી</a>
+                </li><li>
+                  <a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a>
+                </li><li>
+                  <a href="../kn/" hreflang="kn-IN" lang="kn-IN">ಕನ್ನಡ</a>
+                </li><li>
+                  <a href="../ml/" hreflang="ml-IN" lang="ml-IN">മലയാളം</a>
+                </li><li>
+                  <a href="../mr/" hreflang="mr-IN" lang="mr-IN">मराठी</a>
+                </li><li>
+                  <a href="../or/" hreflang="or-IN" lang="or-IN">ଓଡ଼ିଆ</a>
+                </li><li>
+                  <a href="../pa/" hreflang="pa-IN" lang="pa-IN">ਪੰਜਾਬੀ</a>
+                </li><li>
+                  <a href="../ta/" hreflang="ta-IN" lang="ta-IN">தமிழ்</a>
+                </li><li>
+                  <a href="../te/" hreflang="te-IN" lang="te-IN">తెలుగు</a>
+                </li><li>
+                  <a href="../ur/" hreflang="ur-PK" lang="ur-PK">اردو</a>
+                </li><li>
+                  <a href="../ne/" hreflang="ne" lang="ne">नेपाली</a>
+                </li><li>
+                  <a href="../mai/" hreflang="mai" lang="mai">मैथिली</a>
+                </li><li>
+                  <a href="../ks/" hreflang="ks" lang="ks">کٲشُر</a>
+                </li>
+            </ul>
+          </details>
+          <script>
+            (function () {
+              var d = document.querySelector('.lang-switch');
+              if (!d) return;
+              document.addEventListener('click', function (e) {
+                if (d.open && !d.contains(e.target)) d.open = false;
+              });
+              document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && d.open) {
+                  d.open = false;
+                  d.querySelector('summary').focus();
+                }
+              });
+            })();
+          </script>
+          <a class="btn small ml-1.5 py-2 px-3.5 text-[14px] text-on-accent bg-none bg-accent-fill hover:text-on-accent hover:bg-none hover:bg-accent-fill max-[1121px]:mt-2 max-[1121px]:mx-0 max-[1121px]:mb-0 max-[1121px]:text-center" href="https://apps.apple.com/app/id6771686580?ct=official-site-header-ru">Скачать</a>
+        </nav>
       </div>
-      <ul class="pills" aria-label="Ключевые преимущества">
-        <li>Все возможности бесплатно</li>
-        <li>Без рекламы</li>
-        <li>Без встроенных покупок</li>
-        <li>Без аккаунта</li>
-        <li>iPhone &amp; iPad</li>
-      </ul>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="phone"><img src="../assets/img/ru/screen-home.jpg" alt="" width="600" height="1304"></div>
-      <div class="phone"><img src="../assets/img/ru/screen-result.jpg" alt="" width="600" height="1304"></div>
-    </div>
-  </div>
-</section>
-
-
-<section id="free" style="padding-top:24px">
-  <div class="wrap">
-    <div class="free">
-      <div>
-        <div class="eyebrow">Стоимость</div>
-        <h2>Все возможности — <span class="neon">бесплатно</span>.</h2>
-        <p class="muted mb-0">Платных тарифов нет. Всё, что перечислено на этой странице, — запись, импорт файлов, все модели Whisper, экспорт, история, теги, чат с Apple Intelligence и «Быстрые команды» — доступно бесплатно. Создавать аккаунт не нужно, и приложение не показывает рекламу.</p>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap grid grid-cols-[1.05fr_0.95fr] gap-12 items-center max-[921px]:grid-cols-[1fr] max-[921px]:gap-7.5">
+          <div>
+            <div class="eyebrow">Распознавание речи на устройстве</div>
+            <h1 class="text-[length:clamp(34px,4.6vw,60px)] lang-ja:[word-break:auto-phrase] lang-ja:leading-[1.35]">Ваш голос —<span class="line2">теперь текст.</span></h1>
+            <p class="lead">Модель Whisper Base встроена в приложение — вы можете начать транскрибацию офлайн сразу после загрузки. Запишите встречу, лекцию или интервью — или импортируйте аудио- или видеофайл — и получите расшифровку на iPhone или iPad.</p>
+            <p>Получайте текст в реальном времени во время записи на совместимых устройствах с iOS 26 или новее. Если включён Apple Intelligence, запросите ИИ-резюме в чате расшифровки.</p>
+            <div class="flex flex-wrap gap-3 mt-7 mx-0 mb-5.5">
+              <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-hero-ru"><svg class="w-5 h-5 flex-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg> Загрузить в App Store</a>
+              <a class="btn ghost" href="#all-features">Все возможности</a>
+            </div>
+            <ul class="pills" aria-label="Ключевые преимущества">
+              <li>Все возможности бесплатно</li>
+              <li>Без рекламы</li>
+              <li>Без встроенных покупок</li>
+              <li>Без аккаунта</li>
+              <li>iPhone &amp; iPad</li>
+            </ul>
+          </div>
+          <div class="hero-visual max-[541px]:gap-3" aria-hidden="true">
+            <div class="phone max-[541px]:w-[52vw] max-[541px]:p-1.5 max-[541px]:rounded-[26px]">
+              <img class="max-[541px]:rounded-[21px]" src="../assets/img/ru/screen-home.jpg" alt="" width="600" height="1304">
+            </div>
+            <div class="phone max-[541px]:w-[52vw] max-[541px]:p-1.5 max-[541px]:rounded-[26px]">
+              <img class="max-[541px]:rounded-[21px]" src="../assets/img/ru/screen-result.jpg" alt="" width="600" height="1304">
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="free" style="padding-top:24px">
+        <div class="wrap">
+          <div class="free">
+            <div>
+              <div class="eyebrow">Стоимость</div>
+              <h2 class="mb-[.3em]">Все возможности — <span class="neon">бесплатно</span>.</h2>
+              <p class="muted mb-0">Платных тарифов нет. Всё, что перечислено на этой странице, — запись, импорт файлов, все модели Whisper, экспорт, история, теги, чат с Apple Intelligence и «Быстрые команды» — доступно бесплатно. Создавать аккаунт не нужно, и приложение не показывает рекламу.</p>
+            </div>
+            <ul class="list-none m-0 p-0 grid gap-2.5">
+              <li>Без подписки и без разовых покупок</li>
+              <li>Без встроенных покупок и заблокированных функций</li>
+              <li>Без рекламы и без стороннего отслеживания</li>
+              <li>Без регистрации и входа</li>
+              <li>
+                <span>Приложение не ограничивает длительность записи и количество файлов <span class="note">— но свободное место, память и заряд аккумулятора устройства по-прежнему имеют значение</span></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="how">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Как это работает</div>
+            <h2>От записи к расшифровке</h2>
+          </div>
+          <div class="card-grid steps [counter-reset:step] grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]">
+            <div class="card pt-14 before:[counter-increment:step] before:content-['0'_counter(step)] before:absolute before:top-4.5 before:left-6 before:[font-family:var(--mono)] before:text-[14px] before:text-accent before:tracking-[.1em] before:font-semibold">
+              <h3>Запишите или импортируйте</h3>
+              <p>Нажмите, чтобы начать запись с микрофона, или выберите аудио- или видеофайл в приложении «Файлы» или «Фото». Запись можно приостанавливать и продолжать.</p>
+            </div>
+            <div class="card pt-14 before:[counter-increment:step] before:content-['0'_counter(step)] before:absolute before:top-4.5 before:left-6 before:[font-family:var(--mono)] before:text-[14px] before:text-accent before:tracking-[.1em] before:font-semibold">
+              <h3>Читайте, редактируйте и экспортируйте</h3>
+              <p>Проверьте текст с метками времени, исправьте ошибки, а затем поделитесь им в формате TXT, CSV, JSON или субтитров SRT.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="features">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Возможности</div>
+            <h2>Что можно делать в приложении</h2>
+            <p class="lead">Подробнее об основных разделах приложения.</p>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src="../assets/img/ru/screen-home.jpg" alt="Вкладка расшифровки с большой кнопкой записи, пунктами «Выбрать файл» и «Выбрать видео из „Фото“»" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Запись</div>
+              <h3 style="font-size:28px">Записывайте или используйте свои файлы</h3>
+              <p class="muted">Начните запись одним нажатием или импортируйте готовый файл. Приложение конвертирует аудио и расшифровывает его на устройстве.</p>
+              <ul>
+                <li>Запись с микрофона с паузой и продолжением и переключение на внешний микрофон</li>
+                <li>Статус записи на экране блокировки и в Dynamic Island через Live Activity (на поддерживаемых iPhone)</li>
+                <li>Импорт аудио и видео (M4A, WAV, MP3, MP4, MOV и других) из приложения «Файлы»</li>
+                <li>Выбор видео прямо из медиатеки приложения «Фото»</li>
+                <li>Необязательный режим «Не выключать экран» для долгих записей</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row max-[821px]:grid-cols-[1fr] max-[821px]:gap-7">
+            <div class="feature-media order-2 max-[821px]:order-0">
+              <div class="phone sm">
+                <img src="../assets/img/ru/screen-result.jpg" alt="Расшифровка встречи по планированию продукта с кнопками «Чат», «Копировать» и «Поделиться»" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Распознавание</div>
+              <h3 style="font-size:28px">Whisper работает на вашем устройстве</h3>
+              <p class="muted">Приложение использует открытые модели Whisper от OpenAI через <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a> с ускорением на GPU Metal, где оно доступно. Выбирая другую модель, можно уравновесить скорость и точность.</p>
+              <ul>
+                <li>10 моделей Whisper — от Tiny (около 15 MB) до Large v3 Turbo и Medium (до 1.5 GB)</li>
+                <li>Автоопределение языка или выбор из 18 языков</li>
+                <li>Необязательный перевод результата на английский</li>
+                <li>Необязательная загрузка энкодера Core ML, которая может ускорить обработку на поддерживаемых устройствах</li>
+                <li>В iOS 26 и новее также доступна альтернатива — встроенный механизм распознавания речи Apple</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src="../assets/img/ru/screen-timeline.jpg" alt="Вид «Таймлайн» с абзацами расшифровки и метками времени" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Чтение и правка</div>
+              <h3 style="font-size:28px">Таймлайн или режим чтения</h3>
+              <p class="muted">Переключайтесь между чистым текстом и таймлайном с метками времени. Прослушивайте исходное аудио, чтобы проверить сказанное, и при необходимости исправляйте текст.</p>
+              <ul>
+                <li>Текстовый вид и таймлайн, метки времени по желанию</li>
+                <li>Воспроизведение аудио с регулировкой скорости и позиции</li>
+                <li>Редактирование расшифровки и её названия</li>
+                <li>Копирование отдельного абзаца или всего текста</li>
+                <li>Поиск по расшифровке</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row max-[821px]:grid-cols-[1fr] max-[821px]:gap-7">
+            <div class="feature-media order-2 max-[821px]:order-0">
+              <div class="phone sm">
+                <img src="../assets/img/ru/screen-history.jpg" alt="Список истории с полем поиска и тремя сохранёнными расшифровками" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Организация</div>
+              <h3 style="font-size:28px">История с поиском</h3>
+              <p class="muted">Каждая расшифровка сохраняется на вашем устройстве, чтобы вы могли вернуться к ней позже.</p>
+              <ul>
+                <li>Поиск по названию, тексту или тегу</li>
+                <li>Избранное и сортировка</li>
+                <li>Теги, которые можно добавлять, переименовывать, объединять и удалять для всех расшифровок</li>
+                <li>Фильтрация истории по тегу</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src="../assets/img/ru/screen-export.jpg" alt="Меню экспорта с форматами «Текст», JSON, CSV и «Субтитры» и переключателем «Добавить метки времени»" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Экспорт</div>
+              <h3 style="font-size:28px">Текст, данные или субтитры</h3>
+              <p class="muted">Поделитесь расшифровкой в формате, который подходит для следующего шага: заметки, таблица, сценарий или видеоредактор.</p>
+              <ul>
+                <li>TXT для заметок и документов</li>
+                <li>CSV для таблиц</li>
+                <li>JSON с сегментами для ваших собственных инструментов</li>
+                <li>Субтитры SRT для монтажа видео</li>
+                <li>Отправка исходной записи как аудиофайла</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-grid grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]" style="margin-top:28px">
+            <div class="card">
+              <div class="w-11 h-11 rounded-[12px] grid place-items-center mb-3.5 text-accent bg-accent-wash">
+                <svg class="w-5.5 h-5.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                  <path d="M8 9h8M8 13h5"></path>
+                </svg>
+              </div>
+              <h3>Задавайте вопросы о расшифровке <span class="tag">iOS 26+</span></h3>
+              <p>На устройствах с поддержкой Apple Intelligence можно общаться с расшифровкой — просить краткое изложение, ключевые решения или задачи — и создавать название. Чаты сохраняются для каждой расшифровки отдельно. Длинные расшифровки читаются по частям. Необязательный режим Private Cloud Compute (iOS 27 и новее) по умолчанию выключен.</p>
+            </div>
+            <div class="card">
+              <div class="w-11 h-11 rounded-[12px] grid place-items-center mb-3.5 text-accent bg-accent-wash">
+                <svg class="w-5.5 h-5.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <h3>«Быстрые команды» и Siri</h3>
+              <p>Используйте быстрые команды приложения, чтобы начинать и останавливать запись, расшифровывать медиафайл, находить расшифровки, получать текст расшифровки, добавлять теги и избранное. Это удобно для автоматизаций. Некоторые действия требуют более новой версии iOS.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="all-features">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Список возможностей</div>
+            <h2>Все возможности — бесплатно</h2>
+            <p class="lead">Полный список того, что приложение предлагает сейчас. Ничего из этого не требует покупки.</p>
+          </div>
+          <div class="feature-list max-[821px]:grid-cols-[1fr]">
+            <div class="feature-group">
+              <h3>Запись</h3>
+              <ul>
+                <li>
+                  <span>Запись с микрофона</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Пауза и продолжение записи<small>Запись также учитывает прерывания, например входящие звонки</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Переключение микрофона</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Live Activity во время записи<small>Экран блокировки и Dynamic Island</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Импорт аудиофайлов<small>M4A, WAV, MP3 и другие распространённые форматы</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Импорт видеофайлов<small>MP4, MOV и другие распространённые форматы</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Импорт видео из приложения «Фото»</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Расшифровка в реальном времени<small>Текст появляется по мере речи · iOS 26+</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Распознавание речи</h3>
+              <ul>
+                <li>
+                  <span>Whisper на устройстве (whisper.cpp)</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Все 10 моделей Whisper<small>Tiny, Base, Small, Medium, Large v3 Turbo и компактные варианты</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Встроенный механизм распознавания речи Apple<small>iOS 26+, языки управляются iOS</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Автоопределение или выбор из 18 языков</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Перевод на английский</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Ускорение на GPU Metal<small>Если устройство это поддерживает</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Энкодер Core ML (необязательная загрузка)</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Точность и производительность</h3>
+              <ul>
+                <li>
+                  <span>Пропуск тихих участков<small>Определение голосовой активности (VAD)</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Очистка аудио<small>Шумоподавление и нормализация громкости</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Подсказки словаря<small>Имена и термины, которые модель должна учитывать</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Flash Attention<small>Может снизить расход памяти и ускорить обработку</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Добавление меток времени</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Чтение и редактирование</h3>
+              <ul>
+                <li>
+                  <span>Текстовый вид и таймлайн</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Воспроизведение аудио с регулировкой скорости</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Редактирование текста и названия расшифровки</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Копирование абзаца или всего текста</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Поиск по расшифровке</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>История и организация</h3>
+              <ul>
+                <li>
+                  <span>Сохранённая история расшифровок</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Поиск по названию, тексту или тегу</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Избранное и сортировка</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Теги: добавление, переименование, объединение, удаление</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Фильтрация по тегу</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Экспорт и отправка</h3>
+              <ul>
+                <li>
+                  <span>Текст (.txt)</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>CSV (.csv)</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>JSON (.json)</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Субтитры (.srt)</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Отправка исходного аудио</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Отправка текста через меню «Поделиться»</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Apple Intelligence</h3>
+              <ul>
+                <li>
+                  <span>Чат о расшифровке<small>iOS 26+ на поддерживаемых устройствах</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Сохранённая история чатов для каждой расшифровки</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Создание названия</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Режим Private Cloud Compute<small>Необязательно · iOS 27+ · по умолчанию выключен</small></span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Автоматизация и приложение</h3>
+              <ul>
+                <li>
+                  <span>Действия «Быстрых команд» и Siri</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Интерфейс для iPhone и iPad</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Светлое, тёмное или системное оформление</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Интерфейс на 25 языках</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+                <li>
+                  <span>Управление моделями и хранилищем</span>
+                  <span class="free-chip">БЕСПЛАТНО</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <p class="note" style="margin-top:18px">
+            Функции с указанием версии iOS требуют этой версии или новее. Функции Apple Intelligence также зависят от поддержки устройства, региона и языковых настроек.
+          </p>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="privacy">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Приватность</div>
+            <h2>Аудио остаётся на вашем устройстве</h2>
+            <p class="lead">Транскрибация Whisper выполняется локально. В приложении нет рекламы, аналитических SDK и стороннего отслеживания, и оно не отправляет ваше аудио или расшифровки разработчику.</p>
+          </div>
+          <div class="card-grid grid-cols-[repeat(3,1fr)] max-[621px]:grid-cols-[1fr] max-[921px]:grid-cols-[repeat(2,1fr)]">
+            <div class="card">
+              <h3>Остаётся на устройстве</h3>
+              <p>Записи, импортированные медиафайлы, расшифровки, теги, чаты и настройки хранятся в приложении на вашем устройстве. Их можно удалить в приложении в любое время.</p>
+            </div>
+            <div class="card">
+              <h3>Когда приложение подключается к сети</h3>
+              <p>Чтобы загрузить файлы моделей Whisper, VAD и Core ML с Hugging Face; чтобы проверить в App Store наличие новой версии; а также когда iOS загружает модели речи для механизма Apple.</p>
+            </div>
+            <div class="card">
+              <h3>Ваш выбор</h3>
+              <p>Private Cloud Compute для Apple Intelligence по умолчанию выключен. Если вы его включите, текст расшифровки и ваш вопрос обрабатываются в Private Cloud Compute от Apple. Если вы поделитесь экспортированным файлом, он отправится туда, куда вы укажете.</p>
+            </div>
+          </div>
+          <p style="margin-top:22px">
+            <a href="privacy-policy.html">Читать полную политику конфиденциальности →</a>
+          </p>
+        </div>
+      </section>
+      <section id="requirements">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Требования</div>
+            <h2>Перед началом работы</h2>
+          </div>
+          <div class="card-grid grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]">
+            <div class="card">
+              <h3>Устройство и система</h3>
+              <p>iPhone или iPad с iOS / iPadOS 17.0 или новее. «Расшифровка в реальном времени», механизм распознавания речи Apple и Apple Intelligence на устройстве требуют iOS 26 или новее; Private Cloud Compute — iOS 27 или новее.</p>
+            </div>
+            <div class="card">
+              <h3>Хранилище и сеть</h3>
+              <p>Модель Whisper Base встроена, поэтому дополнительная загрузка для старта не требуется. Интернет и свободное место нужны только при загрузке других моделей (от ~15 МБ до 1,5 ГБ в зависимости от модели). Для записи нужен доступ к микрофону.</p>
+            </div>
+          </div>
+          <div class="callout" style="margin-top:22px"><strong>Обратите внимание:</strong> в расшифровках с ИИ могут встречаться ошибки, пропущенные слова и неверно распознанные имена. Сверяйте важные материалы с исходным аудио, соблюдайте местные законы и получайте согласие, прежде чем записывать других людей. Подробности — в разделе <a href="disclaimer.html">«Отказ от ответственности»</a>.</div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="faq">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Вопросы и ответы</div>
+            <h2>Частые вопросы</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Приложение действительно бесплатное?</summary>
+              <div>
+                <p>Да. Сейчас все функции доступны бесплатно. В приложении нет рекламы, встроенных покупок, подписок и регистрации аккаунта.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Приложение работает офлайн?</summary>
+              <div>
+                <p>Да. Модель Whisper Base встроена в приложение, поэтому вы можете записывать и транскрибировать офлайн сразу после загрузки, без начальной загрузки моделей. Для других моделей, проверки обновлений и необязательного режима Private Cloud Compute требуется подключение.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Моё аудио отправляется на сервер?</summary>
+              <div>
+                <p>Транскрибация Whisper выполняется локально, и приложение не отправляет аудио или расшифровки разработчику. Единственное исключение, которое зависит от вас, — необязательный режим Private Cloud Compute для чата с Apple Intelligence: он отправляет текст расшифровки и ваш вопрос в Private Cloud Compute от Apple. По умолчанию он выключен.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Какие файлы можно импортировать и экспортировать?</summary>
+              <div>
+                <p>Можно импортировать распространённые аудио- и видеоформаты, например M4A, WAV, MP3, MP4 и MOV, из приложения «Файлы», а также видео из «Фото». Расшифровки можно экспортировать в TXT, CSV, JSON или SRT, а записи — отправлять как аудиофайлы.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Какие языки поддерживаются?</summary>
+              <div>
+                <p>Для транскрибации можно использовать автоопределение или выбрать английский, японский, китайский, корейский, испанский, французский, немецкий, итальянский, португальский, русский, арабский, хинди, нидерландский, польский, турецкий, вьетнамский, тайский или индонезийский. Результаты могут различаться в зависимости от языка. Интерфейс приложения доступен на 25 языках.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Можно ли сделать субтитры для видео?</summary>
+              <div>
+                <p>Да. Импортируйте видео, расшифруйте его, а затем экспортируйте в SRT. Большинство видеоредакторов поддерживают импорт файлов SRT. Тайминг субтитров соответствует распознанным сегментам, поэтому его, возможно, стоит подкорректировать в редакторе.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Какой длины может быть запись?</summary>
+              <div>
+                <p>Приложение не устанавливает фиксированного ограничения. На практике длительность очень длинной записи ограничена свободным местом, памятью и зарядом вашего устройства, а большие модели работают дольше. Если длинный файл не обрабатывается, может помочь модель поменьше или Flash Attention.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Это официальное приложение OpenAI?</summary>
+              <div>
+                <p>Нет. Это независимое приложение, которое запускает открыто опубликованные модели Whisper от OpenAI через проект whisper.cpp с открытым исходным кодом. Оно не связано с OpenAI и не одобрено ею.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div class="eyebrow">Бесплатно в App Store</div>
+            <h2>Попробуйте на своей следующей записи</h2>
+            <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-footer-ru"><svg class="w-5 h-5 flex-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg> Загрузить в App Store</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap grid grid-cols-[1.4fr_1fr_1fr] gap-7 max-[721px]:grid-cols-[1fr]">
+        <div>
+          <a class="brand hover:no-underline" href="./"><img src="../assets/img/icon-180.png" alt="" width="32" height="32">
+            <span><b class="font-extrabold">Whisper</b>
+              <span>Транскрибация</span></span></a>
+          <p style="margin-top:14px">Независимое приложение от porarrirr. Не связано с OpenAI и не одобрено ею. Для распознавания речи используются <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a> и модели Whisper.</p>
+          <p>© 2026 porarrirr</p>
+        </div>
+        <div>
+          <h4 class="[font-family:var(--mono)] text-[12px] tracking-[.12em] uppercase text-muted mb-2.5">
+            Приложение
+          </h4>
+          <ul class="list-none p-0 m-0 grid gap-1.5">
+            <li>
+              <a href="https://apps.apple.com/app/id6771686580?ct=official-site-footer-link-ru">App Store</a>
+            </li>
+            <li>
+              <a href="#all-features">Все функции</a>
+            </li>
+            <li>
+              <a href="#faq">FAQ</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="[font-family:var(--mono)] text-[12px] tracking-[.12em] uppercase text-muted mb-2.5">
+            Помощь и документы
+          </h4>
+          <ul class="list-none p-0 m-0 grid gap-1.5">
+            <li>
+              <a href="support.html">Поддержка</a>
+            </li>
+            <li>
+              <a href="privacy-policy.html">Политика конфиденциальности</a>
+            </li>
+            <li>
+              <a href="disclaimer.html">Отказ от ответственности</a>
+            </li>
+          </ul>
+        </div>
       </div>
-      <ul>
-        <li>Без подписки и без разовых покупок</li>
-        <li>Без встроенных покупок и заблокированных функций</li>
-        <li>Без рекламы и без стороннего отслеживания</li>
-        <li>Без регистрации и входа</li>
-        <li><span>Приложение не ограничивает длительность записи и количество файлов <span class="note">— но свободное место, память и заряд аккумулятора устройства по-прежнему имеют значение</span></span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-
-<section id="how">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Как это работает</div>
-      <h2>От записи к расшифровке</h2>
-    </div>
-    <div class="grid c2 steps">
-      <div class="card">
-        <h3>Запишите или импортируйте</h3>
-        <p>Нажмите, чтобы начать запись с микрофона, или выберите аудио- или видеофайл в приложении «Файлы» или «Фото». Запись можно приостанавливать и продолжать.</p>
-      </div>
-      <div class="card">
-        <h3>Читайте, редактируйте и экспортируйте</h3>
-        <p>Проверьте текст с метками времени, исправьте ошибки, а затем поделитесь им в формате TXT, CSV, JSON или субтитров SRT.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Возможности</div>
-      <h2>Что можно делать в приложении</h2>
-      <p class="lead">Подробнее об основных разделах приложения.</p>
-    </div>
-
-    <div class="feature-row">
-      <div class="feature-media"><div class="phone sm"><img src="../assets/img/ru/screen-home.jpg" alt="Вкладка расшифровки с большой кнопкой записи, пунктами «Выбрать файл» и «Выбрать видео из „Фото“»" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Запись</div>
-        <h3 style="font-size:28px">Записывайте или используйте свои файлы</h3>
-        <p class="muted">Начните запись одним нажатием или импортируйте готовый файл. Приложение конвертирует аудио и расшифровывает его на устройстве.</p>
-        <ul>
-          <li>Запись с микрофона с паузой и продолжением и переключение на внешний микрофон</li>
-          <li>Статус записи на экране блокировки и в Dynamic Island через Live Activity (на поддерживаемых iPhone)</li>
-          <li>Импорт аудио и видео (M4A, WAV, MP3, MP4, MOV и других) из приложения «Файлы»</li>
-          <li>Выбор видео прямо из медиатеки приложения «Фото»</li>
-          <li>Необязательный режим «Не выключать экран» для долгих записей</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row rev">
-      <div class="feature-media"><div class="phone sm"><img src="../assets/img/ru/screen-result.jpg" alt="Расшифровка встречи по планированию продукта с кнопками «Чат», «Копировать» и «Поделиться»" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Распознавание</div>
-        <h3 style="font-size:28px">Whisper работает на вашем устройстве</h3>
-        <p class="muted">Приложение использует открытые модели Whisper от OpenAI через <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a> с ускорением на GPU Metal, где оно доступно. Выбирая другую модель, можно уравновесить скорость и точность.</p>
-        <ul>
-          <li>10 моделей Whisper — от Tiny (около 15&nbsp;MB) до Large v3 Turbo и Medium (до 1.5&nbsp;GB)</li>
-          <li>Автоопределение языка или выбор из 18 языков</li>
-          <li>Необязательный перевод результата на английский</li>
-          <li>Необязательная загрузка энкодера Core ML, которая может ускорить обработку на поддерживаемых устройствах</li>
-          <li>В iOS 26 и новее также доступна альтернатива — встроенный механизм распознавания речи Apple</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row">
-      <div class="feature-media"><div class="phone sm"><img src="../assets/img/ru/screen-timeline.jpg" alt="Вид «Таймлайн» с абзацами расшифровки и метками времени" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Чтение и правка</div>
-        <h3 style="font-size:28px">Таймлайн или режим чтения</h3>
-        <p class="muted">Переключайтесь между чистым текстом и таймлайном с метками времени. Прослушивайте исходное аудио, чтобы проверить сказанное, и при необходимости исправляйте текст.</p>
-        <ul>
-          <li>Текстовый вид и таймлайн, метки времени по желанию</li>
-          <li>Воспроизведение аудио с регулировкой скорости и позиции</li>
-          <li>Редактирование расшифровки и её названия</li>
-          <li>Копирование отдельного абзаца или всего текста</li>
-          <li>Поиск по расшифровке</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row rev">
-      <div class="feature-media"><div class="phone sm"><img src="../assets/img/ru/screen-history.jpg" alt="Список истории с полем поиска и тремя сохранёнными расшифровками" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Организация</div>
-        <h3 style="font-size:28px">История с поиском</h3>
-        <p class="muted">Каждая расшифровка сохраняется на вашем устройстве, чтобы вы могли вернуться к ней позже.</p>
-        <ul>
-          <li>Поиск по названию, тексту или тегу</li>
-          <li>Избранное и сортировка</li>
-          <li>Теги, которые можно добавлять, переименовывать, объединять и удалять для всех расшифровок</li>
-          <li>Фильтрация истории по тегу</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row">
-      <div class="feature-media"><div class="phone sm"><img src="../assets/img/ru/screen-export.jpg" alt="Меню экспорта с форматами «Текст», JSON, CSV и «Субтитры» и переключателем «Добавить метки времени»" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Экспорт</div>
-        <h3 style="font-size:28px">Текст, данные или субтитры</h3>
-        <p class="muted">Поделитесь расшифровкой в формате, который подходит для следующего шага: заметки, таблица, сценарий или видеоредактор.</p>
-        <ul>
-          <li>TXT для заметок и документов</li>
-          <li>CSV для таблиц</li>
-          <li>JSON с сегментами для ваших собственных инструментов</li>
-          <li>Субтитры SRT для монтажа видео</li>
-          <li>Отправка исходной записи как аудиофайла</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="grid c2" style="margin-top:28px">
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
-        <h3>Задавайте вопросы о расшифровке <span class="tag">iOS 26+</span></h3>
-        <p>На устройствах с поддержкой Apple Intelligence можно общаться с расшифровкой — просить краткое изложение, ключевые решения или задачи — и создавать название. Чаты сохраняются для каждой расшифровки отдельно. Длинные расшифровки читаются по частям. Необязательный режим Private Cloud Compute (iOS 27 и новее) по умолчанию выключен.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-        <h3>«Быстрые команды» и Siri</h3>
-        <p>Используйте быстрые команды приложения, чтобы начинать и останавливать запись, расшифровывать медиафайл, находить расшифровки, получать текст расшифровки, добавлять теги и избранное. Это удобно для автоматизаций. Некоторые действия требуют более новой версии iOS.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section id="all-features">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Список возможностей</div>
-      <h2>Все возможности — бесплатно</h2>
-      <p class="lead">Полный список того, что приложение предлагает сейчас. Ничего из этого не требует покупки.</p>
-    </div>
-    <div class="feature-list">
-      <div class="feature-group">
-        <h3>Запись</h3>
-        <ul>
-          <li><span>Запись с микрофона</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Пауза и продолжение записи<small>Запись также учитывает прерывания, например входящие звонки</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Переключение микрофона</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Live Activity во время записи<small>Экран блокировки и Dynamic Island</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Импорт аудиофайлов<small>M4A, WAV, MP3 и другие распространённые форматы</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Импорт видеофайлов<small>MP4, MOV и другие распространённые форматы</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Импорт видео из приложения «Фото»</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Расшифровка в реальном времени<small>Текст появляется по мере речи · iOS 26+</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Распознавание речи</h3>
-        <ul>
-          <li><span>Whisper на устройстве (whisper.cpp)</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Все 10 моделей Whisper<small>Tiny, Base, Small, Medium, Large v3 Turbo и компактные варианты</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Встроенный механизм распознавания речи Apple<small>iOS 26+, языки управляются iOS</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Автоопределение или выбор из 18 языков</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Перевод на английский</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Ускорение на GPU Metal<small>Если устройство это поддерживает</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Энкодер Core ML (необязательная загрузка)</span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Точность и производительность</h3>
-        <ul>
-          <li><span>Пропуск тихих участков<small>Определение голосовой активности (VAD)</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Очистка аудио<small>Шумоподавление и нормализация громкости</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Подсказки словаря<small>Имена и термины, которые модель должна учитывать</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Flash Attention<small>Может снизить расход памяти и ускорить обработку</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Добавление меток времени</span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Чтение и редактирование</h3>
-        <ul>
-          <li><span>Текстовый вид и таймлайн</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Воспроизведение аудио с регулировкой скорости</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Редактирование текста и названия расшифровки</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Копирование абзаца или всего текста</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Поиск по расшифровке</span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>История и организация</h3>
-        <ul>
-          <li><span>Сохранённая история расшифровок</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Поиск по названию, тексту или тегу</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Избранное и сортировка</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Теги: добавление, переименование, объединение, удаление</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Фильтрация по тегу</span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Экспорт и отправка</h3>
-        <ul>
-          <li><span>Текст (.txt)</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>CSV (.csv)</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>JSON (.json)</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Субтитры (.srt)</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Отправка исходного аудио</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Отправка текста через меню «Поделиться»</span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Apple Intelligence</h3>
-        <ul>
-          <li><span>Чат о расшифровке<small>iOS 26+ на поддерживаемых устройствах</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Сохранённая история чатов для каждой расшифровки</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Создание названия</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Режим Private Cloud Compute<small>Необязательно · iOS 27+ · по умолчанию выключен</small></span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Автоматизация и приложение</h3>
-        <ul>
-          <li><span>Действия «Быстрых команд» и Siri</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Интерфейс для iPhone и iPad</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Светлое, тёмное или системное оформление</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Интерфейс на 25 языках</span><span class="free-chip">БЕСПЛАТНО</span></li>
-          <li><span>Управление моделями и хранилищем</span><span class="free-chip">БЕСПЛАТНО</span></li>
-        </ul>
-      </div>
-    </div>
-    <p class="note" style="margin-top:18px">Функции с указанием версии iOS требуют этой версии или новее. Функции Apple Intelligence также зависят от поддержки устройства, региона и языковых настроек.</p>
-  </div>
-</section>
-
-
-<section id="privacy">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Приватность</div>
-      <h2>Аудио остаётся на вашем устройстве</h2>
-      <p class="lead">Транскрибация Whisper выполняется локально. В приложении нет рекламы, аналитических SDK и стороннего отслеживания, и оно не отправляет ваше аудио или расшифровки разработчику.</p>
-    </div>
-    <div class="grid c3">
-      <div class="card">
-        <h3>Остаётся на устройстве</h3>
-        <p>Записи, импортированные медиафайлы, расшифровки, теги, чаты и настройки хранятся в приложении на вашем устройстве. Их можно удалить в приложении в любое время.</p>
-      </div>
-      <div class="card">
-        <h3>Когда приложение подключается к сети</h3>
-        <p>Чтобы загрузить файлы моделей Whisper, VAD и Core ML с Hugging Face; чтобы проверить в App Store наличие новой версии; а также когда iOS загружает модели речи для механизма Apple.</p>
-      </div>
-      <div class="card">
-        <h3>Ваш выбор</h3>
-        <p>Private Cloud Compute для Apple Intelligence по умолчанию выключен. Если вы его включите, текст расшифровки и ваш вопрос обрабатываются в Private Cloud Compute от Apple. Если вы поделитесь экспортированным файлом, он отправится туда, куда вы укажете.</p>
-      </div>
-    </div>
-    <p style="margin-top:22px"><a href="privacy-policy.html">Читать полную политику конфиденциальности →</a></p>
-  </div>
-</section>
-
-
-<section id="requirements">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Требования</div>
-      <h2>Перед началом работы</h2>
-    </div>
-    <div class="grid c2">
-      <div class="card">
-        <h3>Устройство и система</h3>
-        <p>iPhone или iPad с iOS / iPadOS 17.0 или новее. «Расшифровка в реальном времени», механизм распознавания речи Apple и Apple Intelligence на устройстве требуют iOS 26 или новее; Private Cloud Compute — iOS 27 или новее.</p>
-      </div>
-      <div class="card">
-        <h3>Хранилище и сеть</h3>
-        <p>Модель Whisper Base встроена, поэтому дополнительная загрузка для старта не требуется. Интернет и свободное место нужны только при загрузке других моделей (от ~15&nbsp;МБ до 1,5&nbsp;ГБ в зависимости от модели). Для записи нужен доступ к микрофону.</p>
-      </div>
-    </div>
-    <div class="callout" style="margin-top:22px">
-      <strong>Обратите внимание:</strong> в расшифровках с ИИ могут встречаться ошибки, пропущенные слова и неверно распознанные имена. Сверяйте важные материалы с исходным аудио, соблюдайте местные законы и получайте согласие, прежде чем записывать других людей. Подробности — в разделе <a href="disclaimer.html">«Отказ от ответственности»</a>.
-    </div>
-  </div>
-</section>
-
-
-<section id="faq">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Вопросы и ответы</div>
-      <h2>Частые вопросы</h2>
-    </div>
-    <div class="faq">
-      <details>
-        <summary>Приложение действительно бесплатное?</summary>
-        <div><p>Да. Сейчас все функции доступны бесплатно. В приложении нет рекламы, встроенных покупок, подписок и регистрации аккаунта.</p></div>
-      </details>
-      <details>
-        <summary>Приложение работает офлайн?</summary>
-        <div><p>Да. Модель Whisper Base встроена в приложение, поэтому вы можете записывать и транскрибировать офлайн сразу после загрузки, без начальной загрузки моделей. Для других моделей, проверки обновлений и необязательного режима Private Cloud Compute требуется подключение.</p></div>
-      </details>
-      <details>
-        <summary>Моё аудио отправляется на сервер?</summary>
-        <div><p>Транскрибация Whisper выполняется локально, и приложение не отправляет аудио или расшифровки разработчику. Единственное исключение, которое зависит от вас, — необязательный режим Private Cloud Compute для чата с Apple Intelligence: он отправляет текст расшифровки и ваш вопрос в Private Cloud Compute от Apple. По умолчанию он выключен.</p></div>
-      </details>
-      <details>
-        <summary>Какие файлы можно импортировать и экспортировать?</summary>
-        <div><p>Можно импортировать распространённые аудио- и видеоформаты, например M4A, WAV, MP3, MP4 и MOV, из приложения «Файлы», а также видео из «Фото». Расшифровки можно экспортировать в TXT, CSV, JSON или SRT, а записи — отправлять как аудиофайлы.</p></div>
-      </details>
-      <details>
-        <summary>Какие языки поддерживаются?</summary>
-        <div><p>Для транскрибации можно использовать автоопределение или выбрать английский, японский, китайский, корейский, испанский, французский, немецкий, итальянский, португальский, русский, арабский, хинди, нидерландский, польский, турецкий, вьетнамский, тайский или индонезийский. Результаты могут различаться в зависимости от языка. Интерфейс приложения доступен на 25 языках.</p></div>
-      </details>
-      <details>
-        <summary>Можно ли сделать субтитры для видео?</summary>
-        <div><p>Да. Импортируйте видео, расшифруйте его, а затем экспортируйте в SRT. Большинство видеоредакторов поддерживают импорт файлов SRT. Тайминг субтитров соответствует распознанным сегментам, поэтому его, возможно, стоит подкорректировать в редакторе.</p></div>
-      </details>
-      <details>
-        <summary>Какой длины может быть запись?</summary>
-        <div><p>Приложение не устанавливает фиксированного ограничения. На практике длительность очень длинной записи ограничена свободным местом, памятью и зарядом вашего устройства, а большие модели работают дольше. Если длинный файл не обрабатывается, может помочь модель поменьше или Flash Attention.</p></div>
-      </details>
-      <details>
-        <summary>Это официальное приложение OpenAI?</summary>
-        <div><p>Нет. Это независимое приложение, которое запускает открыто опубликованные модели Whisper от OpenAI через проект whisper.cpp с открытым исходным кодом. Оно не связано с OpenAI и не одобрено ею.</p></div>
-      </details>
-    </div>
-  </div>
-</section>
-
-
-<section>
-  <div class="wrap">
-    <div class="cta-band">
-      <div class="eyebrow">Бесплатно в App Store</div>
-      <h2>Попробуйте на своей следующей записи</h2>
-      <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-footer-ru">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-        Загрузить в App Store
-      </a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <a class="brand" href="./"><img src="../assets/img/icon-180.png" alt="" width="32" height="32"><span><b>Whisper</b> <span class="brand-sub">Транскрибация</span></span></a>
-      <p style="margin-top:14px">Независимое приложение от porarrirr. Не связано с OpenAI и не одобрено ею. Для распознавания речи используются <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a> и модели Whisper.</p>
-      <p>© 2026 porarrirr</p>
-    </div>
-    <div>
-      <h4>Приложение</h4>
-      <ul>
-        <li><a href="https://apps.apple.com/app/id6771686580?ct=official-site-footer-link-ru">App Store</a></li>
-        <li><a href="#all-features">Все функции</a></li>
-        <li><a href="#faq">FAQ</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Помощь и документы</h4>
-      <ul>
-        <li><a href="support.html">Поддержка</a></li>
-        <li><a href="privacy-policy.html">Политика конфиденциальности</a></li>
-        <li><a href="disclaimer.html">Отказ от ответственности</a></li>
-      </ul>
-    </div>
-  </div>
-</footer>
-
-<script>
-(function () {
-  var b = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
-  if (!b || !n) return;
-  b.addEventListener('click', function () {
-    var open = n.classList.toggle('open');
-    b.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  n.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') { n.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }
-  });
-})();
-</script>
-</body>
+    </footer>
+    <script>
+      (function () {
+        var b = document.querySelector('.nav-toggle'),
+          n = document.getElementById('nav');
+        if (!b || !n) return;
+        b.addEventListener('click', function () {
+          var open = n.classList.toggle('open');
+          b.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        n.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            n.classList.remove('open');
+            b.setAttribute('aria-expanded', 'false');
+          }
+        });
+      })();
+    </script>
+  </body>
 </html>

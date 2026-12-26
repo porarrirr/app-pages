@@ -1,0 +1,19 @@
+---
+const { root, t } = Astro.props;
+---
+
+<footer class="border-t-[0.5px] border-t-separator">
+  <div class="max-w-[1040px] my-0 mx-auto pt-8 px-5 pb-12 grid gap-2.5 text-secondary text-[14px]">
+    <div class="flex items-center gap-2 text-label font-bold text-[15px]">
+      <img class="rounded-[22.5%] flex-none" src={`${root}assets/icon.png`} alt="" width="24" height="24" />
+      <span>{t.siteHeaderSpan}</span>
+    </div>
+    <nav class="flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
+      <a href={t.siteNavA}>{t.siteNavA2}</a>
+      <a href={t.siteNavA3}>{t.heroButton2}</a>
+      <a href={t.footerNavA}>{t.footerNavA2}</a>
+    </nav>
+    <p>{t.heroRequirements}</p>
+    <p>© 2026 porarrirr</p>
+  </div>
+</footer>

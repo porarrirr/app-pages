@@ -1,0 +1,148 @@
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities) source(none);
+@source '../pages/voicewake';
+@source '../components/voicewake';
+
+@custom-variant lang-ja (&:lang(ja));
+
+@theme inline {
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-ink: var(--ink);
+  --color-card: var(--card);
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --paper: #f6f6f5;
+    --ink: #272727;
+    --muted: #636363;
+    --line: #dededb;
+    --card: #fff;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font:
+      16px/1.85 -apple-system,
+      BlinkMacSystemFont,
+      'Hiragino Kaku Gothic ProN',
+      'Noto Sans JP',
+      sans-serif;
+  }
+  a {
+    color: inherit;
+    text-underline-offset: 0.25em;
+  }
+  h2 {
+    font-size: 21px;
+    margin: 0 0 12px;
+  }
+  section {
+    margin: 36px 0;
+  }
+  p {
+    margin: 10px 0 0;
+  }
+  .spec dt,
+  .spec dd {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .spec dd {
+    margin: 0;
+  }
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 16px 0;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 5px;
+  }
+  .listen h2 {
+    font-size: 20px;
+    margin: 0;
+  }
+  .listen p,
+  .listen small {
+    display: block;
+    color: #cedee9;
+    font-size: 14px;
+  }
+  .listen [role='group'] {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 22px 0 14px;
+  }
+  .listen button {
+    padding: 13px 4px;
+    background: #213e52;
+    color: white;
+    border: 1px solid #4e6c80;
+    border-radius: 8px;
+    font: 600 14px/1.5 system-ui;
+    cursor: pointer;
+  }
+  .listen button[aria-pressed='true'] {
+    background: #9ce7d7;
+    color: #10293a;
+  }
+  .listen audio {
+    width: 100%;
+    margin: 4px 0 12px;
+  }
+  @media (max-width: 560px) {
+    .listen [role='group'] {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  [data-showcase='voice'] {
+    --paper: #f3f8f6;
+    --ink: #102932;
+    --line: #cfdedb;
+  }
+  [data-showcase='voice'] .brand::before {
+    content: '';
+    width: 38px;
+    height: 38px;
+    background: url('/app-pages/catalog/icons/voicewake.webp') center / cover;
+    border-radius: 24%;
+  }
+  .waveform {
+    height: clamp(70px, 8vw, 115px);
+    margin-block: 24px;
+    background: linear-gradient(to right, white var(--played, 0%), #5cebc8 0%, #9ad9f8);
+    mask: var(--track, url('/app-pages/voicewake/mix.webp')) center / 100% 100%;
+  }
+  [data-showcase='voice'] .spec dt {
+    font-weight: 650;
+  }
+
+  /* Landing pages share text and focus rules while retaining each app's theme. */
+  [data-showcase] :is(h1, h2, h3) {
+    text-wrap: balance;
+  }
+  [data-showcase] :is(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+  [data-showcase] main section {
+    scroll-margin-top: 88px;
+  }
+  html:has(.screen-view[open]) {
+    overflow: hidden;
+  }
+}

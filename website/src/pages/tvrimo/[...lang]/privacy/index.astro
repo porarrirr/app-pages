@@ -1,0 +1,117 @@
+---
+import { localizedPaths } from '../../../../lib/i18n';
+import Footer from '../../../../components/tvrimo/Footer.astro';
+import '../../../../styles/tvrimo.css';
+
+export const getStaticPaths = () => localizedPaths('tvrimo', 'privacy/index');
+
+const { lang, root, url, t } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title2}</title>
+    <meta name="description" content={t.description2} />
+    <link rel="canonical" href={`${url}privacy/`} />
+    <link rel="alternate" hreflang="ja" href="https://porarrirr.github.io/app-pages/tvrimo/privacy/" />
+    <link rel="alternate" hreflang="en" href="https://porarrirr.github.io/app-pages/tvrimo/en/privacy/" />
+    <link rel="alternate" hreflang="x-default" href="https://porarrirr.github.io/app-pages/tvrimo/privacy/" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={t.title2} />
+    <meta property="og:description" content={t.description2} />
+    <meta property="og:url" content={`${url}privacy/`} />
+    <meta property="og:locale" content={t.ogLocale} />
+    <meta property="og:image" content={t.ogImage2} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.ogImageAlt2} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href={`${root}assets/icon.png`} />
+    <link rel="apple-touch-icon" href={`${root}assets/icon.png`} />
+
+    <script is:inline src={`${root}site.js`} defer></script>
+  </head>
+  <body class="m-0" id="top">
+    <a class="absolute z-30 [transform:translateY(-150%)] p-3 bg-key focus:[transform:none]" href="#main">{t.skip2}</a>
+    <div class="intro relative isolate">
+      <header class="wrap flex items-center h-24.5 relative z-6 gap-9.5 max-[393px]:gap-2.5 max-[711px]:h-19 max-[711px]:gap-3.5 max-[831px]:gap-4.5 max-[1051px]:h-21.5 max-[1051px]:gap-6.5">
+        <a
+          class="wordmark max-[393px]:text-[18px] max-[711px]:text-[20px] max-[711px]:gap-2 max-[831px]:text-[21px]"
+          href="../"
+        ><img class="max-[711px]:w-9 max-[711px]:h-9" src={`${root}assets/icon.png`} width="42" height="42" alt="" />{t.barWordmark2}</a>
+        <details class="menu hidden max-[711px]:block max-[711px]:order-3">
+          <summary class="max-[711px]:w-9.5 max-[711px]:h-9.5" aria-label={t.barLabel4}>
+            <span></span>
+          </summary>
+          <nav class="max-[711px]:absolute max-[711px]:right-0 max-[711px]:top-[calc(100%_-_4px)] max-[711px]:bg-key max-[711px]:py-1.5 max-[711px]:px-5 max-[711px]:w-55 max-[711px]:rounded-[18px] max-[711px]:shadow-[0_12px_42px_#19120d30,0_2px_4px_#19120d18]">
+            <a class="max-[711px]:min-h-13" href="../#features">{t.navA7}</a>
+            <a
+              class="max-[711px]:min-h-13 max-[711px]:border-t max-[711px]:border-t-rule"
+              href="../#televisions"
+            >{t.navA8}</a>
+            <a class="max-[711px]:min-h-13 max-[711px]:border-t max-[711px]:border-t-rule" href="../support/">{t.navA9}</a>
+          </nav>
+        </details>
+        <nav class="navigation flex items-center gap-[37px] ml-auto max-[711px]:hidden max-[831px]:gap-[21px] max-[1051px]:gap-[25px]">
+          <a href="../#features">{t.navA7}</a>
+          <a href="../#televisions">{t.navA8}</a>
+          <a href="../support/">{t.navA9}</a>
+        </nav>
+        <div class="flex items-center gap-[23px] before:content-[''] before:block before:w-px before:h-4.5 before:bg-rule max-[393px]:gap-2.5 max-[711px]:ml-auto max-[711px]:gap-3.5 max-[831px]:gap-4 max-[711px]:before:hidden">
+          <a
+            class="tracking-[0.016em] leading-[1.45] flex items-center min-h-11 [transition:color_0.2s] text-[13px] font-[650] hover:text-accent max-[711px]:text-[13px]"
+            lang={t.barLanguage}
+            hreflang={t.barLanguage}
+            aria-label={t.barLabel5}
+            href={t.barLanguage2}
+          >{t.barLanguage3}</a>
+          <button
+            class="lighting hover:[transform:translateY(-2px)] active:[transform:translateY(1px)]"
+            type="button"
+            aria-label={t.barLabel6}
+            aria-pressed="false"
+            hidden
+          ><span aria-hidden="true"></span></button>
+        </div>
+      </header>
+    </div>
+    <main
+      class="article wrap max-w-[755px] pt-[clamp(48px,5vw,78px)] px-0 pb-22.5 max-[711px]:[padding-block:38px_65px]"
+      id="main"
+    >
+      <div class="eyebrow text-accent max-[711px]:text-[10px] max-[711px]:gap-[9px]">PRIVACY</div>
+      <h1 class="text-[length:clamp(34px,3.45vw,53px)] tracking-[-0.04em] font-[750] leading-[1.27] text-balance my-4.5 mx-0 lang-ja:[font-feature-settings:'palt'] lang-ja:tracking-[0] max-[711px]:text-[length:clamp(28px,7.7vw,38px)] max-[711px]:my-4 max-[711px]:mx-0">
+        {t.mainH1}
+      </h1>
+      <time class="block text-[14px] text-muted mb-8">{t.mainTime}</time>
+      <p>{t.mainP}</p>
+      <h2>{t.mainH2}</h2>
+      <p>{t.mainP2}</p>
+      <h2>{t.mainH22}</h2>
+      <p>{t.mainP3}</p>
+      <h2>{t.mainH23}</h2>
+      <p>{t.mainP4}</p>
+      <h2>{t.mainH24}</h2>
+      <p>{t.mainP5}</p>
+      <h2>{t.mainH25}</h2>
+      <p>{t.mainP6}</p>
+      <h2>{t.mainH26}</h2>
+      <p>{t.mainP7}</p>
+      <h2>{t.mainH27}</h2>
+      <p>{t.mainP8}</p>
+      <h2>{t.mainH28}</h2>
+      <p>
+        <a
+          class="email text-accent font-[650] inline-flex items-center gap-2 min-h-11"
+          href="mailto:support@rarari.org?subject=TV%20Rimo"
+        >support@rarari.org<span class="font-medium text-[22px] leading-[1] [font-family:Arial,sans-serif] [transition:transform_0.21s]" aria-hidden="true">↗</span></a>
+      </p>
+    </main>
+    <Footer {...Astro.props} />
+  </body>
+</html>

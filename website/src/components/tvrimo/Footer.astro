@@ -1,0 +1,22 @@
+---
+const { root, t } = Astro.props;
+---
+
+<footer class="border-t border-t-rule">
+  <div class="wrap foot flex items-center pt-10.5 px-0 pb-7 gap-12.5 max-[711px]:grid max-[711px]:grid-cols-[1fr_auto] max-[711px]:gap-4 max-[711px]:pt-7.5 max-[711px]:px-0 max-[711px]:pb-3">
+    <a class="wordmark text-[21px] max-[711px]:gap-2" href="../"><img class="w-9 h-9 max-[711px]:w-9 max-[711px]:h-9" src={`${root}assets/icon.png`} width="42" height="42" alt="" />{t.barWordmark2}</a>
+    <nav
+      class="flex items-center gap-[37px] ml-auto max-[711px]:[grid-row:2] max-[711px]:[grid-column:span_2] max-[711px]:m-0 max-[711px]:gap-6"
+      aria-label={t.footerLabel3}
+    >
+      <a class="max-[711px]:text-[13px]" href="../support/">{t.navA9}</a>
+      <a class="max-[711px]:text-[13px]" href="../privacy/">{t.mainH1}</a>
+    </nav>
+    <a
+      class="up font-medium leading-[1] [font-family:Arial,sans-serif] [transition:transform_0.21s] text-[22px] hover:[transform:translateY(-2px)] active:[transform:translateY(1px)]"
+      href="#top"
+      aria-label={t.footerLabel4}
+    >↑</a>
+  </div>
+  <div class="wrap text-[12px] leading-[1.8] text-muted pb-10.5">{t.footerWrap2}</div>
+</footer>

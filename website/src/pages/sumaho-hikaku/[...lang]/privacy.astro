@@ -1,0 +1,67 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import '../../../styles/sumaho-hikaku-privacy.css';
+
+export const getStaticPaths = () => localizedPaths('sumaho-hikaku', 'privacy');
+
+const { lang, languages, root, t } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title2}</title>
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.lang} href={root + pathOf(l, 'privacy.html')} />
+    ))}
+
+    <link rel="alternate" hreflang="x-default" href={`${root}privacy.html`} />
+  </head>
+  <body class="dark:text-[#f4f7fb] dark:bg-[#10141d]">
+    <main class="max-w-[860px] my-0 mx-auto pt-11 px-5 pb-16">
+      <nav class="lang flex flex-wrap gap-2 mb-6 text-[.92rem]" aria-label={t.mainLabel}>
+        {languages.map((l) => (
+          <a
+            href={root + pathOf(l, 'privacy.html')}
+            hreflang={l.lang}
+            lang={l.lang}
+            aria-current={l === lang ? 'true' : undefined}
+          >{l.label}</a>
+        ))}
+      </nav>
+      <article class="bg-white border border-[#d7deea] rounded-[8px] py-7 px-9 dark:bg-[#171d29] dark:border-[#2b3546]">
+        <h1 class="mt-0 leading-[1.2]">{t.linksA3}</h1>
+        <p class="text-[0.9rem] text-[#888]">2026-12-14</p>
+        <p>{t.mainP}</p>
+        <h2>{t.mainH2}</h2>
+        <p set:html={t.mainP2} />
+        <h2>{t.mainH22}</h2>
+        <p>{t.mainP3}</p>
+        <p>{t.mainP4}</p>
+        <h2>{t.mainH23}</h2>
+        <p>{t.mainP5}</p>
+        <h2>{t.mainH24}</h2>
+        <p>{t.mainP6}</p>
+        <h2>{t.mainH25}</h2>
+        <p>{t.mainP7}</p>
+        <h2>{t.mainH26}</h2>
+        <p>{t.mainP8}</p>
+        <div class="bg-[#fff8e1] border border-[#ffe082] rounded-[6px] py-3.5 px-4.5 my-6 mx-0 dark:bg-[#2a2000] dark:border-[#665500]">
+          <p class="text-[#5d4037] m-0 dark:text-[#ffd54f]" set:html={t.mainP9} />
+        </div>
+        <h2>{t.mainH27}</h2>
+        <p>{t.mainP10}</p>
+        <h2>{t.mainH28}</h2>
+        <p>{t.mainP11}</p>
+        <h2>{t.mainH29}</h2>
+        <p>{t.mainP12}</p>
+        <p set:html={t.mainP13} />
+        <p style="margin-top:40px;">
+          <a href="./index.html">{t.mainA}</a>
+        </p>
+      </article>
+    </main>
+  </body>
+</html>

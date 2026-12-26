@@ -1,0 +1,249 @@
+---
+import '../../styles/soniclens-pages.css';
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f7f5ee" />
+    <meta name="apple-itunes-app" content="app-id=6811630829" />
+    <title>SonicLens — サポート</title>
+    <meta
+      name="description"
+      content="iPhone・iPad向けの音楽解析アプリSonicLensの使い方と、よくある質問、お問い合わせ先。"
+    />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+  </head>
+  <body data-page="support">
+    <header class="topbar wrap flex items-center justify-between flex-wrap gap-x-8 gap-y-2 max-[761px]:min-h-0 max-[761px]:[padding-block:10px_0] max-[761px]:gap-y-0 max-[761px]:gap-x-2.5 max-[1001px]:gap-x-5">
+      <a
+        class="flex items-center gap-[9px] text-[1.63rem] font-black tracking-[-.055em] leading-[1.2] whitespace-nowrap max-[761px]:text-[1.4rem] max-[761px]:gap-[7px]"
+        href="./"
+        dir="ltr"
+      ><svg class="text-signal max-[761px]:w-6 max-[761px]:h-[23px]" width="29" height="26" viewBox="0 0 29 26" fill="currentColor" aria-hidden="true"><path d="M0 8h4v10H0zM6.2 4h4v18h-4zM12.4 0h4v26h-4zM18.6 4h4v18h-4zM24.8 8h4v10h-4z" /></svg>SonicLens</a>
+      <nav class="flex items-center gap-[.5rem_clamp(16px,2.4vw,40px)] flex-wrap ms-auto max-[371px]:gap-x-3 max-[761px]:order-3 max-[761px]:basis-full max-[761px]:gap-x-4.5 max-[761px]:gap-y-0">
+        <a class="max-[761px]:text-[.83rem]" href="./#results" data-i18n="results">解析結果</a>
+        <a
+          class="max-[761px]:text-[.83rem]"
+          href="support.html"
+          aria-current="page"
+          data-i18n="footerSupport"
+        >サポート</a>
+        <a class="max-[761px]:text-[.83rem]" href="privacy.html" data-i18n="footerPrivacy">プライバシー</a>
+      </nav>
+      <label class="language flex items-center relative text-[.89rem] font-semibold min-h-11 gap-2 max-w-[min(14rem,100%)] min-w-0 overflow-hidden hover:text-action max-[761px]:max-w-[42%] max-[761px]:text-[.84rem] focus-within:[outline:3px_solid_var(--action)] focus-within:[outline-offset:3px] max-[1001px]:max-w-39.5">{' '}
+        <svg
+          class="w-4.5 pointer-events-none"
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="22"
+          height="22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="9.5" />
+          <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+          <path d="M3 12h18" />
+        </svg>
+        <span
+          class="whitespace-nowrap [text-overflow:ellipsis] overflow-hidden"
+          dir="auto"
+          aria-hidden="true"
+        >日本語</span>
+        <select class="min-w-0" id="langSelect" dir="auto" aria-label="言語">
+          <option value="ja">日本語</option>
+        </select>
+        <svg
+          class="pointer-events-none w-[15px]"
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="22"
+          height="22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m6 9 6 6 6-6" />
+        </svg>{' '}</label>
+    </header>
+    <main class="document wrap max-w-[900px] pb-22">
+      <section class="pt-[clamp(42px,6vw,75px)] px-0 pb-9.5">
+        <p
+          class="font-[730] flex items-center gap-2.5 before:content-[''] before:w-6.5 before:h-1 before:bg-signal"
+          data-i18n="eyebrow"
+        >
+          サポート
+        </p>
+        <h1 class="text-[length:clamp(2.1rem,4.5vw,3.9rem)] my-4.5 mx-0 max-w-[22em]" data-i18n="title">
+          使い方とよくある質問
+        </h1>
+        <p
+          class="text-muted text-[length:clamp(1.04rem,1.42vw,1.21rem)] leading-[1.85] text-pretty max-w-[65ch] max-[761px]:text-[1rem]"
+          data-i18n="lead"
+        >
+          ファイルの選び方から、解析結果の見方や書き出し方まで。
+        </p>
+      </section>
+      <nav class="page-nav max-[761px]:grid max-[761px]:grid-cols-[repeat(2,1fr)]">
+        <a class="max-[761px]:[border-inline-start:0] max-[761px]:ps-0" href="#faq"><small class="text-muted [grid-column:1_/_-1] font-medium text-[.78rem]" data-i18n="navFaqHint">よくある質問</small>
+          <span data-i18n="navFaq">FAQ</span></a>
+        <a class="[border-inline-start:1px_solid_var(--line)]" href="#howto"><small class="text-muted [grid-column:1_/_-1] font-medium text-[.78rem]" data-i18n="navHowHint">はじめ方</small>
+          <span data-i18n="navHow">使い方</span></a>
+        <a
+          class="[border-inline-start:1px_solid_var(--line)] max-[761px]:[border-inline-start:0] max-[761px]:ps-0"
+          href="#contact"
+        ><small class="text-muted [grid-column:1_/_-1] font-medium text-[.78rem]" data-i18n="navContactHint">ご連絡</small>
+          <span data-i18n="navContact">問い合わせ</span></a>
+        <a class="[border-inline-start:1px_solid_var(--line)]" href="privacy.html"><small class="text-muted [grid-column:1_/_-1] font-medium text-[.78rem]" data-i18n="navPrivacyHint">データの扱い</small>
+          <span data-i18n="navPrivacy">プライバシー</span></a>
+      </nav>
+      <h2 class="section-label" id="howto" data-i18n="howTitle">
+        はじめに
+      </h2>
+      <section class="card">
+        <h2 class="text-[1.24rem] font-[740] leading-[1.5] tracking-[-.02em]" data-i18n="howIntroTitle">
+          音源を選んで、聴きながら確認する
+        </h2>
+        <p class="mt-3" data-i18n="howIntroBody">
+          iPhoneやiPadに保存した音声・動画ファイルを使えます。
+        </p>
+        <div class="feature-grid max-[761px]:grid-cols-[1fr]">
+          <div class="border-t border-t-line pt-5 grid grid-cols-[32px_1fr] gap-2 [align-content:start]">
+            <div
+              class="[counter-increment:steps] leading-[1.8] before:content-[counter(steps,decimal-leading-zero)] before:text-action before:font-[650] before:text-[1rem] before:leading-[normal] before:[font-family:ui-monospace,monospace]"
+              aria-hidden="true"
+            ></div>
+            <strong class="text-[1.2rem] leading-[1.5]" data-i18n="how1T">曲を選ぶ</strong>
+            <span
+              class="max-w-[76ch] text-[#403f3b] [grid-column:2] text-[.98rem] leading-[1.75]"
+              data-i18n="how1B"
+            >「ファイルを選択」をタップし、解析したい音声や動画を選びます。複数のファイルも選べます。</span>
+          </div>
+          <div class="border-t border-t-line pt-5 grid grid-cols-[32px_1fr] gap-2 [align-content:start]">
+            <div
+              class="[counter-increment:steps] leading-[1.8] before:content-[counter(steps,decimal-leading-zero)] before:text-action before:font-[650] before:text-[1rem] before:leading-[normal] before:[font-family:ui-monospace,monospace]"
+              aria-hidden="true"
+            ></div>
+            <strong class="text-[1.2rem] leading-[1.5]" data-i18n="how2T">端末内で解析</strong>
+            <span
+              class="max-w-[76ch] text-[#403f3b] [grid-column:2] text-[.98rem] leading-[1.75]"
+              data-i18n="how2B"
+            >テンポ、キー、構成、楽器、音量をその場で計算します。</span>
+          </div>
+          <div class="border-t border-t-line pt-5 grid grid-cols-[32px_1fr] gap-2 [align-content:start]">
+            <div
+              class="[counter-increment:steps] leading-[1.8] before:content-[counter(steps,decimal-leading-zero)] before:text-action before:font-[650] before:text-[1rem] before:leading-[normal] before:[font-family:ui-monospace,monospace]"
+              aria-hidden="true"
+            ></div>
+            <strong class="text-[1.2rem] leading-[1.5]" data-i18n="how3T">結果を見る</strong>
+            <span
+              class="max-w-[76ch] text-[#403f3b] [grid-column:2] text-[.98rem] leading-[1.75]"
+              data-i18n="how3B"
+            >「構造」で区間を選び、聴きたい位置へ移動できます。解析結果は履歴から開き直せます。</span>
+          </div>
+          <div class="border-t border-t-line pt-5 grid grid-cols-[32px_1fr] gap-2 [align-content:start]">
+            <div
+              class="[counter-increment:steps] leading-[1.8] before:content-[counter(steps,decimal-leading-zero)] before:text-action before:font-[650] before:text-[1rem] before:leading-[normal] before:[font-family:ui-monospace,monospace]"
+              aria-hidden="true"
+            ></div>
+            <strong class="text-[1.2rem] leading-[1.5]" data-i18n="how4T">書き出す</strong>
+            <span
+              class="max-w-[76ch] text-[#403f3b] [grid-column:2] text-[.98rem] leading-[1.75]"
+              data-i18n="how4B"
+            >必要なときだけ、解析結果を JSON ファイルとして保存できます。</span>
+          </div>
+        </div>
+      </section>
+      <section class="card">
+        <h2 class="text-[1.24rem] font-[740] leading-[1.5] tracking-[-.02em]" data-i18n="formatsTitle">
+          対応フォーマット
+        </h2>
+        <p class="mt-3" data-i18n="formatsBody">
+          MP3 / AAC / WAV / AIFF / M4A / MP4 / MOV
+          に対応しています。iPhoneやiPadのファイルApp、または共有シート経由で選択できます。
+        </p>
+        <p data-i18n="drmBody">
+          Apple Music やその他の DRM で保護された曲は、iOS
+          の制約により解析できません。保護のない音源ファイルをご用意ください。
+        </p>
+      </section>
+      <h2 class="section-label" id="faq" data-i18n="faqTitle">
+        よくある質問
+      </h2>
+      <section class="card mt-0" id="faqList"></section>
+      <h2 class="section-label" data-i18n="limitsTitle">
+        解析結果について
+      </h2>
+      <section class="card">
+        <h2 class="text-[1.24rem] font-[740] leading-[1.5] tracking-[-.02em]" data-i18n="limitsHeading">
+          数値はあくまで推定です
+        </h2>
+        <p class="mt-3" data-i18n="limitsBody">
+          BPM・キー・区間・楽器の検出は、すべて機械的な推定です。人間の耳による正確な採譜や、スタジオ機材による計測と同値ではありません。参考値としてお使いください。
+        </p>
+        <div class="callout">
+          <p data-i18n="limitsCallout">
+            本アプリの解析結果を、医療・法律・安全に関わる判断や、有償の業務成果物の根拠として利用しないでください。開発者は、解析結果の正確性・完全性・特定目的への適合性について、いかなる保証も行いません。
+          </p>
+        </div>
+      </section>
+      <h2 class="section-label" id="contact" data-i18n="contactTitle">
+        お問い合わせ
+      </h2>
+      <section class="card">
+        <h2 class="text-[1.24rem] font-[740] leading-[1.5] tracking-[-.02em]" data-i18n="contactHeading">
+          サポート窓口
+        </h2>
+        <p class="mt-3" data-i18n="contactBody">
+          不具合のご報告、ご質問、改善のご要望は、下記メールアドレスまでどうぞ。アプリのバージョン号、iOS
+          のバージョン、機種名、再現手順を書いていただけると、調査がスムーズです。
+        </p>
+        <div class="contact-row flex items-center max-[761px]:items-stretch max-[761px]:flex-col">
+          <a
+            class="btn hover:bg-none hover:bg-[#ff794b]"
+            id="mailLink"
+            href="mailto:musicbunseiki@rarari.org?subject=%5BSonicLens%5D%20Support"
+          ><span data-i18n="contactEmailLabel">メールで問い合わせる</span></a>
+          <a class="btn btn-ghost hover:bg-none hover:bg-[#e9e6dd]" href="privacy.html"><span data-i18n="contactPrivacyLink">プライバシーポリシー</span></a>
+        </div>
+        <p class="font-normal text-[.95rem] leading-[1.55] [font-family:ui-monospace,monospace]" dir="ltr">
+          <a class="underline underline-offset-[4px]" href="mailto:musicbunseiki@rarari.org">musicbunseiki@rarari.org</a>
+        </p>
+        <p class="text-muted text-[.93rem]" data-i18n="contactNote">
+          通常は数日以内に返信しますが、必ず返信することをお約束するものではありません。個人情報や音源そのものは添付しないでください。
+        </p>
+      </section>
+    </main>
+    <footer class="wrap border-t border-t-ink [padding-block:30px_42px]">
+      <div class="footer-top flex items-center justify-between flex-wrap gap-x-8 gap-y-2 max-[761px]:mb-2 max-[761px]:gap-x-5.5 max-[761px]:gap-y-2.5 max-[1001px]:gap-x-5">
+        <a
+          class="flex items-center gap-[9px] font-black tracking-[-.055em] leading-[1.2] whitespace-nowrap text-[1.34rem] max-[761px]:gap-[7px]"
+          href="./"
+          dir="ltr"
+        ><svg class="text-signal w-6 max-[761px]:h-[23px]" width="29" height="26" viewBox="0 0 29 26" fill="currentColor" aria-hidden="true"><path d="M0 8h4v10H0zM6.2 4h4v18h-4zM12.4 0h4v26h-4zM18.6 4h4v18h-4zM24.8 8h4v10h-4z" /></svg>SonicLens</a>
+        <nav class="flex items-center gap-[.5rem_clamp(16px,2.4vw,40px)] flex-wrap ms-auto max-[761px]:ms-0 max-[761px]:gap-x-5 max-[761px]:gap-y-0.5">
+          <a class="max-[761px]:text-[.84rem]" href="./" data-i18n="footerHome">ホーム</a>
+          <a class="max-[761px]:text-[.84rem]" href="support.html" data-i18n="footerSupport">サポート</a>
+          <a class="max-[761px]:text-[.84rem]" href="privacy.html" data-i18n="footerPrivacy">プライバシー</a>
+        </nav>
+      </div>
+      <p class="text-muted text-[.8rem] mt-1.5 max-[761px]:text-[.75rem]" data-i18n="footerApple">
+        Apple および App Store は Apple Inc. の商標です。SonicLens は Apple Inc.
+        とは独立した開発者が提供するアプリです。
+      </p>
+      <p class="text-muted text-[.8rem] mt-1.5 max-[761px]:text-[.75rem]" data-i18n="footerCopy">
+        © 2026 SonicLens · 最終更新 2026-12-17
+      </p>
+    </footer>
+    <script is:inline src="assets/i18n.js?v=2"></script>
+  </body>
+</html>

@@ -1,179 +1,146 @@
 <!DOCTYPE html>
-
 <html data-product="ikudoki" dir="ltr" lang="kn">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>Ikudoki — ಮೊಲದೊಂದಿಗೆ ನಡಿಗೆಯಲ್ಲಿ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ</title>
-<meta content="Mochi ಮೊಲದ ಜೊತೆಗೆ ನಡೆಯಲು ಹೋಗಿ ಮತ್ತು iPhone ಮತ್ತು Apple Watch ನಲ್ಲಿ 3D ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ. ನೀವು ಹೊರಡುವ ಮೊದಲು ಹವಾಮಾನವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಡೈರಿಯಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ಉಳಿಸಿ." name="description"/>
-<link href="https://porarrirr.github.io/app-pages/ikudoki/kn/" rel="canonical"/>
-<meta content="Ikudoki — ಮೊಲದೊಂದಿಗೆ ನಡಿಗೆಯಲ್ಲಿ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ" property="og:title"/>
-<meta content="website" property="og:type"/>
-<meta content="https://porarrirr.github.io/app-pages/ikudoki/kn/" property="og:url"/>
-<meta content="https://porarrirr.github.io/app-pages/ikudoki/garden.webp" property="og:image"/>
-<meta content="#80d4ff" name="theme-color"/>
-<link href="../icon.webp" rel="icon"/>
-<link rel="stylesheet" href="../walk.css">
-<link rel="alternate" hreflang="ja" title="日本語" href="../">
-<link rel="alternate" hreflang="en" title="English (US)" href="../en/">
-<link rel="alternate" hreflang="en-GB" title="English (UK)" href="../en-gb/">
-<link rel="alternate" hreflang="en-AU" title="English (Australia)" href="../en-au/">
-<link rel="alternate" hreflang="en-CA" title="English (Canada)" href="../en-ca/">
-<link rel="alternate" hreflang="ar" title="العربية" href="../ar/">
-<link rel="alternate" hreflang="bn" title="বাংলা" href="../bn/">
-<link rel="alternate" hreflang="ca" title="Català" href="../ca/">
-<link rel="alternate" hreflang="cs" title="Čeština" href="../cs/">
-<link rel="alternate" hreflang="da" title="Dansk" href="../da/">
-<link rel="alternate" hreflang="de" title="Deutsch" href="../de/">
-<link rel="alternate" hreflang="el" title="Ελληνικά" href="../el/">
-<link rel="alternate" hreflang="es" title="Español (España)" href="../es/">
-<link rel="alternate" hreflang="es-MX" title="Español (México)" href="../es-mx/">
-<link rel="alternate" hreflang="fi" title="Suomi" href="../fi/">
-<link rel="alternate" hreflang="fr" title="Français" href="../fr/">
-<link rel="alternate" hreflang="fr-CA" title="Français (Canada)" href="../fr-ca/">
-<link rel="alternate" hreflang="gu" title="ગુજરાતી" href="../gu/">
-<link rel="alternate" hreflang="he" title="עברית" href="../he/">
-<link rel="alternate" hreflang="hi" title="हिन्दी" href="../hi/">
-<link rel="alternate" hreflang="hr" title="Hrvatski" href="../hr/">
-<link rel="alternate" hreflang="hu" title="Magyar" href="../hu/">
-<link rel="alternate" hreflang="id" title="Bahasa Indonesia" href="../id/">
-<link rel="alternate" hreflang="it" title="Italiano" href="../it/">
-<link rel="alternate" hreflang="kn" title="ಕನ್ನಡ" href="../kn/">
-<link rel="alternate" hreflang="ko" title="한국어" href="../ko/">
-<link rel="alternate" hreflang="ml" title="മലയാളം" href="../ml/">
-<link rel="alternate" hreflang="mr" title="मराठी" href="../mr/">
-<link rel="alternate" hreflang="ms" title="Bahasa Melayu" href="../ms/">
-<link rel="alternate" hreflang="nl" title="Nederlands" href="../nl/">
-<link rel="alternate" hreflang="nb" title="Norsk" href="../nb/">
-<link rel="alternate" hreflang="or" title="ଓଡ଼ିଆ" href="../or/">
-<link rel="alternate" hreflang="pa" title="ਪੰਜਾਬੀ" href="../pa/">
-<link rel="alternate" hreflang="pl" title="Polski" href="../pl/">
-<link rel="alternate" hreflang="pt-BR" title="Português (Brasil)" href="../pt-br/">
-<link rel="alternate" hreflang="pt-PT" title="Português (Portugal)" href="../pt-pt/">
-<link rel="alternate" hreflang="ro" title="Română" href="../ro/">
-<link rel="alternate" hreflang="ru" title="Русский" href="../ru/">
-<link rel="alternate" hreflang="sk" title="Slovenčina" href="../sk/">
-<link rel="alternate" hreflang="sl" title="Slovenščina" href="../sl/">
-<link rel="alternate" hreflang="sv" title="Svenska" href="../sv/">
-<link rel="alternate" hreflang="ta" title="தமிழ்" href="../ta/">
-<link rel="alternate" hreflang="te" title="తెలుగు" href="../te/">
-<link rel="alternate" hreflang="th" title="ไทย" href="../th/">
-<link rel="alternate" hreflang="tr" title="Türkçe" href="../tr/">
-<link rel="alternate" hreflang="uk" title="Українська" href="../uk/">
-<link rel="alternate" hreflang="ur" title="اردو" href="../ur/">
-<link rel="alternate" hreflang="vi" title="Tiếng Việt" href="../vi/">
-<link rel="alternate" hreflang="zh-Hans" title="简体中文" href="../zh-hans/">
-<link rel="alternate" hreflang="zh-Hant" title="繁體中文" href="../zh-hant/">
-<link rel="alternate" hreflang="x-default" href="../">
-<link rel="stylesheet" href="../../languages.css">
-<script defer src="../../languages.js"></script>
-</head>
-<body>
-<main id="top">
-<div class="sky">
-<header>
-<div class="brand"><img alt="" src="../icon.webp"/>Ikudoki</div>
-<a href="#garden">ಉದ್ಯಾನವನ್ನು ಅನ್ವೇಷಿಸಿ ↘</a>
-<select data-languages hidden aria-label="ಭಾಷೆ"></select></header>
-<div class="hero">
-<div class="copy">
-<span class="tag">iPhone · Apple Watch</span>
-<h1>ನಿಮ್ಮ ಉದ್ಯಾನವು ಪ್ರತಿ ಹಂತದಲ್ಲೂ ಬೆಳೆಯುತ್ತದೆ.</h1>
-<p>ಮೋಚಿ ಮೊಲದೊಂದಿಗೆ ನಡೆಯಿರಿ. ನಿಮ್ಮ ಸಾಮಾನ್ಯ ಮಾರ್ಗದಲ್ಲಿ ನೀವು ನಡೆಯುತ್ತಿದ್ದಂತೆ, ನಿಮ್ಮ ತೋಟದಲ್ಲಿ ಕ್ಯಾರೆಟ್ ಪ್ಯಾಚ್ ಮತ್ತು ಸ್ವಲ್ಪ ಕೊಳ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.</p>
-<a class="cta" href="#more">ನಡೆಯಲು ಪ್ರಯತ್ನಿಸಿ</a>
-</div>
-<div class="art island">
-<i class="cloud"></i><i class="cloud left"></i><img alt="ಹೂವುಗಳಿಂದ ಕೂಡಿದ ಹಾದಿಯಲ್ಲಿ ಮೊಚಿ ಮೊಲ" fetchpriority="high" height="1024" src="../garden.webp" width="1024"/>
-</div>
-</div>
-</div>
-<section id="more">
-<div class="intro">
-<h2>ನೀವು ಇಂದು ಯಾವಾಗ ವಾಕಿಂಗ್ ಹೋಗುತ್ತೀರಿ?</h2>
-<p>ನಡೆಯಲು ಪ್ರಯತ್ನಿಸಲು ಸಮಯವನ್ನು ಆರಿಸಿ.</p>
-</div>
-<div class="panel">
-<div class="weather">
-<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path>
-<path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path></svg><strong>18°</strong>
-<div>
-<small>ಮಾದರಿ ಮುನ್ಸೂಚನೆ</small><span>ಸನ್ನಿ</span>
-</div>
-<img alt="ಕೆಂಪು ಸ್ಕಾರ್ಫ್ ಧರಿಸಿರುವ ಮೋಚಿ" src="../bunny.webp"/>
-</div>
-<div aria-label="ನಿರ್ಗಮನ ಸಮಯವನ್ನು ಆರಿಸಿ" class="hours" role="group">
-<button aria-pressed="true" class="hour">08:00<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path>
-<path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path></svg>18°</button><button aria-pressed="false" class="hour">09:00<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path>
-<path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path></svg>19°</button><button aria-pressed="false" class="hour">10:00<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path>
-<path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path></svg>20°</button><button aria-pressed="false" class="hour">11:00<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M1 10h3V7h3V5h6v2h2v3h3v5H1z" fill="#3a98ce"></path>
-<path d="M2 9h3V6h3V4h5v2h2v3h4v4H2z" fill="#8ad5fa"></path></svg>21°</button><button aria-pressed="false" class="hour">12:00<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M1 10h3V7h3V5h6v2h2v3h3v5H1z" fill="#3a98ce"></path>
-<path d="M2 9h3V6h3V4h5v2h2v3h4v4H2z" fill="#8ad5fa"></path></svg>21°</button>
-</div>
-<div class="start">
-<div>
-<h2>ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಮೋಚಿಯೊಂದಿಗೆ ನಡೆಯಲು ಪ್ರಾರಂಭಿಸಿ.</h2>
-<p>ಮಾರ್ಗವನ್ನು ಯೋಜಿಸದೆ ಸಮಯ ಮತ್ತು ದೂರವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.</p>
-</div>
-<button aria-controls="demo" class="cta">ನಡಿಗೆಗೆ ಹೋಗಿ</button>
-</div>
-<div data-cloudy="ಮೋಡ" data-duration="8 ನಿಮಿಷಗಳು" data-forecast="ಮಾದರಿ ಮುನ್ಸೂಚನೆ" data-rain="ಮಳೆ ಸಾಧ್ಯತೆ" data-reset="ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ" data-save="ದಾಖಲೆ ಉಳಿಸಿ" data-sunny="ಬಿಸಿಲು" data-walk="ಮೋಚಿಯೊಂದಿಗೆ ನೆರೆಹೊರೆಯ ಸುತ್ತಲೂ ನಡೆಯಿರಿ" data-welcome="ಮರಳಿ ಸ್ವಾಗತ! ನಿಮ್ಮ ಮೊದಲ ಹೂವು ಅರಳಿದೆ." id="demo" role="status"></div>
-<small class="hint">ಈ ಡೆಮೊ ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಪ್ರವೇಶಿಸುವುದಿಲ್ಲ ಅಥವಾ ನಿಮ್ಮ ನಡಿಗೆಯನ್ನು ಉಳಿಸುವುದಿಲ್ಲ.</small>
-</div>
-</section>
-<section id="garden">
-<h2>ಮೋಚಿಯೊಂದಿಗೆ ಸ್ವಲ್ಪ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ</h2>
-<div class="features">
-<article>
-<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M9 9h2v6h2v-2h4v3h-3v2H6v-2H4v-4h3v2h2z" fill="#48ae68"></path>
-<path d="M8 2h4v3h4v4h-4v3H8V9H4V5h4z" fill="#ff8278"></path>
-<path d="M8 5h4v4H8z" fill="#ffd83d"></path>
-</svg>
-<h3>ನಿಮ್ಮ ಮೊದಲ ಹೂವು ಅರಳುತ್ತದೆ</h3>
-<p>ಹೂವು ಅರಳಲು ನಿಮ್ಮ ಮೊದಲ ನಡಿಗೆಯನ್ನು ಉಳಿಸಿ. ಸಮಯವನ್ನು ಮಾತ್ರ ದಾಖಲಿಸುವ ನಡಿಗೆ ಕೂಡ.</p>
-</article>
-<article>
-<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M9 7h2v8H9z M7 5h2v2H7z M11 5h2v2h-2z" fill="#203b60"></path>
-<path d="M1 4h4v2h2v2h2v8H4v-2H3v-3H1z M19 4h-4v2h-2v2h-2v8h5v-2h1v-3h2z" fill="#58bef5"></path>
-</svg>
-<h3>ದೃಶ್ಯಾವಳಿ ಬದಲಾವಣೆಯನ್ನು ವೀಕ್ಷಿಸಿ</h3>
-<p>ಒಟ್ಟು 500 ಮೀ ನಂತರ ಒಂದು ಚಿಟ್ಟೆ ಭೇಟಿ. ಒಂದು ಕ್ಯಾರೆಟ್ ಪ್ಯಾಚ್ 1 ಕಿಮೀ ಮತ್ತು ಕೊಳವು 3 ಕಿಮೀ ನಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.</p>
-</article>
-<article>
-<svg aria-hidden="true" viewBox="0 0 20 20">
-<path d="M3 4h6v1h2V4h6v13h-6v1H9v-1H3z" fill="#203b60"></path>
-<path d="M2 2h6v1h1v12H2z M11 3h1V2h6v13h-7z" fill="#58bef5"></path>
-<path d="M13 2h3v7l-1.5-1.5L13 9z" fill="#ffd83d"></path>
-</svg>
-<h3>ದಿನಚರಿಯನ್ನು ಇರಿಸಿ</h3>
-<p>ನಿಮ್ಮ ದಿನದ ಫೋಟೋಗೆ ಟಿಪ್ಪಣಿಯನ್ನು ಸೇರಿಸಿ. ನಿಮ್ಮ ಮಾರ್ಗವನ್ನು ಹಿಂತಿರುಗಿ ನೋಡಿ ಮತ್ತು ಮೋಚಿ ಮನೆಗೆ ತಂದ ಸ್ಮಾರಕಗಳು.</p>
-</article>
-</div>
-</section>
-<section class="faq">
-<h2>ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು</h2>
-<details>
-<summary>ಸಣ್ಣ ನಡಿಗೆಯಲ್ಲೂ ನನ್ನ ತೋಟ ಬೆಳೆಯುತ್ತದೆಯೇ?</summary>
-<p>ಹೌದು. ನಿಮ್ಮ ಮೊದಲ ರೆಕಾರ್ಡ್ ನಡಿಗೆ ಹೂವು ಅರಳುವಂತೆ ಮಾಡುತ್ತದೆ. ಅದರ ನಂತರ, ದೂರಗಳು ಹೆಚ್ಚಾಗುತ್ತವೆ, ಆದ್ದರಿಂದ ಪ್ರತಿದಿನ ಒಂದು ಸಣ್ಣ ನಡಿಗೆ ನಿಮ್ಮ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.</p>
-</details>
-<details>
-<summary>ನನ್ನ ಸ್ಥಳವನ್ನು ಹಂಚಿಕೊಳ್ಳದೆ ನಾನು ಪ್ರಾರಂಭಿಸಬಹುದೇ?</summary>
-<p>ಸ್ಥಳ ಸೇವೆಗಳನ್ನು ಆಫ್ ಮಾಡುವ ಮೂಲಕ ನಿಮ್ಮ ನಡಿಗೆಯ ಸಮಯವನ್ನು ನೀವು ಮಾಡಬಹುದು. ನಿಮ್ಮ ದೂರ ಮತ್ತು ಮಾರ್ಗವನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲು ನೀವು ಬಯಸಿದರೆ ಸ್ಥಳ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ.</p>
-</details>
-<details>
-<summary>ನಾನು ನನ್ನ ಆಪಲ್ ವಾಚ್ ಅನ್ನು ಬಳಸಬಹುದೇ?</summary>
-<p>ನಿಮ್ಮ ಮಣಿಕಟ್ಟಿನಿಂದ ನಡೆಯಲು ಪ್ರಾರಂಭಿಸಿ. ನೀವು ಪೂರ್ಣಗೊಳಿಸಿದಾಗ ಮತ್ತು ಉಳಿಸಿದಾಗ, ನಿಮ್ಮ ಜೋಡಿಯಾಗಿರುವ ಐಫೋನ್‌ಗೆ ರೆಕಾರ್ಡ್ ವರ್ಗಾವಣೆಯಾಗುತ್ತದೆ.</p>
-</details>
-</section>
-<footer>© Ikudoki<a href="../support/">ಬೆಂಬಲ</a><a href="../privacy/">ಗೌಪ್ಯತೆ</a><a href="#top">ಮೇಲಕ್ಕೆ ಹಿಂತಿರುಗಿ ↑</a></footer>
-</main>
-<script src="../walk.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width,initial-scale=1" name="viewport">
+    <title>Ikudoki — ಮೊಲದೊಂದಿಗೆ ನಡಿಗೆಯಲ್ಲಿ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ</title>
+    <meta content="Mochi ಮೊಲದ ಜೊತೆಗೆ ನಡೆಯಲು ಹೋಗಿ ಮತ್ತು iPhone ಮತ್ತು Apple Watch ನಲ್ಲಿ 3D ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ. ನೀವು ಹೊರಡುವ ಮೊದಲು ಹವಾಮಾನವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಡೈರಿಯಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ಉಳಿಸಿ." name="description">
+    <link href="https://porarrirr.github.io/app-pages/ikudoki/kn/" rel="canonical">
+    <meta content="Ikudoki — ಮೊಲದೊಂದಿಗೆ ನಡಿಗೆಯಲ್ಲಿ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ" property="og:title">
+    <meta content="website" property="og:type">
+    <meta content="https://porarrirr.github.io/app-pages/ikudoki/kn/" property="og:url">
+    <meta content="https://porarrirr.github.io/app-pages/ikudoki/garden.webp" property="og:image">
+    <meta content="#80d4ff" name="theme-color">
+    <link href="../icon.webp" rel="icon">
+
+    <link rel="alternate" hreflang="ja" title="日本語" href="../"><link rel="alternate" hreflang="en" title="English (US)" href="../en/"><link rel="alternate" hreflang="en-GB" title="English (UK)" href="../en-gb/"><link rel="alternate" hreflang="en-AU" title="English (Australia)" href="../en-au/"><link rel="alternate" hreflang="en-CA" title="English (Canada)" href="../en-ca/"><link rel="alternate" hreflang="ar" title="العربية" href="../ar/"><link rel="alternate" hreflang="bn" title="বাংলা" href="../bn/"><link rel="alternate" hreflang="ca" title="Català" href="../ca/"><link rel="alternate" hreflang="cs" title="Čeština" href="../cs/"><link rel="alternate" hreflang="da" title="Dansk" href="../da/"><link rel="alternate" hreflang="de" title="Deutsch" href="../de/"><link rel="alternate" hreflang="el" title="Ελληνικά" href="../el/"><link rel="alternate" hreflang="es" title="Español (España)" href="../es/"><link rel="alternate" hreflang="es-MX" title="Español (México)" href="../es-mx/"><link rel="alternate" hreflang="fi" title="Suomi" href="../fi/"><link rel="alternate" hreflang="fr" title="Français" href="../fr/"><link rel="alternate" hreflang="fr-CA" title="Français (Canada)" href="../fr-ca/"><link rel="alternate" hreflang="gu" title="ગુજરાતી" href="../gu/"><link rel="alternate" hreflang="he" title="עברית" href="../he/"><link rel="alternate" hreflang="hi" title="हिन्दी" href="../hi/"><link rel="alternate" hreflang="hr" title="Hrvatski" href="../hr/"><link rel="alternate" hreflang="hu" title="Magyar" href="../hu/"><link rel="alternate" hreflang="id" title="Bahasa Indonesia" href="../id/"><link rel="alternate" hreflang="it" title="Italiano" href="../it/"><link rel="alternate" hreflang="kn" title="ಕನ್ನಡ" href="../kn/"><link rel="alternate" hreflang="ko" title="한국어" href="../ko/"><link rel="alternate" hreflang="ml" title="മലയാളം" href="../ml/"><link rel="alternate" hreflang="mr" title="मराठी" href="../mr/"><link rel="alternate" hreflang="ms" title="Bahasa Melayu" href="../ms/"><link rel="alternate" hreflang="nl" title="Nederlands" href="../nl/"><link rel="alternate" hreflang="nb" title="Norsk" href="../nb/"><link rel="alternate" hreflang="or" title="ଓଡ଼ିଆ" href="../or/"><link rel="alternate" hreflang="pa" title="ਪੰਜਾਬੀ" href="../pa/"><link rel="alternate" hreflang="pl" title="Polski" href="../pl/"><link rel="alternate" hreflang="pt-BR" title="Português (Brasil)" href="../pt-br/"><link rel="alternate" hreflang="pt-PT" title="Português (Portugal)" href="../pt-pt/"><link rel="alternate" hreflang="ro" title="Română" href="../ro/"><link rel="alternate" hreflang="ru" title="Русский" href="../ru/"><link rel="alternate" hreflang="sk" title="Slovenčina" href="../sk/"><link rel="alternate" hreflang="sl" title="Slovenščina" href="../sl/"><link rel="alternate" hreflang="sv" title="Svenska" href="../sv/"><link rel="alternate" hreflang="ta" title="தமிழ்" href="../ta/"><link rel="alternate" hreflang="te" title="తెలుగు" href="../te/"><link rel="alternate" hreflang="th" title="ไทย" href="../th/"><link rel="alternate" hreflang="tr" title="Türkçe" href="../tr/"><link rel="alternate" hreflang="uk" title="Українська" href="../uk/"><link rel="alternate" hreflang="ur" title="اردو" href="../ur/"><link rel="alternate" hreflang="vi" title="Tiếng Việt" href="../vi/"><link rel="alternate" hreflang="zh-Hans" title="简体中文" href="../zh-hans/"><link rel="alternate" hreflang="zh-Hant" title="繁體中文" href="../zh-hant/">
+
+    <link rel="alternate" hreflang="x-default" href="../">
+
+    <script defer src="../../languages.js"></script>
+  <link rel="stylesheet" href="/app-pages/_astro/index.uZMGfJPq.css"></head>
+  <body class="m-0 bg-[#f4f6f5] [font-family:'Hiragino_Maru_Gothic_ProN','Hiragino_Sans',sans-serif] font-semibold wrap-anywhere">
+    <main id="top">
+      <div class="sky [background:linear-gradient(#80d4ff,#bdeaff_55%,#f7f1e1_98%)]">
+        <header class="flex items-center justify-between py-[2.3%] px-[5.5%] text-[14px] relative z-2 max-w-[1240px] mx-auto [container-type:normal] flex-wrap gap-3 @max-[561px]:p-4">
+          <div class="flex items-center font-black text-[length:clamp(19px,3cqw,30px)] tracking-[0.04em] gap-[9px]">
+            <img class="w-[1.8em] rounded-[24%] shadow-[0_2px_0_#203b6025]" alt="" src="../icon.webp">Ikudoki
+          </div>
+          <a class="py-2 px-[15px] border border-[#203b6033] rounded-[30px] bg-[#ffffff70] max-[641px]:order-1 max-[641px]:m-auto max-[641px]:text-center @max-[561px]:text-[11px]" href="#garden">ಉದ್ಯಾನವನ್ನು ಅನ್ವೇಷಿಸಿ ↘</a>
+          <select class="box-border flex-none [max-inline-size:min(36vw,10.75rem)] [min-block-size:38px] m-0 border border-[#203b6033] text-[14px] leading-[1.45] [font-family:system-ui,sans-serif] text-inherit [text-overflow:ellipsis] cursor-pointer bg-[#ffffff75] rounded-[24px] px-3.5 font-[650] focus-visible:[outline:2px_solid_currentColor] focus-visible:[outline-offset:3px]" data-languages hidden aria-label="ಭಾಷೆ"></select>
+        </header>
+        <div class="flex items-center min-h-[clamp(355px,49cqw,570px)] py-[1%] px-[5.5%] relative max-w-[1240px] mx-auto [container-type:normal] @max-[561px]:flex-col @max-[561px]:text-center @max-[561px]:pt-[3%] @max-[561px]:px-[4%] @max-[561px]:pb-0">
+          <div class="relative z-1 w-[52%] @max-[561px]:w-full">
+            <span class="flex items-center gap-2 font-bold text-[length:clamp(11px,1.55cqw,16px)] leading-[normal] [font-family:system-ui] tracking-[0.04em] before:content-[''] before:w-[9px] before:h-[9px] before:bg-[#ffd83d] before:shadow-[2px_2px_#d9a81a] @max-[561px]:justify-center">iPhone · Apple Watch</span>
+            <h1 class="text-[length:clamp(34px,5.9cqw,78px)] not-lang-ja:text-[length:clamp(30px,4.25vw,59px)] @max-[561px]:text-[length:min(10cqw,48px)]">ನಿಮ್ಮ ಉದ್ಯಾನವು ಪ್ರತಿ ಹಂತದಲ್ಲೂ ಬೆಳೆಯುತ್ತದೆ.</h1>
+            <p>ಮೋಚಿ ಮೊಲದೊಂದಿಗೆ ನಡೆಯಿರಿ. ನಿಮ್ಮ ಸಾಮಾನ್ಯ ಮಾರ್ಗದಲ್ಲಿ ನೀವು ನಡೆಯುತ್ತಿದ್ದಂತೆ, ನಿಮ್ಮ ತೋಟದಲ್ಲಿ ಕ್ಯಾರೆಟ್ ಪ್ಯಾಚ್ ಮತ್ತು ಸ್ವಲ್ಪ ಕೊಳ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.</p>
+            <a class="flex items-center mt-[1.7em] bg-[#ffd83d] text-[#152842] shadow-[0_4px_#d9a81a] rounded-[15px] gap-6 w-fit py-[0.9em] px-[1.4em] text-[length:clamp(14px,1.95cqw,21px)] font-extrabold after:content-['↓'] after:[font-family:system-ui] active:[transform:translateY(3px)] active:shadow-none motion-safe:[transition:transform_0.2s] @max-[561px]:mt-4.5 @max-[561px]:mx-auto @max-[561px]:mb-0 motion-safe:hover:[transform:translateY(-2px)]" href="#more">ನಡೆಯಲು ಪ್ರಯತ್ನಿಸಿ</a>
+          </div>
+          <div class="relative w-[54%] my-0 mr-[-5%] ml-[-1%] @max-[561px]:w-[min(87%,360px)] @max-[561px]:my-0 @max-[561px]:mx-auto">
+            <i class="absolute w-[18%] h-[5%] bg-[#fffc] shadow-[0_4px_#e2f5ff] top-[16%] right-0 after:content-[''] after:absolute after:bg-white after:left-[34%] after:bottom-[180%] after:w-[28%] after:h-[60%] before:content-[''] before:absolute before:bg-white before:bottom-full before:left-[18%] before:w-[61%] before:h-[80%] motion-safe:[animation:drift_7s_ease-in-out_infinite_alternate]"></i>
+            <i class="absolute w-[18%] h-[5%] bg-[#fffc] shadow-[0_4px_#e2f5ff] right-0 left-[3%] top-[29%] [transform:scale(0.65)] after:content-[''] after:absolute after:bg-white after:left-[34%] after:bottom-[180%] after:w-[28%] after:h-[60%] before:content-[''] before:absolute before:bg-white before:bottom-full before:left-[18%] before:w-[61%] before:h-[80%] motion-safe:[animation:drift_7s_ease-in-out_infinite_alternate] motion-safe:[animation-delay:-4s]"></i>
+            <img class="block w-full relative h-auto [filter:drop-shadow(0_15px_12px_#43371318)]" alt="ಹೂವುಗಳಿಂದ ಕೂಡಿದ ಹಾದಿಯಲ್ಲಿ ಮೊಚಿ ಮೊಲ" fetchpriority="high" height="1024" src="../garden.webp" width="1024">
+          </div>
+        </div>
+      </div>
+      <section class="pt-[2%] px-[5.5%] pb-[5%] max-w-[1240px] mx-auto [container-type:normal] @max-[561px]:pt-0 @max-[561px]:px-[4%] @max-[561px]:pb-6" id="more">
+        <div class="text-center mt-0 mx-0 mb-[3%] @max-[561px]:mt-0 @max-[561px]:mx-0 @max-[561px]:mb-4.5">
+          <h2 class="mt-0 mx-0 mb-[0.3em] text-[length:clamp(21px,3.4cqw,40px)] text-center">ನೀವು ಇಂದು ಯಾವಾಗ ವಾಕಿಂಗ್ ಹೋಗುತ್ತೀರಿ?</h2>
+          <p class="@max-[561px]:text-[13px]">ನಡೆಯಲು ಪ್ರಯತ್ನಿಸಲು ಸಮಯವನ್ನು ಆರಿಸಿ.</p>
+        </div>
+        <div class="bg-white rounded-[24px] shadow-[0_5px_#203b6010] overflow-hidden">
+          <div class="weather flex items-center [background:linear-gradient(105deg,#c9f1ff,#8ad5fa)] py-[2%] px-[5%] relative overflow-hidden gap-[3%] text-[length:clamp(12px,1.8cqw,20px)] @max-[561px]:p-[5%]">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path>
+              <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path>
+            </svg>
+            <strong class="font-extrabold text-[5cqw] leading-[normal] [font-family:system-ui] @max-[561px]:text-[7cqw]">18°</strong>
+            <div class="max-[641px]:min-w-0">
+              <small class="block text-[0.82em] mb-[0.4em]">ಮಾದರಿ ಮುನ್ಸೂಚನೆ</small>
+              <span>ಸನ್ನಿ</span>
+            </div>
+            <img class="h-[143%] w-auto absolute right-[7%] top-0 @max-[561px]:right-[1%] @max-[561px]:h-[137%]" alt="ಕೆಂಪು ಸ್ಕಾರ್ಫ್ ಧರಿಸಿರುವ ಮೋಚಿ" src="../bunny.webp">
+          </div>
+          <div class="hours flex justify-around py-[2%] px-[3%] text-[length:clamp(11px,1.65cqw,20px)] [direction:ltr]" aria-label="ನಿರ್ಗಮನ ಸಮಯವನ್ನು ಆರಿಸಿ" role="group">
+            <button class="hour" aria-pressed="true">08:00<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path> <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path></svg>18°</button>
+            <button class="hour" aria-pressed="false">09:00<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path> <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path></svg>19°</button>
+            <button class="hour" aria-pressed="false">10:00<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524"></path> <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d"></path></svg>20°</button>
+            <button class="hour" aria-pressed="false">11:00<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M1 10h3V7h3V5h6v2h2v3h3v5H1z" fill="#3a98ce"></path> <path d="M2 9h3V6h3V4h5v2h2v3h4v4H2z" fill="#8ad5fa"></path></svg>21°</button>
+            <button class="hour" aria-pressed="false">12:00<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M1 10h3V7h3V5h6v2h2v3h3v5H1z" fill="#3a98ce"></path> <path d="M2 9h3V6h3V4h5v2h2v3h4v4H2z" fill="#8ad5fa"></path></svg>21°</button>
+          </div>
+          <div class="start flex items-center justify-between py-[4%] px-[5%] border-t border-t-[#e6ecea] gap-3 flex-wrap @max-[561px]:flex-col @max-[561px]:text-center @max-[561px]:pt-4.5 @max-[561px]:px-[5%] @max-[561px]:pb-6">
+            <div>
+              <h2 class="mt-0 mx-0 mb-[5px] text-[length:clamp(18px,2.9cqw,36px)]">ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಮೋಚಿಯೊಂದಿಗೆ ನಡೆಯಲು ಪ್ರಾರಂಭಿಸಿ.</h2>
+              <p class="text-[length:clamp(12px,1.6cqw,18px)]">ಮಾರ್ಗವನ್ನು ಯೋಜಿಸದೆ ಸಮಯ ಮತ್ತು ದೂರವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.</p>
+            </div>
+            <button class="flex items-center bg-[#ffd83d] text-[#152842] shadow-[0_4px_#d9a81a] rounded-[15px] w-fit py-[0.9em] px-[1.4em] text-[length:clamp(14px,1.95cqw,21px)] font-extrabold m-0 gap-2.5 whitespace-normal after:[font-family:system-ui] after:content-['›'] after:font-black active:[transform:translateY(3px)] active:shadow-none motion-safe:[transition:transform_0.2s] motion-safe:hover:[transform:translateY(-2px)]" aria-controls="demo">ನಡಿಗೆಗೆ ಹೋಗಿ</button>
+          </div>
+          <div class="py-[3%] px-[5%] text-[#176b60] bg-[#effaf5] text-[length:clamp(12px,1.8cqw,20px)]" data-cloudy="ಮೋಡ" data-duration="8 ನಿಮಿಷಗಳು" data-forecast="ಮಾದರಿ ಮುನ್ಸೂಚನೆ" data-rain="ಮಳೆ ಸಾಧ್ಯತೆ" data-reset="ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ" data-save="ದಾಖಲೆ ಉಳಿಸಿ" data-sunny="ಬಿಸಿಲು" data-walk="ಮೋಚಿಯೊಂದಿಗೆ ನೆರೆಹೊರೆಯ ಸುತ್ತಲೂ ನಡೆಯಿರಿ" data-welcome="ಮರಳಿ ಸ್ವಾಗತ! ನಿಮ್ಮ ಮೊದಲ ಹೂವು ಅರಳಿದೆ." id="demo" role="status"></div>
+          <small class="block pt-0 px-[5%] pb-[2em] text-[#536579] text-[length:clamp(11px,1.3vw,14px)] @max-[561px]:text-center @max-[561px]:px-[7%]">ಈ ಡೆಮೊ ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಪ್ರವೇಶಿಸುವುದಿಲ್ಲ ಅಥವಾ ನಿಮ್ಮ ನಡಿಗೆಯನ್ನು ಉಳಿಸುವುದಿಲ್ಲ.</small>
+        </div>
+      </section>
+      <section class="pt-[1%] px-[5.5%] pb-[6%] max-w-[1240px] mx-auto [container-type:normal] @max-[561px]:pt-0 @max-[561px]:px-[4%] @max-[561px]:pb-[8%]" id="garden">
+        <h2 class="text-[length:clamp(21px,3.4cqw,40px)] text-center mt-[3%] mx-0 mb-[4%] @max-[561px]:text-[5.8cqw]">
+          ಮೋಚಿಯೊಂದಿಗೆ ಸ್ವಲ್ಪ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ
+        </h2>
+        <div class="grid grid-cols-[repeat(3,1fr)] gap-[1.8cqw] @max-[561px]:grid-cols-[1fr] @max-[561px]:gap-3.5">
+          <article class="p-[2.4cqw] rounded-[18px] bg-paper shadow-[0_4px_var(--line)] border-2 border-[#eadfca] @max-[561px]:py-4 @max-[561px]:pr-3.5 @max-[561px]:pl-17 @max-[561px]:relative">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M9 9h2v6h2v-2h4v3h-3v2H6v-2H4v-4h3v2h2z" fill="#48ae68"></path>
+              <path d="M8 2h4v3h4v4h-4v3H8V9H4V5h4z" fill="#ff8278"></path>
+              <path d="M8 5h4v4H8z" fill="#ffd83d"></path>
+            </svg>
+            <h3 class="text-[length:clamp(15px,2.2cqw,26px)] mt-3 mx-0 mb-1.5 @max-[561px]:mt-0">
+              ನಿಮ್ಮ ಮೊದಲ ಹೂವು ಅರಳುತ್ತದೆ
+            </h3>
+            <p class="text-[length:clamp(14px,1.65cqw,18px)] leading-[1.8]">ಹೂವು ಅರಳಲು ನಿಮ್ಮ ಮೊದಲ ನಡಿಗೆಯನ್ನು ಉಳಿಸಿ. ಸಮಯವನ್ನು ಮಾತ್ರ ದಾಖಲಿಸುವ ನಡಿಗೆ ಕೂಡ.</p>
+          </article>
+          <article class="p-[2.4cqw] rounded-[18px] shadow-[0_4px_var(--line)] border-2 border-[#eadfca] bg-none bg-[#eef9f1] @max-[561px]:py-4 @max-[561px]:pr-3.5 @max-[561px]:pl-17 @max-[561px]:relative">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M9 7h2v8H9z M7 5h2v2H7z M11 5h2v2h-2z" fill="#203b60"></path>
+              <path d="M1 4h4v2h2v2h2v8H4v-2H3v-3H1z M19 4h-4v2h-2v2h-2v8h5v-2h1v-3h2z" fill="#58bef5"></path>
+            </svg>
+            <h3 class="text-[length:clamp(15px,2.2cqw,26px)] mt-3 mx-0 mb-1.5 @max-[561px]:mt-0">
+              ದೃಶ್ಯಾವಳಿ ಬದಲಾವಣೆಯನ್ನು ವೀಕ್ಷಿಸಿ
+            </h3>
+            <p class="text-[length:clamp(14px,1.65cqw,18px)] leading-[1.8]">ಒಟ್ಟು 500 ಮೀ ನಂತರ ಒಂದು ಚಿಟ್ಟೆ ಭೇಟಿ. ಒಂದು ಕ್ಯಾರೆಟ್ ಪ್ಯಾಚ್ 1 ಕಿಮೀ ಮತ್ತು ಕೊಳವು 3 ಕಿಮೀ ನಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.</p>
+          </article>
+          <article class="p-[2.4cqw] rounded-[18px] shadow-[0_4px_var(--line)] border-2 border-[#eadfca] bg-none bg-[#fff2e6] @max-[561px]:py-4 @max-[561px]:pr-3.5 @max-[561px]:pl-17 @max-[561px]:relative">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M3 4h6v1h2V4h6v13h-6v1H9v-1H3z" fill="#203b60"></path>
+              <path d="M2 2h6v1h1v12H2z M11 3h1V2h6v13h-7z" fill="#58bef5"></path>
+              <path d="M13 2h3v7l-1.5-1.5L13 9z" fill="#ffd83d"></path>
+            </svg>
+            <h3 class="text-[length:clamp(15px,2.2cqw,26px)] mt-3 mx-0 mb-1.5 @max-[561px]:mt-0">
+              ದಿನಚರಿಯನ್ನು ಇರಿಸಿ
+            </h3>
+            <p class="text-[length:clamp(14px,1.65cqw,18px)] leading-[1.8]">ನಿಮ್ಮ ದಿನದ ಫೋಟೋಗೆ ಟಿಪ್ಪಣಿಯನ್ನು ಸೇರಿಸಿ. ನಿಮ್ಮ ಮಾರ್ಗವನ್ನು ಹಿಂತಿರುಗಿ ನೋಡಿ ಮತ್ತು ಮೋಚಿ ಮನೆಗೆ ತಂದ ಸ್ಮಾರಕಗಳು.</p>
+          </article>
+        </div>
+      </section>
+      <section class="max-w-[1240px] mx-auto [container-type:normal] pt-0 px-[5.5%] pb-[6%] @max-[561px]:pb-[10%]">
+        <h2 class="mt-0 mx-0 mb-[1em] text-[length:clamp(21px,3.4cqw,40px)] text-center">ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು</h2>
+        <details class="mt-0 mx-auto mb-2.5 bg-white max-w-[850px] rounded-[16px] shadow-[0_3px_0_var(--line)]">
+          <summary class="cursor-pointer py-[1.3em] px-[1.5em] text-[length:clamp(14px,1.7cqw,19px)]">
+            ಸಣ್ಣ ನಡಿಗೆಯಲ್ಲೂ ನನ್ನ ತೋಟ ಬೆಳೆಯುತ್ತದೆಯೇ?
+          </summary>
+          <p class="pt-0 px-[1.5em] pb-[1.5em] text-[length:clamp(14px,1.6cqw,18px)]">ಹೌದು. ನಿಮ್ಮ ಮೊದಲ ರೆಕಾರ್ಡ್ ನಡಿಗೆ ಹೂವು ಅರಳುವಂತೆ ಮಾಡುತ್ತದೆ. ಅದರ ನಂತರ, ದೂರಗಳು ಹೆಚ್ಚಾಗುತ್ತವೆ, ಆದ್ದರಿಂದ ಪ್ರತಿದಿನ ಒಂದು ಸಣ್ಣ ನಡಿಗೆ ನಿಮ್ಮ ಉದ್ಯಾನವನ್ನು ಬೆಳೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.</p>
+        </details>
+        <details class="mt-0 mx-auto mb-2.5 bg-white max-w-[850px] rounded-[16px] shadow-[0_3px_0_var(--line)]">
+          <summary class="cursor-pointer py-[1.3em] px-[1.5em] text-[length:clamp(14px,1.7cqw,19px)]">
+            ನನ್ನ ಸ್ಥಳವನ್ನು ಹಂಚಿಕೊಳ್ಳದೆ ನಾನು ಪ್ರಾರಂಭಿಸಬಹುದೇ?
+          </summary>
+          <p class="pt-0 px-[1.5em] pb-[1.5em] text-[length:clamp(14px,1.6cqw,18px)]">ಸ್ಥಳ ಸೇವೆಗಳನ್ನು ಆಫ್ ಮಾಡುವ ಮೂಲಕ ನಿಮ್ಮ ನಡಿಗೆಯ ಸಮಯವನ್ನು ನೀವು ಮಾಡಬಹುದು. ನಿಮ್ಮ ದೂರ ಮತ್ತು ಮಾರ್ಗವನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲು ನೀವು ಬಯಸಿದರೆ ಸ್ಥಳ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ.</p>
+        </details>
+        <details class="mt-0 mx-auto mb-2.5 bg-white max-w-[850px] rounded-[16px] shadow-[0_3px_0_var(--line)]">
+          <summary class="cursor-pointer py-[1.3em] px-[1.5em] text-[length:clamp(14px,1.7cqw,19px)]">
+            ನಾನು ನನ್ನ ಆಪಲ್ ವಾಚ್ ಅನ್ನು ಬಳಸಬಹುದೇ?
+          </summary>
+          <p class="pt-0 px-[1.5em] pb-[1.5em] text-[length:clamp(14px,1.6cqw,18px)]">ನಿಮ್ಮ ಮಣಿಕಟ್ಟಿನಿಂದ ನಡೆಯಲು ಪ್ರಾರಂಭಿಸಿ. ನೀವು ಪೂರ್ಣಗೊಳಿಸಿದಾಗ ಮತ್ತು ಉಳಿಸಿದಾಗ, ನಿಮ್ಮ ಜೋಡಿಯಾಗಿರುವ ಐಫೋನ್‌ಗೆ ರೆಕಾರ್ಡ್ ವರ್ಗಾವಣೆಯಾಗುತ್ತದೆ.</p>
+        </details>
+      </section>
+      <footer class="flex items-center justify-between py-[2.3%] px-[5.5%] relative z-2 border-t border-t-line text-[11px] max-w-[1240px] mx-auto [container-type:normal] max-[641px]:flex-wrap max-[641px]:gap-3.5">© Ikudoki<a href="../support/">ಬೆಂಬಲ</a><a href="../privacy/">ಗೌಪ್ಯತೆ</a><a href="#top">ಮೇಲಕ್ಕೆ ಹಿಂತಿರುಗಿ ↑</a></footer>
+    </main>
+    <script src="../walk.js"></script>
+  </body>
 </html>

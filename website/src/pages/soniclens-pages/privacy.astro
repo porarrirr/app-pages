@@ -1,0 +1,412 @@
+---
+import '../../styles/soniclens-pages.css';
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f7f5ee" />
+    <meta name="apple-itunes-app" content="app-id=6811630829" />
+    <title>SonicLens — プライバシーポリシー</title>
+    <meta
+      name="description"
+      content="SonicLens プライバシーポリシー — 端末内音楽解析。アカウント・アップロード・トラッキングなし。"
+    />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+  </head>
+  <body data-page="privacy">
+    <header class="topbar wrap flex items-center justify-between flex-wrap gap-x-8 gap-y-2 max-[761px]:min-h-0 max-[761px]:[padding-block:10px_0] max-[761px]:gap-y-0 max-[761px]:gap-x-2.5 max-[1001px]:gap-x-5">
+      <a
+        class="flex items-center gap-[9px] text-[1.63rem] font-black tracking-[-.055em] leading-[1.2] whitespace-nowrap max-[761px]:text-[1.4rem] max-[761px]:gap-[7px]"
+        href="./"
+        dir="ltr"
+      ><svg class="text-signal max-[761px]:w-6 max-[761px]:h-[23px]" width="29" height="26" viewBox="0 0 29 26" fill="currentColor" aria-hidden="true"><path d="M0 8h4v10H0zM6.2 4h4v18h-4zM12.4 0h4v26h-4zM18.6 4h4v18h-4zM24.8 8h4v10h-4z" /></svg>SonicLens</a>
+      <nav class="flex items-center gap-[.5rem_clamp(16px,2.4vw,40px)] flex-wrap ms-auto max-[371px]:gap-x-3 max-[761px]:order-3 max-[761px]:basis-full max-[761px]:gap-x-4.5 max-[761px]:gap-y-0">
+        <a class="max-[761px]:text-[.83rem]" href="./#results" data-i18n="results">解析結果</a>
+        <a class="max-[761px]:text-[.83rem]" href="support.html" data-i18n="footerSupport">サポート</a>
+        <a
+          class="max-[761px]:text-[.83rem]"
+          href="privacy.html"
+          aria-current="page"
+          data-i18n="footerPrivacy"
+        >プライバシー</a>
+      </nav>
+      <label class="language flex items-center relative text-[.89rem] font-semibold min-h-11 gap-2 max-w-[min(14rem,100%)] min-w-0 overflow-hidden hover:text-action max-[761px]:max-w-[42%] max-[761px]:text-[.84rem] focus-within:[outline:3px_solid_var(--action)] focus-within:[outline-offset:3px] max-[1001px]:max-w-39.5">{' '}
+        <svg
+          class="w-4.5 pointer-events-none"
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="22"
+          height="22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="9.5" />
+          <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+          <path d="M3 12h18" />
+        </svg>
+        <span
+          class="whitespace-nowrap [text-overflow:ellipsis] overflow-hidden"
+          dir="auto"
+          aria-hidden="true"
+        >日本語</span>
+        <select class="min-w-0" id="langSelect" dir="auto" aria-label="言語">
+          <option value="ja">日本語</option>
+        </select>
+        <svg
+          class="pointer-events-none w-[15px]"
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="22"
+          height="22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m6 9 6 6 6-6" />
+        </svg>{' '}</label>
+    </header>
+    <main class="document wrap max-w-[900px] pb-22">
+      <section class="pt-[clamp(42px,6vw,75px)] px-0 pb-9.5">
+        <p
+          class="font-[730] flex items-center gap-2.5 before:content-[''] before:w-6.5 before:h-1 before:bg-signal"
+          data-i18n="eyebrow"
+        >
+          プライバシーポリシー
+        </p>
+        <h1 class="text-[length:clamp(2.1rem,4.5vw,3.9rem)] my-4.5 mx-0 max-w-[22em]" data-i18n="title">
+          音源はお使いの端末に保存されます。
+        </h1>
+        <p
+          class="text-muted text-[length:clamp(1.04rem,1.42vw,1.21rem)] leading-[1.85] text-pretty max-w-[65ch] max-[761px]:text-[1rem]"
+          data-i18n="lead"
+        >
+          音源と解析結果は端末に保存し、開発者のサーバーには送りません。書き出し先やOSのバックアップはご自身で管理できます。
+        </p>
+      </section>
+      <nav class="page-nav max-[761px]:grid max-[761px]:grid-cols-[repeat(2,1fr)]">
+        <a class="max-[761px]:[border-inline-start:0] max-[761px]:ps-0" href="support.html"><small class="text-muted [grid-column:1_/_-1] font-medium text-[.78rem]" data-i18n="navSupportHint">お困りのときは</small>
+          <span data-i18n="navSupport">サポート</span></a>
+        <a class="[border-inline-start:1px_solid_var(--line)]" href="#summary"><small class="text-muted [grid-column:1_/_-1] font-medium text-[.78rem]" data-i18n="navSumHint">ポイント</small>
+          <span data-i18n="navSum">概要</span></a>
+        <a
+          class="[border-inline-start:1px_solid_var(--line)] max-[761px]:[border-inline-start:0] max-[761px]:ps-0"
+          href="#contact"
+        ><small class="text-muted [grid-column:1_/_-1] font-medium text-[.78rem]" data-i18n="navContactHint">お問い合わせ</small>
+          <span data-i18n="navContact">連絡先</span></a>
+      </nav>
+      <section class="card my-12" id="summary">
+        <h2 class="text-[1.24rem] font-[740] leading-[1.5] tracking-[-.02em]" data-i18n="metaTitle">
+          基本情報
+        </h2>
+        <ul class="meta-list list-none p-0 mt-4">
+          <li>
+            <span class="k" data-i18n="metaAppK">アプリ名</span>
+            <span class="v" data-i18n="metaAppV">SonicLens</span>
+          </li>
+          <li>
+            <span class="k" data-i18n="metaBundleK">Bundle ID</span>
+            <span class="v font-normal text-[.95rem] leading-[1.55] [font-family:ui-monospace,monospace]">com.kaihatu.musicanalysis</span>
+          </li>
+          <li>
+            <span class="k" data-i18n="metaEffectiveK">発効日</span>
+            <span class="v font-normal text-[.95rem] leading-[1.55] [font-family:ui-monospace,monospace]">2026-09-14</span>
+          </li>
+          <li>
+            <span class="k" data-i18n="metaUpdatedK">最終更新</span>
+            <span class="v font-normal text-[.95rem] leading-[1.55] [font-family:ui-monospace,monospace]">2026-12-14</span>
+          </li>
+          <li>
+            <span class="k" data-i18n="metaOwnerK">提供者</span>
+            <span class="v" data-i18n="metaOwnerV">SonicLens 開発者（個人開発）</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <p data-i18n="shortSummary">
+            収集する個人情報はありません。解析は端末内で完結し、音源・解析結果・履歴を当方サーバーへ送信する機能は実装していません。広告SDK・解析SDK・トラッキングSDKも利用していません。
+          </p>
+        </div>
+      </section>
+      <nav class="toc grid grid-cols-[1fr_1fr] gap-x-9 max-[761px]:grid-cols-[1fr]">
+        <a href="#s1" data-i18n="toc1">1. 概要</a>
+        <a href="#s2" data-i18n="toc2">2. 収集する情報</a>
+        <a href="#s3" data-i18n="toc3">3. 音源と解析データ</a>
+        <a href="#s4" data-i18n="toc4">4. 端末内での保存</a>
+        <a href="#s5" data-i18n="toc5">5. 第三者提供</a>
+        <a href="#s6" data-i18n="toc6">6. アナリティクス広告</a>
+        <a href="#s7" data-i18n="toc7">7. お子様の利用</a>
+        <a href="#s8" data-i18n="toc8">8. あなたの権利</a>
+        <a href="#s9" data-i18n="toc9">9. セキュリティ</a>
+        <a href="#s10" data-i18n="toc10">10. 国際的な移転</a>
+        <a href="#s11" data-i18n="toc11">11. 免責事項</a>
+        <a href="#s12" data-i18n="toc12">12. ポリシーの変更</a>
+        <a href="#s13" data-i18n="toc13">13. 準拠法</a>
+        <a href="#contact" data-i18n="toc14">連絡先</a>
+      </nav>
+      <h2 class="section-label" id="s1" data-i18n="s1Title">
+        1. 本ポリシーの範囲
+      </h2>
+      <section class="card">
+        <p data-i18n="s1p1">
+          このプライバシーポリシー（以下「本ポリシー」）は、iOS
+          アプリ「SonicLens」（以下「本アプリ」）の利用における、開発者（以下「当方」）の情報の取扱いについて説明するものです。
+        </p>
+        <p data-i18n="s1p2">
+          本アプリは、iPhone
+          端末に保存されている音楽ファイルを選択し、端末上でテンポ・キー・曲構成・楽器・ラウドネス等を解析するツールです。解析の計算はすべて端末上で行われ、結果も端末内に保存されます。
+        </p>
+        <p data-i18n="s1p3">
+          本ポリシーは本アプリにのみ適用されます。あなたが自ら別のサービスへ書き出したファイルや、iCloud
+          等の外部バックアップ、App Store 自体の取扱いには適用されません。
+        </p>
+      </section>
+      <h2 class="section-label" id="s2" data-i18n="s2Title">
+        2. 当方が収集する情報
+      </h2>
+      <section class="card">
+        <p data-i18n="s2p1">
+          当方は、本アプリの利用に伴って、あなたの氏名・メールアドレス・位置情報・連絡先・広告ID・利用統計・音源ファイル・解析結果を、当方のサーバーへ収集・送信・保存することはありません。
+        </p>
+        <p data-i18n="s2p2">
+          本アプリはアカウント登録、ログイン、クラウド同期、プッシュ通知のためのサーバ連携を実装していません。分析・広告・行動計測のための第三者
+          SDK も組み込んでいません。
+        </p>
+        <p data-i18n="s2p3">
+          もしあなたがサポートのため自発的にメールを送った場合、そのメールに書かれた内容とヘッダ情報（差出アドレス等）は、返信と対応のためにのみ、当方が管理するメールボックスに一時的に保持されることがあります。それ以外の目的では利用しません。本アプリ本体の動作とは独立した、任意の連絡行為です。
+        </p>
+      </section>
+      <h2 class="section-label" id="s3" data-i18n="s3Title">
+        3. 音源ファイルと解析データ
+      </h2>
+      <section class="card">
+        <p data-i18n="s3p1">
+          あなたが本アプリに読み込ませた音源ファイルは、解析の対象として端末上で扱われます。解析のために、アプリが一時的または永続的にファイルの一部／全部をアプリの保存領域へコピーすることがあります。これはすべて端末内で完結します。
+        </p>
+        <p data-i18n="s3p2">
+          解析結果（BPM、キー、区間情報、楽器アクティビティ、ラウドネス等）も、履歴として端末内に保存されます。結果は
+          JSON
+          としてあなた自身の操作で書き出すことができ、書き出した先（Files、AirDrop、共有先アプリ等）の取扱いは、その先のサービスの規約に従います。
+        </p>
+        <p data-i18n="s3p3">
+          DRM
+          で保護されたコンテンツは解析できません。権利のない音源を本アプリへ読み込ませ、解析・複製・公開することは、著作権その他の法令に抵触するおそれがあります。利用者は、読み込ませる音源について適切な権利を有することを自己の責任で確認してください。
+        </p>
+        <div class="callout">
+          <p data-i18n="s3callout">
+            当方は、あなたの音源の中身（曲名・アーティスト・音そのもの）を、本アプリを通じて取得・閲覧・保有することを意図していません。また、技術的にも取得経路を設けていません。
+          </p>
+        </div>
+      </section>
+      <h2 class="section-label" id="s4" data-i18n="s4Title">
+        4. 端末内での保存と削除
+      </h2>
+      <section class="card">
+        <p data-i18n="s4p1">
+          解析履歴および保存された音源コピーは、原則として iOS
+          のアプリサンドボックス内に置かれます。このデータは、あなたの端末のiCloudバックアップ等、iOS
+          が通常バックアップ対象とする領域に含まれる可能性があります。バックアップの管理は iOS
+          標準の設定に従ってください。
+        </p>
+        <p data-i18n="s4p2">
+          本アプリ内のライブラリから、個々の曲を削除できます。削除すると、その曲の解析結果と、アプリが保持する音源コピーは端末から取り除かれます。この操作は取り消せません。
+        </p>
+        <p data-i18n="s4p3">
+          アプリをアンインストールすると、アプリサンドボックス内のデータの多くは削除されます。端末やバックアップの仕様により、完全に消えない残骸が残る場合もあります。確実に消したい場合は、先にアプリ内で削除し、その後アンインストールし、必要に応じて端末側のバックアップも確認してください。
+        </p>
+      </section>
+      <h2 class="section-label" id="s5" data-i18n="s5Title">
+        5. 第三者への提供
+      </h2>
+      <section class="card">
+        <p data-i18n="s5p1">
+          当方は、本アプリの運用上取得しうる情報を、販売・貸与・共有することはありません。そもそも第2条のとおり、当方サーバーへ収集していません。
+        </p>
+        <p data-i18n="s5p2">
+          ただし、次の場合を除きます。(a) あなたの事前の同意があるとき、(b)
+          法令に基づき行政機関・司法機関等から適法な開示請求があったとき、(c)
+          人の生命・身体または財産の保護のために必要で、本人の同意を得ることが困難なとき。
+        </p>
+        <p data-i18n="s5p3">iOSやApp Storeによる情報の取扱いはAppleの方針に従います。</p>
+      </section>
+      <h2 class="section-label" id="s6" data-i18n="s6Title">
+        6. アナリティクス・広告・トラッキング
+      </h2>
+      <section class="card">
+        <p data-i18n="s6p1">
+          本アプリは、第三者のモバイルアナリティクス、広告ネットワーク、行動トラッキング、クッキー相当の識別子送信、SDK
+          経由のデータ送信を組み込んでいません。
+        </p>
+        <p data-i18n="s6p2">
+          「App Tracking
+          Transparency」等の追跡許可ダイアログを表示する機能は、現時点で実装していません。今後トラッキングを導入する場合は、このポリシーを改定し、可能であればアプリ内でも明示します。
+        </p>
+        <p data-i18n="s6p3">
+          Apple が App Store で提供する、開発者が任意で見る集計情報（ダウンロード数等のリポート）は、Apple
+          側の統計であり、当方が本アプリから個々の利用者を識別して取得するものではありません。
+        </p>
+      </section>
+      <h2 class="section-label" id="s7" data-i18n="s7Title">
+        7. お子様のプライバシー
+      </h2>
+      <section class="card">
+        <p data-i18n="s7p1">
+          本アプリは、13歳未満（または各国法で定める同意年齢未満）のお子様を対象として設計・販売していません。お子様が保護者の同意なく本アプリを利用した場合、判明次第、連絡いただければ可能な範囲で対応します。
+        </p>
+        <p data-i18n="s7p2">
+          当方は、年齢を確認する仕組みも、お子様から意図的に個人情報を収集する機能も実装していません。
+        </p>
+        <p data-i18n="s7p3">
+          COPPA
+          等の特別な法令が適用される地域では、その法令の要求に反して情報収集を行うことは、現時点で想定していません。
+        </p>
+      </section>
+      <h2 class="section-label" id="s8" data-i18n="s8Title">
+        8. あなたの権利
+      </h2>
+      <section class="card">
+        <p data-i18n="s8p1">
+          当方は原則としてあなたの個人情報を保有していないため、開示・訂正・削除（GDPR / CCPA /
+          個人情報保護法等）を当方に対して行使できる対象データは、通常ありません。
+        </p>
+        <p data-i18n="s8p2">
+          それでも、サポートメール経由で当方が保有しうる連絡記録について、開示・削除等を希望される場合は、本人確認ができる範囲で合理的に対応します。法定の権利行使は、その法令が適用される場合に限って認められます。
+        </p>
+        <p data-i18n="s8p3">
+          端末内に保存された解析履歴・音源コピーについては、本アプリの削除機能、または iOS
+          のアプリ削除によって、あなた自身が管理できます。
+        </p>
+      </section>
+      <h2 class="section-label" id="s9" data-i18n="s9Title">
+        9. セキュリティ
+      </h2>
+      <section class="card">
+        <p data-i18n="s9p1">
+          本アプリは、iOS の標準的なサンドボックス機構と、Apple
+          が提供するフレームワークのセキュリティ境界に依存します。追加の独自暗号化層を、保存データに対して独自に実装しているわけではありません。
+        </p>
+        <p data-i18n="s9p2">
+          端末そのものの紛失・盗難・他人による使用、画面共有、越獄（ジェイルブレイク）、脆弱なパスコード、バックアップの露出などは、あなたの管理下の問題です。生体認証やパスコードによるロックは、iOS
+          側の設定で有効にしてください。
+        </p>
+        <p data-i18n="s9p3">
+          インターネット送信を行わないこととセキュリティは同義ではありません。万一将来、通信機能を追加する場合、本ポリシーを改定し、その旨を明示します。
+        </p>
+      </section>
+      <h2 class="section-label" id="s10" data-i18n="s10Title">
+        10. 国際的なデータ移転
+      </h2>
+      <section class="card">
+        <p data-i18n="s10p1">
+          現時点では、音源や解析結果を国境を越えて当方が送受信することはありません。したがって、GDPR
+          が想定する第三国移転の枠組みが、本アプリの本体機能には通常適用されません。
+        </p>
+        <p data-i18n="s10p2">
+          あなたが自発的に送るサポートメールは、当方が利用するメールサービスのサーバー所在地に応じて、国外で処理・保管される可能性があります。その場合も、返信対応の目的に限られます。
+        </p>
+        <p data-i18n="s10p3">
+          今後、クラウド同期やアカウント機能を導入する場合は、移転先・保護措置を含めて本ポリシーを改定します。
+        </p>
+      </section>
+      <h2 class="section-label" id="s11" data-i18n="s11Title">
+        11. 免責事項（重要）
+      </h2>
+      <section class="card">
+        <p>§§ 11–13 · 改定公表 / Published 2026-12-14 · 適用予定 / Effective 2027-01-14 · <a href="https://github.com/porarrirr/app-pages/tree/6857831/soniclens-pages/assets/locales">旧版 / Previous</a></p>
+        <p data-i18n="s11p1">
+          解析結果は参考情報です。録音環境や音源によって誤差が生じます。正確性や特定目的への適合性を保証しません。
+        </p>
+        <p data-i18n="s11p2">
+          開発者の軽過失による債務不履行または不法行為の場合に限り、賠償範囲を現実に生じた直接かつ通常の損害に限ります。開発者、代表者または使用者の故意・重過失、生命・身体への損害、法令上制限できない責任には、いずれの制限も適用しません。
+        </p>
+        <p data-i18n="s11p3">
+          本アプリは、医療・法律・安全・航空・原子力・その他の重大な意思決定や、有償の納品物の唯一の根拠として利用することを意図していません。最終判断は必ずあなた自身が行ってください。
+        </p>
+        <div class="callout">
+          <p data-i18n="s11callout">
+            本ポリシーは、当方が現時点で実装している事実関係を記述するものです。法的助言ではありません。適用法令により、本ポリシーの一部が無効となる場合、その部分以外はなお有効として解釈されます。
+          </p>
+        </div>
+      </section>
+      <h2 class="section-label" id="s12" data-i18n="s12Title">
+        12. ポリシーの変更
+      </h2>
+      <section class="card">
+        <p data-i18n="s12p1">
+          利用者一般の利益に適合する場合、または契約の目的に反せず、必要性・内容などに照らして合理的な場合に、変更内容と効力発生日を事前に周知して変更します。それ以外の変更は個別に合意を得ます。
+        </p>
+        <p data-i18n="s12p2">重要な変更の適用日をこのページに掲載します。</p>
+        <p data-i18n="s12p3">法令上必要な場合、個人情報の新たな利用に先立ち、別途同意を得ます。</p>
+      </section>
+      <h2 class="section-label" id="s13" data-i18n="s13Title">
+        13. 準拠法および管轄
+      </h2>
+      <section class="card">
+        <p data-i18n="s13p1">
+          本ポリシーは、日本法に準拠し、日本法に従って解釈されます。ただし、強行法規により、あなたの居住地の消費者保護法規が優先する場合は、その範囲でそちらが適用されます。
+        </p>
+        <p data-i18n="s13p2">
+          紛争はまず誠実に協議し、解決できない場合は法令により管轄権を有する裁判所で解決します。
+        </p>
+        <p data-i18n="s13p3">
+          日本語を原文とし、翻訳との差異は利用者の法定の権利を妨げない範囲で日本語に基づき解釈します。
+        </p>
+      </section>
+      <h2 class="section-label" id="contact" data-i18n="cTitle">
+        お問い合わせ
+      </h2>
+      <section class="card">
+        <h2 class="text-[1.24rem] font-[740] leading-[1.5] tracking-[-.02em]" data-i18n="cHeading">
+          プライバシーに関する連絡先
+        </h2>
+        <p class="mt-3" data-i18n="cBody">
+          本ポリシー、情報の取扱い、削除要望その他についてのお問い合わせは、下記メールアドレスまでお願いします。件名に「Privacy」と入れていただけると分かりやすいです。
+        </p>
+        <div class="contact-row flex items-center max-[761px]:items-stretch max-[761px]:flex-col">
+          <a
+            class="btn hover:bg-none hover:bg-[#ff794b]"
+            id="mailLink"
+            href="mailto:musicbunseiki@rarari.org?subject=%5BSonicLens%5D%20Privacy"
+          ><span data-i18n="cEmailLabel">メールで問い合わせる</span></a>
+          <a class="btn btn-ghost hover:bg-none hover:bg-[#e9e6dd]" href="support.html"><span data-i18n="cSupportLink">サポートページ</span></a>
+        </div>
+        <p class="font-normal text-[.95rem] leading-[1.55] [font-family:ui-monospace,monospace]" dir="ltr">
+          <a class="underline underline-offset-[4px]" href="mailto:musicbunseiki@rarari.org">musicbunseiki@rarari.org</a>
+        </p>
+        <p class="text-muted text-[.93rem]" data-i18n="cNote">
+          法令に基づくご請求には必要に応じて本人確認のうえ対応します。
+        </p>
+      </section>
+    </main>
+    <footer class="wrap border-t border-t-ink [padding-block:30px_42px]">
+      <div class="footer-top flex items-center justify-between flex-wrap gap-x-8 gap-y-2 max-[761px]:mb-2 max-[761px]:gap-x-5.5 max-[761px]:gap-y-2.5 max-[1001px]:gap-x-5">
+        <a
+          class="flex items-center gap-[9px] font-black tracking-[-.055em] leading-[1.2] whitespace-nowrap text-[1.34rem] max-[761px]:gap-[7px]"
+          href="./"
+          dir="ltr"
+        ><svg class="text-signal w-6 max-[761px]:h-[23px]" width="29" height="26" viewBox="0 0 29 26" fill="currentColor" aria-hidden="true"><path d="M0 8h4v10H0zM6.2 4h4v18h-4zM12.4 0h4v26h-4zM18.6 4h4v18h-4zM24.8 8h4v10h-4z" /></svg>SonicLens</a>
+        <nav class="flex items-center gap-[.5rem_clamp(16px,2.4vw,40px)] flex-wrap ms-auto max-[761px]:ms-0 max-[761px]:gap-x-5 max-[761px]:gap-y-0.5">
+          <a class="max-[761px]:text-[.84rem]" href="./" data-i18n="footerHome">ホーム</a>
+          <a class="max-[761px]:text-[.84rem]" href="support.html" data-i18n="footerSupport">サポート</a>
+          <a class="max-[761px]:text-[.84rem]" href="privacy.html" data-i18n="footerPrivacy">プライバシー</a>
+        </nav>
+      </div>
+      <p class="text-muted text-[.8rem] mt-1.5 max-[761px]:text-[.75rem]" data-i18n="footerApple">
+        Apple および App Store は Apple Inc. の商標です。SonicLens は Apple Inc.
+        とは独立した開発者が提供するアプリです。
+      </p>
+      <p class="text-muted text-[.8rem] mt-1.5 max-[761px]:text-[.75rem]" data-i18n="footerCopy">
+        © 2026 SonicLens · 最終更新 2026-12-14
+      </p>
+    </footer>
+    <script is:inline src="assets/i18n.js?v=2"></script>
+  </body>
+</html>

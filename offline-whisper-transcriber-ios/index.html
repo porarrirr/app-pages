@@ -1,575 +1,732 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Whisper: Offline Transcription — On-device speech-to-text for iPhone and iPad</title>
-<meta name="description" content="A free iPhone and iPad app that transcribes recordings, audio files and videos on your device with Whisper. No ads, no in-app purchases, no account.">
-<link rel="canonical" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Whisper: Offline Transcription — On-device speech-to-text for iPhone and iPad</title>
+    <meta name="description" content="A free iPhone and iPad app that transcribes recordings, audio files and videos on your device with Whisper. No ads, no in-app purchases, no account.">
+    <link rel="canonical" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
+    <link rel="alternate" hreflang="en" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/"><link rel="alternate" hreflang="ja" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ja/"><link rel="alternate" hreflang="zh-Hans" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hans/"><link rel="alternate" hreflang="zh-Hant" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hant/"><link rel="alternate" hreflang="ko" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ko/"><link rel="alternate" hreflang="es" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/es/"><link rel="alternate" hreflang="fr" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/fr/"><link rel="alternate" hreflang="de" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/de/"><link rel="alternate" hreflang="it" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/it/"><link rel="alternate" hreflang="pt-BR" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pt-br/"><link rel="alternate" hreflang="ru" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/"><link rel="alternate" hreflang="bn-BD" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/bn/"><link rel="alternate" hreflang="gu-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/gu/"><link rel="alternate" hreflang="hi" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/hi/"><link rel="alternate" hreflang="kn-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/kn/"><link rel="alternate" hreflang="ml-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ml/"><link rel="alternate" hreflang="mr-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mr/"><link rel="alternate" hreflang="or-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/or/"><link rel="alternate" hreflang="pa-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pa/"><link rel="alternate" hreflang="ta-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ta/"><link rel="alternate" hreflang="te-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/te/"><link rel="alternate" hreflang="ur-PK" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ur/"><link rel="alternate" hreflang="ne" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ne/"><link rel="alternate" hreflang="mai" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mai/"><link rel="alternate" hreflang="ks" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ks/">
 
-<link rel="alternate" hreflang="en" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
-<link rel="alternate" hreflang="ja" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ja/">
-<link rel="alternate" hreflang="zh-Hans" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hans/">
-<link rel="alternate" hreflang="zh-Hant" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/zh-hant/">
-<link rel="alternate" hreflang="ko" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ko/">
-<link rel="alternate" hreflang="es" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/es/">
-<link rel="alternate" hreflang="fr" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/fr/">
-<link rel="alternate" hreflang="de" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/de/">
-<link rel="alternate" hreflang="it" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/it/">
-<link rel="alternate" hreflang="pt-BR" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pt-br/">
-<link rel="alternate" hreflang="ru" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ru/">
-<link rel="alternate" hreflang="bn-BD" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/bn/">
-<link rel="alternate" hreflang="gu-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/gu/">
-<link rel="alternate" hreflang="hi" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/hi/">
-<link rel="alternate" hreflang="kn-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/kn/">
-<link rel="alternate" hreflang="ml-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ml/">
-<link rel="alternate" hreflang="mr-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mr/">
-<link rel="alternate" hreflang="or-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/or/">
-<link rel="alternate" hreflang="pa-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/pa/">
-<link rel="alternate" hreflang="ta-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ta/">
-<link rel="alternate" hreflang="te-IN" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/te/">
-<link rel="alternate" hreflang="ur-PK" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ur/">
-<link rel="alternate" hreflang="ne" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ne/">
-<link rel="alternate" hreflang="mai" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/mai/">
-<link rel="alternate" hreflang="ks" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/ks/">
-<link rel="alternate" hreflang="x-default" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
+    <link rel="alternate" hreflang="x-default" href="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
+    <meta name="theme-color" content="#e9eae6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+    <meta name="apple-itunes-app" content="app-id=6771686580">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Whisper: Offline Transcription">
+    <meta property="og:title" content="Whisper: Offline Transcription — On-device speech-to-text">
+    <meta property="og:description" content="Record or import audio and video, then turn speech into text on your iPhone or iPad. Free, with no ads or in-app purchases.">
+    <meta property="og:url" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Whisper: Offline Transcription">
+    <meta name="twitter:description" content="On-device speech-to-text for iPhone and iPad. Free, no ads, no in-app purchases.">
+    <meta name="twitter:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
 
-<meta name="theme-color" content="#e9eae6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
-<meta name="apple-itunes-app" content="app-id=6771686580">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Whisper: Offline Transcription">
-<meta property="og:title" content="Whisper: Offline Transcription — On-device speech-to-text">
-<meta property="og:description" content="Record or import audio and video, then turn speech into text on your iPhone or iPad. Free, with no ads or in-app purchases.">
-<meta property="og:url" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/">
-<meta property="og:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Whisper: Offline Transcription">
-<meta name="twitter:description" content="On-device speech-to-text for iPhone and iPad. Free, no ads, no in-app purchases.">
-<meta name="twitter:image" content="https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/og-image.png">
-<link rel="stylesheet" href="assets/css/site.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Whisper: Offline Transcription",
-  "alternateName": ["Whisper Transcriber", "Whisper文字起こし"],
-  "url": "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/",
-  "image": "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/icon-512.png",
-  "screenshot": [
-    "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/screen-result.jpg",
-    "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/screen-home.jpg",
-    "https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/screen-history.jpg"
-  ],
-  "description": "An iPhone and iPad app that transcribes microphone recordings, audio files and videos on the device using Whisper (whisper.cpp). Exports TXT, CSV, JSON and SRT.",
-  "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
-  "applicationCategory": "ProductivityApplication",
-  "installUrl": "https://apps.apple.com/app/id6771686580",
-  "downloadUrl": "https://apps.apple.com/app/id6771686580",
-  "inLanguage": ["en", "ja", "zh-Hans", "zh-Hant", "ko", "es", "fr", "de", "it", "pt-BR", "ru", "bn-BD", "gu-IN", "hi", "kn-IN", "ml-IN", "mr-IN", "or-IN", "pa-IN", "ta-IN", "te-IN", "ur-PK", "ne", "mai", "ks"],
-  "isAccessibleForFree": true,
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "porarrirr" }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Is the app free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. At the moment every feature is free to use. The app has no ads, no in-app purchases, no subscriptions and no account sign-up."}},
-    {"@type": "Question", "name": "Does it work without an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Whisper Base is bundled with the app, so you can start transcribing offline right after downloading it. An internet connection is only needed if you want to download additional models or check for updates."}},
-    {"@type": "Question", "name": "Is my audio uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "Whisper transcription runs on your device, and the app does not send audio or transcripts to the developer. If you turn on the optional Private Cloud Compute setting for Apple Intelligence, transcript text and your question are processed by Apple. That option is off by default."}},
-    {"@type": "Question", "name": "Which file formats can I import and export?", "acceptedAnswer": {"@type": "Answer", "text": "You can import common audio and video files such as M4A, WAV, MP3, MP4 and MOV from Files or Photos. Transcripts can be exported as TXT, CSV, JSON or SRT subtitles."}},
-    {"@type": "Question", "name": "How accurate is it?", "acceptedAnswer": {"@type": "Answer", "text": "Accuracy depends on the model, language, audio quality, background noise and speaking style. Larger models tend to be more accurate but slower. Please check important transcripts against the original audio."}},
-    {"@type": "Question", "name": "Which languages are supported?", "acceptedAnswer": {"@type": "Answer", "text": "You can choose automatic detection or one of 18 languages, including English, Japanese, Chinese, Korean, Spanish, French, German and more. The app interface is available in 25 languages."}}
-  ]
-}
-</script>
-<link rel="stylesheet" href="../showcase.css">
-<script src="assets/transcript.js" defer></script>
-<script src="../preview.js" defer></script>
-</head>
-<body data-showcase="whisper">
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="./" aria-label="Whisper: Offline Transcription home">
-      <img src="assets/img/icon-180.png" alt="" width="32" height="32">
-      <span><b>Whisper</b> <span class="brand-sub">Offline Transcription</span></span>
-    </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav class="nav" id="nav" aria-label="Main">
-      <a href="#features">Features</a>
-      <a href="#all-features">All features</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#faq">FAQ</a>
-      <a href="support.html">Support</a>
-
-      <details class="lang-switch">
-        <summary><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"/></svg><span class="sr-only">Language: English</span><span aria-hidden="true">EN</span></summary>
-        <ul>
-          <li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li>
-          <li><a href="ja/" hreflang="ja" lang="ja">日本語</a></li>
-          <li><a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
-          <li><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
-          <li><a href="ko/" hreflang="ko" lang="ko">한국어</a></li>
-          <li><a href="es/" hreflang="es" lang="es">Español</a></li>
-          <li><a href="fr/" hreflang="fr" lang="fr">Français</a></li>
-          <li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
-          <li><a href="it/" hreflang="it" lang="it">Italiano</a></li>
-          <li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
-          <li><a href="ru/" hreflang="ru" lang="ru">Русский</a></li>
-                  <li><a href="bn/" hreflang="bn-BD" lang="bn-BD">বাংলা</a></li>
-          <li><a href="gu/" hreflang="gu-IN" lang="gu-IN">ગુજરાતી</a></li>
-          <li><a href="hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
-          <li><a href="kn/" hreflang="kn-IN" lang="kn-IN">ಕನ್ನಡ</a></li>
-          <li><a href="ml/" hreflang="ml-IN" lang="ml-IN">മലയാളം</a></li>
-          <li><a href="mr/" hreflang="mr-IN" lang="mr-IN">मराठी</a></li>
-          <li><a href="or/" hreflang="or-IN" lang="or-IN">ଓଡ଼ିଆ</a></li>
-          <li><a href="pa/" hreflang="pa-IN" lang="pa-IN">ਪੰਜਾਬੀ</a></li>
-          <li><a href="ta/" hreflang="ta-IN" lang="ta-IN">தமிழ்</a></li>
-          <li><a href="te/" hreflang="te-IN" lang="te-IN">తెలుగు</a></li>
-          <li><a href="ur/" hreflang="ur-PK" lang="ur-PK">اردو</a></li>
-          <li><a href="ne/" hreflang="ne" lang="ne">नेपाली</a></li>
-          <li><a href="mai/" hreflang="mai" lang="mai">मैथिली</a></li>
-          <li><a href="ks/" hreflang="ks" lang="ks">کٲشُر</a></li>
-        </ul>
-      </details>
-      <script>(function(){var d=document.querySelector(".lang-switch");if(!d)return;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();</script>
-
-      <a class="btn small" href="https://apps.apple.com/app/id6771686580?ct=official-site-header">Get the app</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-
-
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow">On-device speech-to-text</div>
-      <h1>Your voice,<span class="line2">turned into text.</span></h1>
-      <p class="lead">Whisper Base is bundled with the app, so you can start transcribing offline right after download. Record a meeting, a lecture or an interview — or import an audio or video file — and get a transcript on your iPhone or iPad.</p>
-      <p>Live transcription while recording on supported iOS 26+ devices. With Apple Intelligence enabled on iOS 26+, ask for an AI summary in transcript chat.</p>
-      <div class="cta">
-        <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-hero">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Download on the App Store
-        </a>
-        <a class="btn ghost" href="#all-features">See all features</a>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Whisper: Offline Transcription","alternateName":["Whisper Transcriber","Whisper文字起こし"],"url":"https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/","image":"https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/icon-512.png","screenshot":["https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/screen-result.jpg","https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/screen-home.jpg","https://porarrirr.github.io/app-pages/offline-whisper-transcriber-ios/assets/img/screen-history.jpg"],"description":"An iPhone and iPad app that transcribes microphone recordings, audio files and videos on the device using Whisper (whisper.cpp). Exports TXT, CSV, JSON and SRT.","operatingSystem":"iOS 17.0 or later, iPadOS 17.0 or later","applicationCategory":"ProductivityApplication","installUrl":"https://apps.apple.com/app/id6771686580","downloadUrl":"https://apps.apple.com/app/id6771686580","inLanguage":["en","ja","zh-Hans","zh-Hant","ko","es","fr","de","it","pt-BR","ru","bn-BD","gu-IN","hi","kn-IN","ml-IN","mr-IN","or-IN","pa-IN","ta-IN","te-IN","ur-PK","ne","mai","ks"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"porarrirr"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the app free?","acceptedAnswer":{"@type":"Answer","text":"Yes. At the moment every feature is free to use. The app has no ads, no in-app purchases, no subscriptions and no account sign-up."}},{"@type":"Question","name":"Does it work without an internet connection?","acceptedAnswer":{"@type":"Answer","text":"Yes. Whisper Base is bundled with the app, so you can start transcribing offline right after downloading it. An internet connection is only needed if you want to download additional models or check for updates."}},{"@type":"Question","name":"Is my audio uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"Whisper transcription runs on your device, and the app does not send audio or transcripts to the developer. If you turn on the optional Private Cloud Compute setting for Apple Intelligence, transcript text and your question are processed by Apple. That option is off by default."}},{"@type":"Question","name":"Which file formats can I import and export?","acceptedAnswer":{"@type":"Answer","text":"You can import common audio and video files such as M4A, WAV, MP3, MP4 and MOV from Files or Photos. Transcripts can be exported as TXT, CSV, JSON or SRT subtitles."}},{"@type":"Question","name":"How accurate is it?","acceptedAnswer":{"@type":"Answer","text":"Accuracy depends on the model, language, audio quality, background noise and speaking style. Larger models tend to be more accurate but slower. Please check important transcripts against the original audio."}},{"@type":"Question","name":"Which languages are supported?","acceptedAnswer":{"@type":"Answer","text":"You can choose automatic detection or one of 18 languages, including English, Japanese, Chinese, Korean, Spanish, French, German and more. The app interface is available in 25 languages."}}]}</script><script src="assets/transcript.js" defer></script>
+    <script src="../preview.js" defer></script>
+  <link rel="stylesheet" href="/app-pages/_astro/offline-whisper-transcriber-ios.DiQ4WLlZ.css"></head>
+  <body class="wrap-anywhere" data-showcase="whisper">
+    <a class="skip rtl:start-[-999px] focus:left-3 rtl:focus:start-3" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap flex items-center gap-5 h-16">
+        <a class="brand min-w-0 hover:no-underline" href="./" aria-label="Whisper: Offline Transcription home"> 
+          <img src="assets/img/icon-180.png" alt="" width="32" height="32">
+          <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:leading-[1.2]"><b class="font-extrabold max-[1201px]:block">Whisper</b>
+            <span class="overflow-hidden [text-overflow:ellipsis] max-[1201px]:block max-[1201px]:text-[12.5px] max-[1201px]:font-semibold max-[1201px]:text-muted">Offline Transcription</span></span> </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#all-features">All features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <details class="lang-switch relative">
+            <summary class="hover:text-text hover:bg-panel-inset max-[1121px]:p-3 max-[1121px]:text-[15px] focus-visible:[outline:2px_solid_var(--accent)] focus-visible:[outline-offset:2px]">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3 12h18"></path>
+                <path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"></path>
+              </svg>
+              <span class="sr-only">Language: English</span>
+              <span aria-hidden="true">EN</span>
+            </summary>
+            <ul class="absolute right-0 top-[calc(100%_+_8px)] z-60 m-0 p-1.5 list-none min-w-52.5 bg-panel border border-line-strong rounded-[var(--radius-sm)] shadow-[var(--shadow-lg)] max-[1121px]:static max-[1121px]:min-w-0 max-[1121px]:shadow-none max-[1121px]:border-0 max-[1121px]:bg-none max-[1121px]:bg-transparent max-[1121px]:pt-0 max-[1121px]:px-0 max-[1121px]:pb-1 max-[1121px]:grid max-[1121px]:grid-cols-2 min-[1121px]:max-h-[calc(100dvh_-_90px)] min-[1121px]:[overflow-y:auto] min-[1121px]:[overscroll-behavior:contain] min-[1121px]:rtl:left-0 min-[1121px]:rtl:right-auto">
+              <li>
+                  <a href="./" hreflang="en" lang="en" aria-current="page">English</a>
+                </li><li>
+                  <a href="ja/" hreflang="ja" lang="ja">日本語</a>
+                </li><li>
+                  <a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                </li><li>
+                  <a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+                </li><li>
+                  <a href="ko/" hreflang="ko" lang="ko">한국어</a>
+                </li><li>
+                  <a href="es/" hreflang="es" lang="es">Español</a>
+                </li><li>
+                  <a href="fr/" hreflang="fr" lang="fr">Français</a>
+                </li><li>
+                  <a href="de/" hreflang="de" lang="de">Deutsch</a>
+                </li><li>
+                  <a href="it/" hreflang="it" lang="it">Italiano</a>
+                </li><li>
+                  <a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+                </li><li>
+                  <a href="ru/" hreflang="ru" lang="ru">Русский</a>
+                </li><li>
+                  <a href="bn/" hreflang="bn-BD" lang="bn-BD">বাংলা</a>
+                </li><li>
+                  <a href="gu/" hreflang="gu-IN" lang="gu-IN">ગુજરાતી</a>
+                </li><li>
+                  <a href="hi/" hreflang="hi" lang="hi">हिन्दी</a>
+                </li><li>
+                  <a href="kn/" hreflang="kn-IN" lang="kn-IN">ಕನ್ನಡ</a>
+                </li><li>
+                  <a href="ml/" hreflang="ml-IN" lang="ml-IN">മലയാളം</a>
+                </li><li>
+                  <a href="mr/" hreflang="mr-IN" lang="mr-IN">मराठी</a>
+                </li><li>
+                  <a href="or/" hreflang="or-IN" lang="or-IN">ଓଡ଼ିଆ</a>
+                </li><li>
+                  <a href="pa/" hreflang="pa-IN" lang="pa-IN">ਪੰਜਾਬੀ</a>
+                </li><li>
+                  <a href="ta/" hreflang="ta-IN" lang="ta-IN">தமிழ்</a>
+                </li><li>
+                  <a href="te/" hreflang="te-IN" lang="te-IN">తెలుగు</a>
+                </li><li>
+                  <a href="ur/" hreflang="ur-PK" lang="ur-PK">اردو</a>
+                </li><li>
+                  <a href="ne/" hreflang="ne" lang="ne">नेपाली</a>
+                </li><li>
+                  <a href="mai/" hreflang="mai" lang="mai">मैथिली</a>
+                </li><li>
+                  <a href="ks/" hreflang="ks" lang="ks">کٲشُر</a>
+                </li>
+            </ul>
+          </details>
+          <script>
+            (function () {
+              var d = document.querySelector('.lang-switch');
+              if (!d) return;
+              document.addEventListener('click', function (e) {
+                if (d.open && !d.contains(e.target)) d.open = false;
+              });
+              document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && d.open) {
+                  d.open = false;
+                  d.querySelector('summary').focus();
+                }
+              });
+            })();
+          </script>
+          <a class="btn small ml-1.5 py-2 px-3.5 text-[14px] text-on-accent bg-none bg-accent-fill hover:text-on-accent hover:bg-none hover:bg-accent-fill max-[1121px]:mt-2 max-[1121px]:mx-0 max-[1121px]:mb-0 max-[1121px]:text-center" href="https://apps.apple.com/app/id6771686580?ct=official-site-header">Get the app</a>
+        </nav>
       </div>
-      <ul class="pills" aria-label="Highlights">
-        <li>All features free</li>
-        <li>No ads</li>
-        <li>No in-app purchases</li>
-        <li>No account</li>
-        <li>iPhone &amp; iPad</li>
-      </ul>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="phone"><img src="assets/img/screen-home.jpg" alt="" width="600" height="1304"></div>
-      <div class="phone"><img src="assets/img/screen-result.jpg" alt="" width="600" height="1304"></div>
-    </div>
-  </div>
-</section>
-
-
-<section id="free" style="padding-top:24px">
-  <div class="wrap">
-    <div class="free">
-      <div>
-        <div class="eyebrow">Pricing</div>
-        <h2>Every feature, <span class="neon">free</span>.</h2>
-        <p class="muted mb-0">There is no paid tier. Everything listed on this page — recording, file import, all Whisper models, exports, history, tags, Apple Intelligence chat and Shortcuts — is available at no cost. You don't need to create an account, and the app doesn't show ads.</p>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap grid grid-cols-[1.05fr_0.95fr] gap-12 items-center max-[921px]:grid-cols-[1fr] max-[921px]:gap-7.5">
+          <div>
+            <div class="eyebrow">On-device speech-to-text</div>
+            <h1 class="text-[length:clamp(34px,4.6vw,60px)] lang-ja:[word-break:auto-phrase] lang-ja:leading-[1.35]">Your voice,<span class="line2">turned into text.</span></h1>
+            <p class="lead">Whisper Base is bundled with the app, so you can start transcribing offline right after download. Record a meeting, a lecture or an interview — or import an audio or video file — and get a transcript on your iPhone or iPad.</p>
+            <p>Live transcription while recording on supported iOS 26+ devices. With Apple Intelligence enabled on iOS 26+, ask for an AI summary in transcript chat.</p>
+            <div class="flex flex-wrap gap-3 mt-7 mx-0 mb-5.5">
+              <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-hero"><svg class="w-5 h-5 flex-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg> Download on the App Store</a>
+              <a class="btn ghost" href="#all-features">See all features</a>
+            </div>
+            <ul class="pills" aria-label="Highlights">
+              <li>All features free</li>
+              <li>No ads</li>
+              <li>No in-app purchases</li>
+              <li>No account</li>
+              <li>iPhone &amp; iPad</li>
+            </ul>
+          </div>
+          <div class="hero-visual max-[541px]:gap-3" aria-hidden="true">
+            <div class="phone max-[541px]:w-[52vw] max-[541px]:p-1.5 max-[541px]:rounded-[26px]">
+              <img class="max-[541px]:rounded-[21px]" src="assets/img/screen-home.jpg" alt="" width="600" height="1304">
+            </div>
+            <div class="phone max-[541px]:w-[52vw] max-[541px]:p-1.5 max-[541px]:rounded-[26px]">
+              <img class="max-[541px]:rounded-[21px]" src="assets/img/screen-result.jpg" alt="" width="600" height="1304">
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="free" style="padding-top:24px">
+        <div class="wrap">
+          <div class="free">
+            <div>
+              <div class="eyebrow">Pricing</div>
+              <h2 class="mb-[.3em]">Every feature, <span class="neon">free</span>.</h2>
+              <p class="muted mb-0">There is no paid tier. Everything listed on this page — recording, file import, all Whisper models, exports, history, tags, Apple Intelligence chat and Shortcuts — is available at no cost. You don&#39;t need to create an account, and the app doesn&#39;t show ads.</p>
+            </div>
+            <ul class="list-none m-0 p-0 grid gap-2.5">
+              <li>No subscription or one-time purchase</li>
+              <li>No in-app purchases or locked features</li>
+              <li>No ads and no third-party tracking</li>
+              <li>No sign-up or login</li>
+              <li>
+                <span>No limit set by the app on recording length or number of files <span class="note">— device storage, memory and battery still apply</span></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="how">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">How it works</div>
+            <h2>From audio to transcript</h2>
+          </div>
+          <div class="card-grid steps [counter-reset:step] grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]">
+            <div class="card pt-14 before:[counter-increment:step] before:content-['0'_counter(step)] before:absolute before:top-4.5 before:left-6 before:[font-family:var(--mono)] before:text-[14px] before:text-accent before:tracking-[.1em] before:font-semibold">
+              <h3>Record or import</h3>
+              <p>Tap to record with the microphone, or pick an audio or video file from Files or Photos. You can pause and resume while recording.</p>
+            </div>
+            <div class="card pt-14 before:[counter-increment:step] before:content-['0'_counter(step)] before:absolute before:top-4.5 before:left-6 before:[font-family:var(--mono)] before:text-[14px] before:text-accent before:tracking-[.1em] before:font-semibold">
+              <h3>Read, edit and export</h3>
+              <p>Review the text with timestamps, fix any mistakes, then share it as TXT, CSV, JSON or SRT subtitles.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="features">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Features</div>
+            <h2>What you can do with it</h2>
+            <p class="lead">A closer look at the main parts of the app.</p>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src="assets/img/screen-home.jpg" alt="Transcribe tab with a large record button, Select File and Select Video from Photos" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Capture</div>
+              <h3 style="font-size:28px">Record or bring your own files</h3>
+              <p class="muted">Start a recording with one tap, or import something you already have. The app converts the audio and transcribes it on the device.</p>
+              <ul>
+                <li>Microphone recording with pause and resume, and a microphone switcher for external mics</li>
+                <li>Recording status on the Lock Screen and in the Dynamic Island via a Live Activity (on supported iPhones)</li>
+                <li>Import audio and video such as M4A, WAV, MP3, MP4 and MOV from the Files app</li>
+                <li>Pick a video straight from your Photos library</li>
+                <li>Optional &quot;Keep Screen On&quot; for long sessions</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row max-[821px]:grid-cols-[1fr] max-[821px]:gap-7">
+            <div class="feature-media order-2 max-[821px]:order-0">
+              <div class="phone sm">
+                <img src="assets/img/screen-result.jpg" alt="Transcript of a product planning meeting with Chat, Copy and Share buttons" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Recognition</div>
+              <h3 style="font-size:28px">Whisper, running on your device</h3>
+              <p class="muted">The app uses OpenAI's open Whisper models through <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a>, with Metal GPU acceleration where available. You can trade speed for accuracy by picking a different model.</p>
+              <ul>
+                <li>10 Whisper models, from Tiny (about 15 MB) to Large v3 Turbo and Medium (up to about 1.5 GB)</li>
+                <li>Automatic language detection, or choose from 18 languages</li>
+                <li>Optional translation of the result into English</li>
+                <li>Optional Core ML encoder download that may speed up processing on supported devices</li>
+                <li>On iOS 26 or later, Apple&#39;s on-device speech engine is also available as an alternative</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src="assets/img/screen-timeline.jpg" alt="Timeline view showing transcript paragraphs with timestamps" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Read &amp; edit</div>
+              <h3 style="font-size:28px">Timeline or reading view</h3>
+              <p class="muted">Switch between a clean text view and a timeline with timestamps. Play back the original audio to check what was said, and correct the text when needed.</p>
+              <ul>
+                <li>Text and timeline views, with optional timestamps</li>
+                <li>Audio playback with adjustable speed and position</li>
+                <li>Edit the transcript and its title</li>
+                <li>Copy a single paragraph or the whole text</li>
+                <li>Search inside a transcript</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row max-[821px]:grid-cols-[1fr] max-[821px]:gap-7">
+            <div class="feature-media order-2 max-[821px]:order-0">
+              <div class="phone sm">
+                <img src="assets/img/screen-history.jpg" alt="History list with search field and three saved transcripts" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Organize</div>
+              <h3 style="font-size:28px">A searchable history</h3>
+              <p class="muted">Every transcript is saved on your device so you can come back to it later.</p>
+              <ul>
+                <li>Search by title, text or tag</li>
+                <li>Favorites and sorting</li>
+                <li>Tags you can add, rename, merge and delete across all transcripts</li>
+                <li>Filter the history by tag</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media">
+              <div class="phone sm">
+                <img src="assets/img/screen-export.jpg" alt="Export sheet with Text, JSON, CSV and Subtitles formats and an Include Timestamps switch" width="600" height="1304" loading="lazy">
+              </div>
+            </div>
+            <div class="feature-text">
+              <div class="eyebrow">Export</div>
+              <h3 style="font-size:28px">Text, data or subtitles</h3>
+              <p class="muted">Share a transcript in the format that fits the next step — notes, a spreadsheet, a script or a video editor.</p>
+              <ul>
+                <li>TXT for notes and documents</li>
+                <li>CSV for spreadsheets</li>
+                <li>JSON with segments for your own tools</li>
+                <li>SRT subtitles for video editing</li>
+                <li>Share the original recording as an audio file</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-grid grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]" style="margin-top:28px">
+            <div class="card">
+              <div class="w-11 h-11 rounded-[12px] grid place-items-center mb-3.5 text-accent bg-accent-wash">
+                <svg class="w-5.5 h-5.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                  <path d="M8 9h8M8 13h5"></path>
+                </svg>
+              </div>
+              <h3>Ask about a transcript <span class="tag">iOS 26+</span></h3>
+              <p>On devices that support Apple Intelligence, you can chat with a transcript — ask for a summary, key decisions or action items — and generate a title. Chats are saved per transcript. Long transcripts are read in sections. An optional Private Cloud Compute mode (iOS 27 or later) is off by default.</p>
+            </div>
+            <div class="card">
+              <div class="w-11 h-11 rounded-[12px] grid place-items-center mb-3.5 text-accent bg-accent-wash">
+                <svg class="w-5.5 h-5.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <h3>Shortcuts &amp; Siri</h3>
+              <p>Use App Shortcuts to start or stop a recording, transcribe a media file, find transcriptions, get a transcript&#39;s text, or add tags and favorites — handy for automations. Some actions need a newer version of iOS.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="all-features">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Feature list</div>
+            <h2>All features — all free</h2>
+            <p class="lead">A complete list of what the app currently offers. Nothing here needs a purchase.</p>
+          </div>
+          <div class="feature-list max-[821px]:grid-cols-[1fr]">
+            <div class="feature-group">
+              <h3>Capture</h3>
+              <ul>
+                <li>
+                  <span>Microphone recording</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Pause &amp; resume recording<small>Recording also handles interruptions such as calls</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Switch microphone</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Live Activity while recording<small>Lock Screen and Dynamic Island</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Import audio files<small>M4A, WAV, MP3 and other common formats</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Import video files<small>MP4, MOV and other common formats</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Import video from Photos</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Live Transcribe<small>Text appears as you speak · iOS 26+</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Speech recognition</h3>
+              <ul>
+                <li>
+                  <span>On-device Whisper (whisper.cpp)</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>All 10 Whisper models<small>Tiny, Base, Small, Medium, Large v3 Turbo and compact variants</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Apple on-device speech engine<small>iOS 26+, languages managed by iOS</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Auto-detect or choose from 18 languages</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Translate to English</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Metal GPU acceleration<small>Where the device supports it</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Core ML encoder (optional download)</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Accuracy &amp; performance tools</h3>
+              <ul>
+                <li>
+                  <span>Skip silent sections<small>Voice activity detection (VAD)</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Clean up audio<small>Noise reduction and volume normalization</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Vocabulary hints<small>Names and terms the model should expect</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Flash Attention<small>May reduce memory use and speed up processing</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Include timestamps</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Reading &amp; editing</h3>
+              <ul>
+                <li>
+                  <span>Text view and timeline view</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Audio playback with speed control</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Edit transcript text and title</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Copy paragraph or full text</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Search within a transcript</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>History &amp; organization</h3>
+              <ul>
+                <li>
+                  <span>Saved transcription history</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Search by title, text or tag</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Favorites and sorting</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Tags: add, rename, merge, delete</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Filter by tag</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Export &amp; share</h3>
+              <ul>
+                <li>
+                  <span>Text (.txt)</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>CSV (.csv)</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>JSON (.json)</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Subtitles (.srt)</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Share the original audio</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Share text via the share sheet</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Apple Intelligence</h3>
+              <ul>
+                <li>
+                  <span>Chat about a transcript<small>iOS 26+ on supported devices</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Saved chat history per transcript</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Generate a title</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Private Cloud Compute mode<small>Optional · iOS 27+ · off by default</small></span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+            <div class="feature-group">
+              <h3>Automation &amp; app</h3>
+              <ul>
+                <li>
+                  <span>Shortcuts &amp; Siri actions</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>iPhone and iPad layouts</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Light, dark or system appearance</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Interface in 25 languages</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+                <li>
+                  <span>Model and storage management</span>
+                  <span class="free-chip">FREE</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <p class="note" style="margin-top:18px">
+            Features marked with an iOS version need that version or later. Apple Intelligence features also depend on device support, region and language settings.
+          </p>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="privacy">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Privacy</div>
+            <h2>Designed to keep your audio on your device</h2>
+            <p class="lead">Whisper transcription runs locally. The app doesn&#39;t include ads, analytics SDKs or third-party tracking, and it doesn&#39;t send your audio or transcripts to the developer.</p>
+          </div>
+          <div class="card-grid grid-cols-[repeat(3,1fr)] max-[621px]:grid-cols-[1fr] max-[921px]:grid-cols-[repeat(2,1fr)]">
+            <div class="card">
+              <h3>Stays on your device</h3>
+              <p>Recordings, imported media, transcripts, tags, chats and settings are stored in the app on your device. You can delete them in the app at any time.</p>
+            </div>
+            <div class="card">
+              <h3>When the app connects</h3>
+              <p>To download Whisper, VAD and Core ML model files from Hugging Face; to check the App Store for a newer version; and when iOS downloads speech models for Apple&#39;s engine.</p>
+            </div>
+            <div class="card">
+              <h3>Your choice</h3>
+              <p>Private Cloud Compute for Apple Intelligence is off by default. If you turn it on, transcript text and your question are processed by Apple&#39;s Private Cloud Compute. Sharing an export sends it wherever you choose.</p>
+            </div>
+          </div>
+          <p style="margin-top:22px">
+            <a href="privacy-policy.html">Read the full privacy policy →</a>
+          </p>
+        </div>
+      </section>
+      <section id="requirements">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">Requirements</div>
+            <h2>Before you start</h2>
+          </div>
+          <div class="card-grid grid-cols-[repeat(2,1fr)] max-[621px]:grid-cols-[1fr]">
+            <div class="card">
+              <h3>Device &amp; system</h3>
+              <p>iPhone or iPad with iOS / iPadOS 17.0 or later. Live Transcribe, Apple&#39;s speech engine and on-device Apple Intelligence need iOS 26 or later; Private Cloud Compute needs iOS 27 or later.</p>
+            </div>
+            <div class="card">
+              <h3>Storage &amp; network</h3>
+              <p>Whisper Base is bundled, so no extra download is needed to get started. An internet connection and free storage are only needed if you download additional models (about 15 MB to 1.5 GB depending on the model). Microphone permission is needed for recording.</p>
+            </div>
+          </div>
+          <div class="callout" style="margin-top:22px"><strong>Please note:</strong> AI transcripts can contain mistakes, missing words or misheard names. Check important content against the original audio, and follow local laws and get consent before recording other people. See the <a href="disclaimer.html">disclaimer</a> for details.</div>
+        </div>
+      </section>
+      <section class="bg-bg-2" id="faq">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="eyebrow">FAQ</div>
+            <h2>Frequently asked questions</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Is the app really free?</summary>
+              <div>
+                <p>Yes. At the moment every feature is free to use. There are no ads, no in-app purchases, no subscriptions and no account sign-up.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Does it work offline?</summary>
+              <div>
+                <p>Yes. Whisper Base is bundled with the app, so you can start recording and transcribing offline right after downloading it — no initial model download required. Downloading other models, checking for updates and the optional Private Cloud Compute mode need a connection.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Is my audio sent to a server?</summary>
+              <div>
+                <p>Whisper transcription runs locally and the app doesn&#39;t send audio or transcripts to the developer. The only exception you control is the optional Private Cloud Compute mode for Apple Intelligence chat, which sends transcript text and your question to Apple&#39;s Private Cloud Compute. It is off by default.</p>
+              </div>
+            </details>
+            <details>
+              <summary>What files can I import and export?</summary>
+              <div>
+                <p>You can import common audio and video formats such as M4A, WAV, MP3, MP4 and MOV from Files, and videos from Photos. Transcripts can be exported as TXT, CSV, JSON or SRT, and recordings can be shared as audio files.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Which languages are supported?</summary>
+              <div>
+                <p>For transcription you can use automatic detection or choose English, Japanese, Chinese, Korean, Spanish, French, German, Italian, Portuguese, Russian, Arabic, Hindi, Dutch, Polish, Turkish, Vietnamese, Thai or Indonesian. Results may vary by language. The app&#39;s interface is available in 25 languages.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Can it create subtitles for a video?</summary>
+              <div>
+                <p>Yes. Import a video, transcribe it, then export as SRT. Most video editors can import SRT files. Subtitle timing follows the recognized segments, so you may want to adjust it in your editor.</p>
+              </div>
+            </details>
+            <details>
+              <summary>How long can a recording be?</summary>
+              <div>
+                <p>The app doesn&#39;t set a fixed limit. In practice, very long audio depends on your device&#39;s free storage, memory and battery, and larger models take longer. If a long file fails, a smaller model or Flash Attention may help.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Is this an official OpenAI app?</summary>
+              <div>
+                <p>No. This is an independent app that runs OpenAI&#39;s openly released Whisper models through the open-source whisper.cpp project. It is not affiliated with or endorsed by OpenAI.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div class="eyebrow">Free on the App Store</div>
+            <h2>Give your next recording a try</h2>
+            <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-footer"><svg class="w-5 h-5 flex-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg> Download on the App Store</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap grid grid-cols-[1.4fr_1fr_1fr] gap-7 max-[721px]:grid-cols-[1fr]">
+        <div>
+          <a class="brand hover:no-underline" href="./"><img src="assets/img/icon-180.png" alt="" width="32" height="32">
+            <span><b class="font-extrabold">Whisper</b>
+              <span>Offline Transcription</span></span></a>
+          <p style="margin-top:14px">An independent app by porarrirr. Not affiliated with or endorsed by OpenAI. Speech recognition uses <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a> and Whisper models.</p>
+          <p>© 2026 porarrirr</p>
+        </div>
+        <div>
+          <h4 class="[font-family:var(--mono)] text-[12px] tracking-[.12em] uppercase text-muted mb-2.5">
+            App
+          </h4>
+          <ul class="list-none p-0 m-0 grid gap-1.5">
+            <li>
+              <a href="https://apps.apple.com/app/id6771686580?ct=official-site-footer-link">App Store</a>
+            </li>
+            <li>
+              <a href="#all-features">All features</a>
+            </li>
+            <li>
+              <a href="#faq">FAQ</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="[font-family:var(--mono)] text-[12px] tracking-[.12em] uppercase text-muted mb-2.5">
+            Help &amp; legal
+          </h4>
+          <ul class="list-none p-0 m-0 grid gap-1.5">
+            <li>
+              <a href="support.html">Support</a>
+            </li>
+            <li>
+              <a href="privacy-policy.html">Privacy Policy</a>
+            </li>
+            <li>
+              <a href="disclaimer.html">Disclaimer</a>
+            </li>
+          </ul>
+        </div>
       </div>
-      <ul>
-        <li>No subscription or one-time purchase</li>
-        <li>No in-app purchases or locked features</li>
-        <li>No ads and no third-party tracking</li>
-        <li>No sign-up or login</li>
-        <li><span>No limit set by the app on recording length or number of files <span class="note">— device storage, memory and battery still apply</span></span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-
-<section id="how">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">How it works</div>
-      <h2>From audio to transcript</h2>
-    </div>
-    <div class="grid c2 steps">
-      <div class="card">
-        <h3>Record or import</h3>
-        <p>Tap to record with the microphone, or pick an audio or video file from Files or Photos. You can pause and resume while recording.</p>
-      </div>
-      <div class="card">
-        <h3>Read, edit and export</h3>
-        <p>Review the text with timestamps, fix any mistakes, then share it as TXT, CSV, JSON or SRT subtitles.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Features</div>
-      <h2>What you can do with it</h2>
-      <p class="lead">A closer look at the main parts of the app.</p>
-    </div>
-
-    <div class="feature-row">
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/screen-home.jpg" alt="Transcribe tab with a large record button, Select File and Select Video from Photos" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Capture</div>
-        <h3 style="font-size:28px">Record or bring your own files</h3>
-        <p class="muted">Start a recording with one tap, or import something you already have. The app converts the audio and transcribes it on the device.</p>
-        <ul>
-          <li>Microphone recording with pause and resume, and a microphone switcher for external mics</li>
-          <li>Recording status on the Lock Screen and in the Dynamic Island via a Live Activity (on supported iPhones)</li>
-          <li>Import audio and video such as M4A, WAV, MP3, MP4 and MOV from the Files app</li>
-          <li>Pick a video straight from your Photos library</li>
-          <li>Optional "Keep Screen On" for long sessions</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row rev">
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/screen-result.jpg" alt="Transcript of a product planning meeting with Chat, Copy and Share buttons" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Recognition</div>
-        <h3 style="font-size:28px">Whisper, running on your device</h3>
-        <p class="muted">The app uses OpenAI's open Whisper models through <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a>, with Metal GPU acceleration where available. You can trade speed for accuracy by picking a different model.</p>
-        <ul>
-          <li>10 Whisper models, from Tiny (about 15&nbsp;MB) to Large v3 Turbo and Medium (up to about 1.5&nbsp;GB)</li>
-          <li>Automatic language detection, or choose from 18 languages</li>
-          <li>Optional translation of the result into English</li>
-          <li>Optional Core ML encoder download that may speed up processing on supported devices</li>
-          <li>On iOS 26 or later, Apple's on-device speech engine is also available as an alternative</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row">
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/screen-timeline.jpg" alt="Timeline view showing transcript paragraphs with timestamps" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Read &amp; edit</div>
-        <h3 style="font-size:28px">Timeline or reading view</h3>
-        <p class="muted">Switch between a clean text view and a timeline with timestamps. Play back the original audio to check what was said, and correct the text when needed.</p>
-        <ul>
-          <li>Text and timeline views, with optional timestamps</li>
-          <li>Audio playback with adjustable speed and position</li>
-          <li>Edit the transcript and its title</li>
-          <li>Copy a single paragraph or the whole text</li>
-          <li>Search inside a transcript</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row rev">
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/screen-history.jpg" alt="History list with search field and three saved transcripts" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Organize</div>
-        <h3 style="font-size:28px">A searchable history</h3>
-        <p class="muted">Every transcript is saved on your device so you can come back to it later.</p>
-        <ul>
-          <li>Search by title, text or tag</li>
-          <li>Favorites and sorting</li>
-          <li>Tags you can add, rename, merge and delete across all transcripts</li>
-          <li>Filter the history by tag</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature-row">
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/screen-export.jpg" alt="Export sheet with Text, JSON, CSV and Subtitles formats and an Include Timestamps switch" width="600" height="1304" loading="lazy"></div></div>
-      <div class="feature-text">
-        <div class="eyebrow">Export</div>
-        <h3 style="font-size:28px">Text, data or subtitles</h3>
-        <p class="muted">Share a transcript in the format that fits the next step — notes, a spreadsheet, a script or a video editor.</p>
-        <ul>
-          <li>TXT for notes and documents</li>
-          <li>CSV for spreadsheets</li>
-          <li>JSON with segments for your own tools</li>
-          <li>SRT subtitles for video editing</li>
-          <li>Share the original recording as an audio file</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="grid c2" style="margin-top:28px">
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
-        <h3>Ask about a transcript <span class="tag">iOS 26+</span></h3>
-        <p>On devices that support Apple Intelligence, you can chat with a transcript — ask for a summary, key decisions or action items — and generate a title. Chats are saved per transcript. Long transcripts are read in sections. An optional Private Cloud Compute mode (iOS 27 or later) is off by default.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-        <h3>Shortcuts &amp; Siri</h3>
-        <p>Use App Shortcuts to start or stop a recording, transcribe a media file, find transcriptions, get a transcript's text, or add tags and favorites — handy for automations. Some actions need a newer version of iOS.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section id="all-features">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Feature list</div>
-      <h2>All features — all free</h2>
-      <p class="lead">A complete list of what the app currently offers. Nothing here needs a purchase.</p>
-    </div>
-    <div class="feature-list">
-      <div class="feature-group">
-        <h3>Capture</h3>
-        <ul>
-          <li><span>Microphone recording</span><span class="free-chip">FREE</span></li>
-          <li><span>Pause &amp; resume recording<small>Recording also handles interruptions such as calls</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Switch microphone</span><span class="free-chip">FREE</span></li>
-          <li><span>Live Activity while recording<small>Lock Screen and Dynamic Island</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Import audio files<small>M4A, WAV, MP3 and other common formats</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Import video files<small>MP4, MOV and other common formats</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Import video from Photos</span><span class="free-chip">FREE</span></li>
-          <li><span>Live Transcribe<small>Text appears as you speak · iOS 26+</small></span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Speech recognition</h3>
-        <ul>
-          <li><span>On-device Whisper (whisper.cpp)</span><span class="free-chip">FREE</span></li>
-          <li><span>All 10 Whisper models<small>Tiny, Base, Small, Medium, Large v3 Turbo and compact variants</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Apple on-device speech engine<small>iOS 26+, languages managed by iOS</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Auto-detect or choose from 18 languages</span><span class="free-chip">FREE</span></li>
-          <li><span>Translate to English</span><span class="free-chip">FREE</span></li>
-          <li><span>Metal GPU acceleration<small>Where the device supports it</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Core ML encoder (optional download)</span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Accuracy &amp; performance tools</h3>
-        <ul>
-          <li><span>Skip silent sections<small>Voice activity detection (VAD)</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Clean up audio<small>Noise reduction and volume normalization</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Vocabulary hints<small>Names and terms the model should expect</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Flash Attention<small>May reduce memory use and speed up processing</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Include timestamps</span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Reading &amp; editing</h3>
-        <ul>
-          <li><span>Text view and timeline view</span><span class="free-chip">FREE</span></li>
-          <li><span>Audio playback with speed control</span><span class="free-chip">FREE</span></li>
-          <li><span>Edit transcript text and title</span><span class="free-chip">FREE</span></li>
-          <li><span>Copy paragraph or full text</span><span class="free-chip">FREE</span></li>
-          <li><span>Search within a transcript</span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>History &amp; organization</h3>
-        <ul>
-          <li><span>Saved transcription history</span><span class="free-chip">FREE</span></li>
-          <li><span>Search by title, text or tag</span><span class="free-chip">FREE</span></li>
-          <li><span>Favorites and sorting</span><span class="free-chip">FREE</span></li>
-          <li><span>Tags: add, rename, merge, delete</span><span class="free-chip">FREE</span></li>
-          <li><span>Filter by tag</span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Export &amp; share</h3>
-        <ul>
-          <li><span>Text (.txt)</span><span class="free-chip">FREE</span></li>
-          <li><span>CSV (.csv)</span><span class="free-chip">FREE</span></li>
-          <li><span>JSON (.json)</span><span class="free-chip">FREE</span></li>
-          <li><span>Subtitles (.srt)</span><span class="free-chip">FREE</span></li>
-          <li><span>Share the original audio</span><span class="free-chip">FREE</span></li>
-          <li><span>Share text via the share sheet</span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Apple Intelligence</h3>
-        <ul>
-          <li><span>Chat about a transcript<small>iOS 26+ on supported devices</small></span><span class="free-chip">FREE</span></li>
-          <li><span>Saved chat history per transcript</span><span class="free-chip">FREE</span></li>
-          <li><span>Generate a title</span><span class="free-chip">FREE</span></li>
-          <li><span>Private Cloud Compute mode<small>Optional · iOS 27+ · off by default</small></span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-      <div class="feature-group">
-        <h3>Automation &amp; app</h3>
-        <ul>
-          <li><span>Shortcuts &amp; Siri actions</span><span class="free-chip">FREE</span></li>
-          <li><span>iPhone and iPad layouts</span><span class="free-chip">FREE</span></li>
-          <li><span>Light, dark or system appearance</span><span class="free-chip">FREE</span></li>
-          <li><span>Interface in 25 languages</span><span class="free-chip">FREE</span></li>
-          <li><span>Model and storage management</span><span class="free-chip">FREE</span></li>
-        </ul>
-      </div>
-    </div>
-    <p class="note" style="margin-top:18px">Features marked with an iOS version need that version or later. Apple Intelligence features also depend on device support, region and language settings.</p>
-  </div>
-</section>
-
-
-<section id="privacy">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Privacy</div>
-      <h2>Designed to keep your audio on your device</h2>
-      <p class="lead">Whisper transcription runs locally. The app doesn't include ads, analytics SDKs or third-party tracking, and it doesn't send your audio or transcripts to the developer.</p>
-    </div>
-    <div class="grid c3">
-      <div class="card">
-        <h3>Stays on your device</h3>
-        <p>Recordings, imported media, transcripts, tags, chats and settings are stored in the app on your device. You can delete them in the app at any time.</p>
-      </div>
-      <div class="card">
-        <h3>When the app connects</h3>
-        <p>To download Whisper, VAD and Core ML model files from Hugging Face; to check the App Store for a newer version; and when iOS downloads speech models for Apple's engine.</p>
-      </div>
-      <div class="card">
-        <h3>Your choice</h3>
-        <p>Private Cloud Compute for Apple Intelligence is off by default. If you turn it on, transcript text and your question are processed by Apple's Private Cloud Compute. Sharing an export sends it wherever you choose.</p>
-      </div>
-    </div>
-    <p style="margin-top:22px"><a href="privacy-policy.html">Read the full privacy policy →</a></p>
-  </div>
-</section>
-
-
-<section id="requirements">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Requirements</div>
-      <h2>Before you start</h2>
-    </div>
-    <div class="grid c2">
-      <div class="card">
-        <h3>Device &amp; system</h3>
-        <p>iPhone or iPad with iOS / iPadOS 17.0 or later. Live Transcribe, Apple's speech engine and on-device Apple Intelligence need iOS 26 or later; Private Cloud Compute needs iOS 27 or later.</p>
-      </div>
-      <div class="card">
-        <h3>Storage &amp; network</h3>
-        <p>Whisper Base is bundled, so no extra download is needed to get started. An internet connection and free storage are only needed if you download additional models (about 15&nbsp;MB to 1.5&nbsp;GB depending on the model). Microphone permission is needed for recording.</p>
-      </div>
-    </div>
-    <div class="callout" style="margin-top:22px">
-      <strong>Please note:</strong> AI transcripts can contain mistakes, missing words or misheard names. Check important content against the original audio, and follow local laws and get consent before recording other people. See the <a href="disclaimer.html">disclaimer</a> for details.
-    </div>
-  </div>
-</section>
-
-
-<section id="faq">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">FAQ</div>
-      <h2>Frequently asked questions</h2>
-    </div>
-    <div class="faq">
-      <details>
-        <summary>Is the app really free?</summary>
-        <div><p>Yes. At the moment every feature is free to use. There are no ads, no in-app purchases, no subscriptions and no account sign-up.</p></div>
-      </details>
-      <details>
-        <summary>Does it work offline?</summary>
-        <div><p>Yes. Whisper Base is bundled with the app, so you can start recording and transcribing offline right after downloading it — no initial model download required. Downloading other models, checking for updates and the optional Private Cloud Compute mode need a connection.</p></div>
-      </details>
-      <details>
-        <summary>Is my audio sent to a server?</summary>
-        <div><p>Whisper transcription runs locally and the app doesn't send audio or transcripts to the developer. The only exception you control is the optional Private Cloud Compute mode for Apple Intelligence chat, which sends transcript text and your question to Apple's Private Cloud Compute. It is off by default.</p></div>
-      </details>
-      <details>
-        <summary>What files can I import and export?</summary>
-        <div><p>You can import common audio and video formats such as M4A, WAV, MP3, MP4 and MOV from Files, and videos from Photos. Transcripts can be exported as TXT, CSV, JSON or SRT, and recordings can be shared as audio files.</p></div>
-      </details>
-      <details>
-        <summary>Which languages are supported?</summary>
-        <div><p>For transcription you can use automatic detection or choose English, Japanese, Chinese, Korean, Spanish, French, German, Italian, Portuguese, Russian, Arabic, Hindi, Dutch, Polish, Turkish, Vietnamese, Thai or Indonesian. Results may vary by language. The app's interface is available in 25 languages.</p></div>
-      </details>
-      <details>
-        <summary>Can it create subtitles for a video?</summary>
-        <div><p>Yes. Import a video, transcribe it, then export as SRT. Most video editors can import SRT files. Subtitle timing follows the recognized segments, so you may want to adjust it in your editor.</p></div>
-      </details>
-      <details>
-        <summary>How long can a recording be?</summary>
-        <div><p>The app doesn't set a fixed limit. In practice, very long audio depends on your device's free storage, memory and battery, and larger models take longer. If a long file fails, a smaller model or Flash Attention may help.</p></div>
-      </details>
-      <details>
-        <summary>Is this an official OpenAI app?</summary>
-        <div><p>No. This is an independent app that runs OpenAI's openly released Whisper models through the open-source whisper.cpp project. It is not affiliated with or endorsed by OpenAI.</p></div>
-      </details>
-    </div>
-  </div>
-</section>
-
-
-<section>
-  <div class="wrap">
-    <div class="cta-band">
-      <div class="eyebrow">Free on the App Store</div>
-      <h2>Give your next recording a try</h2>
-      <a class="btn" href="https://apps.apple.com/app/id6771686580?ct=official-site-footer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-        Download on the App Store
-      </a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="32" height="32"><span><b>Whisper</b> <span class="brand-sub">Offline Transcription</span></span></a>
-      <p style="margin-top:14px">An independent app by porarrirr. Not affiliated with or endorsed by OpenAI. Speech recognition uses <a href="https://github.com/ggml-org/whisper.cpp" rel="noopener">whisper.cpp</a> and Whisper models.</p>
-      <p>© 2026 porarrirr</p>
-    </div>
-    <div>
-      <h4>App</h4>
-      <ul>
-        <li><a href="https://apps.apple.com/app/id6771686580?ct=official-site-footer-link">App Store</a></li>
-        <li><a href="#all-features">All features</a></li>
-        <li><a href="#faq">FAQ</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Help &amp; legal</h4>
-      <ul>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-        <li><a href="disclaimer.html">Disclaimer</a></li>
-      </ul>
-    </div>
-  </div>
-</footer>
-
-<script>
-(function () {
-  var b = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
-  if (!b || !n) return;
-  b.addEventListener('click', function () {
-    var open = n.classList.toggle('open');
-    b.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  n.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') { n.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }
-  });
-})();
-</script>
-</body>
+    </footer>
+    <script>
+      (function () {
+        var b = document.querySelector('.nav-toggle'),
+          n = document.getElementById('nav');
+        if (!b || !n) return;
+        b.addEventListener('click', function () {
+          var open = n.classList.toggle('open');
+          b.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        n.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            n.classList.remove('open');
+            b.setAttribute('aria-expanded', 'false');
+          }
+        });
+      })();
+    </script>
+  </body>
 </html>

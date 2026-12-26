@@ -1,49 +1,107 @@
-<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VoiceWake — 音源分離・ノイズ除去</title><meta name="description" content="iPhone・iPad向けの音源分離、会話のノイズ除去、速度変更アプリ。機能・対応環境・サポート情報。"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="../showcase.css">
-</head><body data-showcase="voice">
-<header><a class="brand" href="./">VoiceWake</a><nav aria-label="ナビゲーション"><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a><a href="licenses.html">ライセンス</a></nav></header>
-<main><section class="hero">
-  <div class="intro">
-    <strong>iPhone / iPad</strong>
-    <h1>音源分離と<br>ノイズ除去</h1>
-    <p>楽曲からボーカルや楽器の音を取り出したり、録音した会話の雑音を抑えたりできます。すべての処理は端末内で完結します。</p>
-    <a href="#specs">機能と対応環境を見る ↓</a>
-  </div>
-  <div class="listen">
-    <h2>パートごとに聴き比べる</h2>
-    <p>試聴用に作った16秒の曲です。パートを選ぶと曲の先頭から再生します。</p>
-    <div class="waveform" aria-hidden="true"></div>
-    <div role="group" aria-label="試聴するパート">
-      <button data-part="mix" aria-pressed="true">全パート</button>
-      <button data-part="drums" aria-pressed="false">ドラム</button>
-      <button data-part="bass" aria-pressed="false">ベース</button>
-      <button data-part="keys" aria-pressed="false">キーボード</button>
-    </div>
-    <audio controls preload="metadata" src="mix.mp3" aria-label="試聴用の曲"></audio>
-    <small>各パートは作曲時の個別音源です。実際の分離結果は音源によって変わります。</small>
-  </div>
-  <script>
-    const audio = document.querySelector(".listen audio");
-    const waveform = document.querySelector(".waveform");
-    audio.addEventListener("timeupdate", () => {
-      if (audio.duration) {
-        waveform.style.setProperty("--played", audio.currentTime / audio.duration * 100 + "%");
-      }
-    });
-    const parts = document.querySelectorAll("[data-part]");
-    for (const part of parts) {
-      part.addEventListener("click", () => {
-        for (const item of parts) item.setAttribute("aria-pressed", item === part);
-        waveform.style.setProperty("--played", "0%");
-        waveform.style.setProperty("--track", "url(" + part.dataset.part + ".webp)");
-        audio.src = part.dataset.part + ".mp3";
-        audio.setAttribute("aria-label", part.textContent);
-        audio.play().catch(() => { /* Playback can also be started from the native controls. */ });
-      });
-    }
-  </script>
-</section>
-<h2 id="specs">機能と対応環境</h2><section><dl class="spec"><dt>対応端末</dt><dd>iPhone / iPad、iOS・iPadOS 18以降</dd><dt>音源分離</dt><dd>ボーカル、カラオケ、ドラム、ベース、その他</dd><dt>会話の処理</dt><dd>ノイズ除去、風切り音軽減</dd><dt>再生</dt><dd>0.5〜2倍速、A–B区間再生</dd><dt>書き出し</dt><dd>選択したトラック全体のWAV出力</dd><dt>処理場所</dt><dd>端末内。分離モデルはアプリに同梱</dd></dl></section>
-<section><h2>対応ファイル</h2><p>「ファイル」から音声・動画を選択。WAV、MP3、M4A、MP4など、端末で読み込み可能な形式が対象です。動画からの出力も音声WAVとなります。</p></section>
-<section><h2>処理の範囲</h2><p>分離品質・処理時間は機種と音源により異なります。ノイズ除去は会話向けで、強い風による音割れや失われた音の復元には対応していません。処理中はアプリを前面で使用してください。</p></section>
-<section><a class="action" href="support.html">サポート</a></section></main><footer>© 2026 VoiceWake contributors</footer></body></html>
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>VoiceWake — 音源分離・ノイズ除去</title>
+    <meta name="description" content="iPhone・iPad向けの音源分離、会話のノイズ除去、速度変更アプリ。機能・対応環境・サポート情報。">
+  <link rel="stylesheet" href="/app-pages/_astro/voicewake.C_xm0a5f.css"></head>
+  <body class="wrap-anywhere" data-showcase="voice">
+    <header class="m-auto py-7 px-6 flex items-center justify-between gap-6 border-b border-b-line max-w-[1152px] max-[601px]:block max-[861px]:py-4">
+      <a class="brand text-[22px] no-underline inline-flex items-center gap-3 font-[750] tracking-[-.04em]" href="./">VoiceWake</a>
+      <nav class="flex gap-5 flex-wrap max-[601px]:gap-4 max-[601px]:mt-3" aria-label="ナビゲーション">
+        <a class="text-[14px] font-semibold no-underline hover:text-[#087462]" href="support.html">サポート</a>
+        <a class="text-[14px] font-semibold no-underline hover:text-[#087462]" href="privacy.html">プライバシー</a>
+        <a class="text-[14px] font-semibold no-underline hover:text-[#087462]" href="licenses.html">ライセンス</a>
+      </nav>
+    </header>
+    <main class="m-auto py-7 px-6 max-w-[1152px] max-[601px]:pt-3.5">
+      <section class="grid grid-cols-[.85fr_1.15fr] gap-[6%] items-center [margin-block:32px_72px] max-[861px]:grid-cols-[1fr] max-[861px]:gap-7 max-[861px]:mt-3.5 max-[861px]:mx-0 max-[861px]:mb-12">
+        <div>
+          <strong class="text-[#087462] tracking-[.08em] text-[14px]">iPhone / iPad</strong>
+          <h1 class="text-[length:clamp(30px,6vw,46px)] leading-[1.3] tracking-[-.04em] my-6.5 mx-0 lang-ja:my-5 lang-ja:text-[length:clamp(44px,5.6vw,76px)] lang-ja:leading-[1.35] max-[861px]:lang-ja:text-[length:min(8vw,52px)] max-[861px]:lang-ja:my-2.5 max-[861px]:lang-ja:mx-0">
+            音源分離と<br class="max-[861px]:hidden">ノイズ除去
+          </h1>
+          <p class="text-[#435a60] leading-[2] text-pretty">
+            楽曲からボーカルや楽器の音を取り出したり、録音した会話の雑音を抑えたりできます。すべての処理は端末内で完結します。
+          </p>
+          <a class="inline-block mt-5.5 text-[#006453] font-[650] max-[861px]:mt-2.5" href="#specs">機能と対応環境を見る ↓</a>
+        </div>
+        <div class="listen min-w-0 m-0 [background:linear-gradient(130deg,#153c48,#091e2c_75%)] shadow-[0_20px_40px_-20px_#082f3a80] text-white rounded-[26px] p-[clamp(18px,4vw,36px)]">
+          <h2>パートごとに聴き比べる</h2>
+          <p class="text-pretty">試聴用に作った16秒の曲です。パートを選ぶと曲の先頭から再生します。</p>
+          <div class="waveform" aria-hidden="true"></div>
+          <div role="group" aria-label="試聴するパート">
+            <button class="hover:border-[#9ce7d7]" data-part="mix" aria-pressed="true">全パート</button>
+            <button class="hover:border-[#9ce7d7]" data-part="drums" aria-pressed="false">ドラム</button>
+            <button class="hover:border-[#9ce7d7]" data-part="bass" aria-pressed="false">ベース</button>
+            <button class="hover:border-[#9ce7d7]" data-part="keys" aria-pressed="false">キーボード</button>
+          </div>
+          <audio controls preload="metadata" src="mix.mp3" aria-label="試聴用の曲"></audio>
+          <small class="text-[12px]">各パートは作曲時の個別音源です。実際の分離結果は音源によって変わります。</small>
+        </div>
+        <script>
+          const audio = document.querySelector('.listen audio');
+          const waveform = document.querySelector('.waveform');
+          audio.addEventListener('timeupdate', () => {
+            if (audio.duration) {
+              waveform.style.setProperty('--played', (audio.currentTime / audio.duration) * 100 + '%');
+            }
+          });
+          const parts = document.querySelectorAll('[data-part]');
+          for (const part of parts) {
+            part.addEventListener('click', () => {
+              for (const item of parts) item.setAttribute('aria-pressed', item === part);
+              waveform.style.setProperty('--played', '0%');
+              // Relative URLs in a custom property resolve against the stylesheet, not the page.
+              const track = new URL(part.dataset.part + '.webp', location.href);
+              waveform.style.setProperty('--track', `url(${track})`);
+              audio.src = part.dataset.part + '.mp3';
+              audio.setAttribute('aria-label', part.textContent);
+              audio.play().catch(() => {
+                /* Playback can also be started from the native controls. */
+              });
+            });
+          }
+        </script>
+      </section>
+      <h2 class="text-[length:clamp(24px,3vw,32px)]" id="specs">
+        機能と対応環境
+      </h2>
+      <section class="mt-5">
+        <dl class="spec grid gap-0 m-0 border-t-2 border-t-ink grid-cols-[min(32%,220px)_1fr]">
+          <dt>対応端末</dt>
+          <dd>iPhone / iPad、iOS・iPadOS 18以降</dd>
+          <dt>音源分離</dt>
+          <dd>ボーカル、カラオケ、ドラム、ベース、その他</dd>
+          <dt>会話の処理</dt>
+          <dd>ノイズ除去、風切り音軽減</dd>
+          <dt>再生</dt>
+          <dd>0.5〜2倍速、A–B区間再生</dd>
+          <dt>書き出し</dt>
+          <dd>選択したトラック全体のWAV出力</dd>
+          <dt>処理場所</dt>
+          <dd>端末内。分離モデルはアプリに同梱</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>対応ファイル</h2>
+        <p class="text-pretty">
+          「ファイル」から音声・動画を選択。WAV、MP3、M4A、MP4など、端末で読み込み可能な形式が対象です。動画からの出力も音声WAVとなります。
+        </p>
+      </section>
+      <section>
+        <h2>処理の範囲</h2>
+        <p class="text-pretty">
+          分離品質・処理時間は機種と音源により異なります。ノイズ除去は会話向けで、強い風による音割れや失われた音の復元には対応していません。処理中はアプリを前面で使用してください。
+        </p>
+      </section>
+      <section>
+        <a class="inline-block bg-ink text-white no-underline py-2.5 px-5 rounded-[8px]" href="support.html">サポート</a>
+      </section>
+    </main>
+    <footer class="m-auto py-7 px-6 border-t border-t-line text-[13px] text-muted max-w-[1152px]">
+      © 2026 VoiceWake contributors
+    </footer>
+  </body>
+</html>

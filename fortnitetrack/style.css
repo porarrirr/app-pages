@@ -1,9 +1,0 @@
-:root { --ink:#102947; --link:#005ba7; --lime:#c1f749 }
-body { margin:0; color:var(--ink); background:linear-gradient(155deg,#e0f2ff,white 55%); font:1.05rem/1.85 "Avenir Next","Hiragino Sans",sans-serif }
-main { max-width:42rem; margin:auto; padding:3rem 6vw }
-header { font-weight:800; border-left:.6rem solid var(--lime); padding-left:1rem }
-h1,h2 { line-height:1.4; margin-top:1.6em }
-h1 { font-size:clamp(1.6rem,5vw,2.4rem) }
-h2 { font-size:1.2rem }
-a { color:var(--link); text-underline-offset:.25em; overflow-wrap:anywhere }
-section,footer { border-top:1px solid #b2cadb; margin-top:2rem; padding-top:1rem }

@@ -1,0 +1,229 @@
+---
+import '../../styles/otonuki.css';
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>オトヌキ｜動画から音声を抽出・M4Aに変換するiPhone・iPadアプリ</title>
+    <meta
+      name="description"
+      content="オトヌキはiPhone・iPad用の無料アプリです。動画から音声を抽出したり、音声ファイルを別の形式に変換したりできます。切り取り・結合・一括変換に対応し、M4A・Opus（CAF）・WAVで保存できます。"
+    />
+    <link rel="canonical" href="https://porarrirr.github.io/app-pages/otonuki/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OtoNuki" />
+    <meta property="og:url" content="https://porarrirr.github.io/app-pages/otonuki/" />
+    <meta property="og:title" content="オトヌキ｜動画から音声を抽出・M4Aに変換するiPhone・iPadアプリ" />
+    <meta
+      property="og:description"
+      content="オトヌキはiPhone・iPad用の無料アプリです。動画から音声を抽出したり、音声ファイルを別の形式に変換したりできます。切り取り・結合・一括変換に対応し、M4A・Opus（CAF）・WAVで保存できます。"
+    />
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/otonuki/assets/icon.png" />
+    <meta property="og:image:width" content="384" />
+    <meta property="og:image:height" content="384" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="assets/icon.png" />
+
+    <script is:inline type="module" src="assets/site.js?v=4"></script>
+  </head>
+  <body
+    class="marketing m-0 bg-paper text-ink leading-[1.65] wrap-anywhere"
+    data-showcase="oto"
+    data-page="home"
+  >
+    <header class="wrap masthead border-b border-b-line">
+      <a
+        class="inline-flex items-center gap-[.65rem] font-extrabold text-[1.25rem] no-underline"
+        href="./"
+        data-page-link
+      ><img class="rounded-[25%]" src="assets/icon.png" width="40" height="40" alt="" />OtoNuki</a>
+      <nav class="flex flex-wrap items-center gap-[.3rem]">
+        <a data-text="home" href="./" data-page-link aria-current="page">アプリ紹介</a>
+        <a data-text="support" href="support.html" data-page-link>サポート</a>
+        <a data-text="privacy" href="privacy-policy.html" data-page-link>プライバシーポリシー</a>
+      </nav>
+      <label class="language flex items-center gap-2" hidden><span data-text="language">言語</span>
+        <span class="select-wrap relative min-w-0"><select class="hover:bg-none hover:bg-field" id="language"></select></span></label>
+    </header>
+    <main class="wrap">
+      <section class="landing py-[clamp(32px,5vw,56px)]">
+        <div class="pitch">
+          <h1
+            class="title [margin-block-start:0] after:content-[''] after:inline-block after:w-[.16em] after:h-[.16em] after:rounded-[50%] after:bg-accent after:ms-[.14em] lang-ja:leading-[1.35]"
+            data-text="headline"
+          >
+            動画から音声を取り出す
+          </h1>
+          <p class="text-muted max-w-160 [margin-block-end:1rem] text-[17px] leading-[1.8]" data-text="intro">
+            オトヌキはiPhone・iPad用の無料アプリです。動画から音声を抽出したり、音声ファイルを別の形式に変換したりできます。切り取り・結合・一括変換に対応し、M4A・Opus（CAF）・WAVで保存できます。
+          </p>
+          <ul class="flex flex-wrap gap-[.45rem] list-none p-0 mt-0 mx-0 mb-[.8rem]">
+            <li
+              class="rounded-[99rem] py-[.33rem] px-[.72rem] bg-field font-bold text-[.88rem]"
+              data-text="freeLabel"
+            >
+              すべて無料・広告なし
+            </li>
+            <li
+              class="rounded-[99rem] py-[.33rem] px-[.72rem] bg-field font-bold text-[.88rem]"
+              data-text="deviceLabel"
+            >
+              端末の中だけで処理
+            </li>
+          </ul>
+          <p class="text-muted text-[.9rem]" data-text="requirements">
+            iPhone・iPad対応（iOS・iPadOS 17以降）
+          </p>
+          <a
+            class="inline-flex items-center min-h-[2.8rem] rounded-[99rem] bg-accent text-[#1a1a1a] font-extrabold no-underline py-[.8rem] px-[1.7rem] shadow-[0_6px_18px_#ff5a1f22] hover:bg-none hover:bg-[#ff7b48]"
+            href="https://apps.apple.com/app/id6837592040"
+          >App Store</a>
+          <a class="inline-block font-[720] py-[.7rem] px-4" data-text="howLink" href="#how">使い方を見る</a>
+        </div>
+        <div class="editor">
+          <img
+            class="w-[min(100%,330px)] h-auto rounded-[15px] shadow-[0_14px_36px_#30241429]"
+            src="assets/trim-ja.webp"
+            alt="OtoNuki"
+            width="585"
+            height="796"
+          />
+          <div class="outputs rounded-[.9rem] p-[.9rem] bg-ink text-paper w-[min(100%,370px)] text-center">
+            <h2 class="text-[1rem] [margin-block-end:.65rem]" data-text="formatsTitle">
+              保存できる形式
+            </h2>
+            <ul class="flex flex-wrap gap-[.45rem] list-none p-0 m-0 justify-center">
+              <li>
+                <a class="text-inherit text-[.9rem] underline-offset-[3px]" href="#aac">M4A (AAC)</a>
+              </li>
+              <li>
+                <a class="text-inherit text-[.9rem] underline-offset-[3px]" href="#opus">Opus (CAF)</a>
+              </li>
+              <li>
+                <a class="text-inherit text-[.9rem] underline-offset-[3px]" href="#wav">WAV</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section
+        class="[margin-block-end:clamp(2.25rem,5vw,4.25rem)] border-t border-t-line [padding-block-start:clamp(1.35rem,3vw,2.25rem)]"
+        aria-labelledby="features"
+      >
+        <h2 data-text="featuresTitle" id="features">
+          できること
+        </h2>
+        <div class="features-grid">
+          <article class="rounded-[1.25rem] bg-card border border-line p-[clamp(1rem,2.5vw,1.6rem)]">
+            <h3 class="text-[1.2rem] leading-[1.35] mt-0 mx-0 mb-[.65rem]" data-text="extractTitle">
+              音声を取り出す
+            </h3>
+            <p class="[margin-block-end:0] text-muted" data-text="extractBody">
+              「写真」や「ファイル」から素材を選び、音声として保存できます。複数の素材もまとめて変換できます。
+            </p>
+          </article>
+          <article class="rounded-[1.25rem] bg-card border border-line p-[clamp(1rem,2.5vw,1.6rem)]">
+            <h3 class="text-[1.2rem] leading-[1.35] mt-0 mx-0 mb-[.65rem]" data-text="editTitle">
+              切り取り・結合
+            </h3>
+            <p class="[margin-block-end:0] text-muted" data-text="editBody">
+              残したい区間を切り取ったり、複数の素材を好きな順につなげたりできます。
+            </p>
+          </article>
+          <article class="rounded-[1.25rem] bg-card border border-line p-[clamp(1rem,2.5vw,1.6rem)]">
+            <h3 class="text-[1.2rem] leading-[1.35] mt-0 mx-0 mb-[.65rem]" data-text="batchTitle">
+              一括変換
+            </h3>
+            <p class="[margin-block-end:0] text-muted" data-text="batchBody">
+              複数の動画や音声を選び、同じ出力形式でまとめて変換できます。
+            </p>
+          </article>
+        </div>
+      </section>
+      <section
+        class="[margin-block-end:clamp(2.25rem,5vw,4.25rem)] rounded-[1.25rem] bg-card border border-line p-[clamp(1rem,2.5vw,1.6rem)]"
+        id="how"
+        aria-labelledby="how-title"
+      >
+        <h2 data-text="howTitle" id="how-title">
+          使い方
+        </h2>
+        <ol class="text-muted grid gap-[.65rem] ps-[1.45rem] [margin-block:0_1rem] max-w-212">
+          <li class="ps-1" data-text="startBody">
+            ホームから素材を取り込み、選択して「音声にする」を押します。形式を選んで保存すると、作成した音声が「ライブラリ」に表示されます。
+          </li>
+          <li class="ps-1" data-text="shareBody">
+            「ライブラリ」で作成した音声のメニューを開き、「ファイルに保存」または共有を選択してください。
+          </li>
+        </ol>
+        <a class="inline-block font-[720]" data-text="support" href="support.html" data-page-link>サポート</a>
+      </section>
+      <section class="formats [margin-block-end:clamp(2.25rem,5vw,4.25rem)]" aria-labelledby="formats">
+        <h2 data-text="formatsTitle" id="formats">
+          保存できる形式
+        </h2>
+        <dl class="m-0">
+          <div
+            class="rounded-[1.25rem] bg-card border border-line p-[clamp(1rem,2.5vw,1.6rem)] scroll-mt-20 target:[outline:3px_solid_var(--accent)]"
+            id="aac"
+          >
+            <dt class="text-[1.35rem] font-extrabold [margin-block-end:.35rem] flex gap-2.5 items-center before:content-[''] before:w-[9px] before:h-[9px] before:rounded-[50%] before:bg-accent">
+              M4A (AAC)
+            </dt>
+            <dd class="text-muted m-0">
+              <span data-text="m4aUse">ファイルの容量を抑えられます</span>
+            </dd>
+          </div>
+          <div
+            class="rounded-[1.25rem] bg-card border border-line p-[clamp(1rem,2.5vw,1.6rem)] scroll-mt-20 target:[outline:3px_solid_var(--accent)]"
+            id="opus"
+          >
+            <dt class="text-[1.35rem] font-extrabold [margin-block-end:.35rem] flex gap-2.5 items-center before:content-[''] before:w-[9px] before:h-[9px] before:rounded-[50%] before:bg-accent">
+              Opus (CAF)
+            </dt>
+            <dd class="text-muted m-0">.caf</dd>
+          </div>
+          <div
+            class="rounded-[1.25rem] bg-card border border-line p-[clamp(1rem,2.5vw,1.6rem)] scroll-mt-20 target:[outline:3px_solid_var(--accent)]"
+            id="wav"
+          >
+            <dt class="text-[1.35rem] font-extrabold [margin-block-end:.35rem] flex gap-2.5 items-center before:content-[''] before:w-[9px] before:h-[9px] before:rounded-[50%] before:bg-accent">
+              WAV
+            </dt>
+            <dd class="text-muted m-0">
+              <span data-text="wavUse">編集向けの非圧縮音声</span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <section
+        class="[margin-block-end:clamp(2.25rem,5vw,4.25rem)] text-paper bg-ink rounded-[1.25rem] p-[clamp(1.25rem,4vw,2.75rem)]"
+        aria-labelledby="privacy-heading"
+      >
+        <h2 data-text="localTitle" id="privacy-heading">
+          端末の中だけで処理
+        </h2>
+        <p class="max-w-192" data-text="localBody">
+          取り込んだ動画や音声を開発者のサーバーへアップロードする機能はありません。アカウント登録も不要で、すべての機能を広告なしで使えます。
+        </p>
+        <a class="inline-block font-[720]" data-text="privacy" href="privacy-policy.html" data-page-link>プライバシーポリシー</a>
+      </section>
+    </main>
+    <footer class="wrap flex items-center justify-between flex-wrap gap-4 py-[1.2rem] border-t border-t-line [margin-block-start:4rem] text-[.95rem]">
+      <a
+        class="inline-flex items-center gap-[.65rem] font-extrabold text-[1.25rem] no-underline"
+        href="./"
+        data-page-link
+      ><img class="rounded-[25%]" src="assets/icon.png" width="32" height="32" alt="" />OtoNuki</a>
+      <nav class="flex flex-wrap items-center gap-[.3rem]">
+        <a data-text="support" href="support.html" data-page-link>サポート</a>
+        <a data-text="privacy" href="privacy-policy.html" data-page-link>プライバシーポリシー</a>
+      </nav>
+    </footer>
+  </body>
+</html>

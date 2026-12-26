@@ -1,0 +1,26 @@
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities) source(none);
+@source '../pages/ikudoki/**/privacy/index.astro';
+@source '../pages/ikudoki/**/support/index.astro';
+
+@custom-variant not-lang-ja (&:not(:lang(ja)));
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  a {
+    color: #126456;
+    text-underline-offset: 0.2em;
+  }
+  h2 {
+    font-size: 1.22rem;
+    border-top: 1px solid #ccdcd5;
+    padding-top: 1.3rem;
+    margin: 2rem 0 0.5rem;
+  }
+  p {
+    margin: 0.65rem 0;
+  }
+}

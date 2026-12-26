@@ -1,0 +1,66 @@
+@layer theme, base, utilities;
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/utilities' layer(utilities) source(none);
+@source '../pages/sumaho-hikaku/**/privacy.astro';
+
+@custom-variant lang-ja (&:lang(ja));
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', sans-serif;
+    line-height: 1.8;
+    color: #172033;
+    background: #f6f8fb;
+  }
+  h2 {
+    margin-top: 32px;
+    font-size: 1.15rem;
+    border-left: 4px solid #2563eb;
+    padding-left: 10px;
+  }
+  a {
+    color: #2563eb;
+  }
+  p {
+    color: #4d586b;
+  }
+  .lang a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 12px;
+    border: 1px solid #d7deea;
+    border-radius: 8px;
+    background: #fff;
+    color: #5b6578;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .lang a[aria-current='true'] {
+    color: #172033;
+    border-color: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    p {
+      color: #bcc7d8;
+    }
+    .lang a {
+      background: #171d29;
+      border-color: #2b3546;
+      color: #bcc7d8;
+    }
+    .lang a[aria-current='true'] {
+      color: #f4f7fb;
+      border-color: #2563eb;
+    }
+  }
+
+  body:lang(en) {
+    font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  }
+  body:lang(zh) {
+    font-family:
+      -apple-system, BlinkMacSystemFont, 'PingFang TC', 'PingFang SC', 'Microsoft JhengHei', sans-serif;
+  }
+}

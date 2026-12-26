@@ -1,0 +1,6 @@
+[
+  {"path":"","lang":"ja","hreflang":"ja","label":"日本語"},
+  {"path":"en","lang":"en-US","hreflang":"en-US","label":"English"},
+  {"path":"zh-hans","lang":"zh-Hans","hreflang":"zh-Hans","label":"简体中文"},
+  {"path":"zh-hant","lang":"zh-Hant","hreflang":"zh-Hant","label":"繁體中文"}
+]

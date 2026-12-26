@@ -1,940 +1,981 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja" data-lang="ja">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>StudyTrail｜今日も、一歩ずつ。勉強タイマー・参考書管理・スマホ集中制限</title>
-  <meta name="description" content="StudyTrailは、勉強タイマー・参考書の進捗管理と自動復習・スマホの集中制限・時間割・試験カウントダウン・9種のウィジェットをひとつにまとめた学習記録アプリです。登録不要・広告なしですぐ始められます。">
-  <meta name="apple-itunes-app" content="app-id=6771300607">
-  <meta name="theme-color" content="#F2F3F7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141D1A" media="(prefers-color-scheme: dark)">
-  <link rel="canonical" href="https://porarrirr.github.io/app-pages/gaien/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="StudyTrail">
-  <meta property="og:url" content="https://porarrirr.github.io/app-pages/gaien/">
-  <meta property="og:title" content="StudyTrail｜今日も、一歩ずつ。学習記録・タイマー・スマホ集中制限">
-  <meta property="og:description" content="勉強タイマー、参考書の問題進捗グリッドと自動復習、スクリーンタイム集中制限、時間割、9種のウィジェットを一つのアプリで使えます。アカウント不要・広告なし。">
-  <meta property="og:image" content="https://porarrirr.github.io/app-pages/gaien/assets/app-icon.png">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="assets/app-icon.webp" type="image/webp">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/vendor/remixicon/remixicon.css">
-  <link rel="stylesheet" href="assets/style.css">
-  <script>
-    (() => {
-      try {
-        const t = localStorage.getItem('studytrail-theme');
-        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-          document.documentElement.classList.add('dark');
-        }
-        const RTL = new Set(['ar-SA', 'he', 'ur-PK']);
-        const ALIAS = { en: 'en-US', zh: 'zh-Hans', pt: 'pt-BR', ar: 'ar-SA', ur: 'ur-PK', es: 'es-ES', fr: 'fr-FR', de: 'de-DE' };
-        const p = new URLSearchParams(location.search).get('lang');
-        let l = (p || localStorage.getItem('studytrail-lang') || '').trim();
-        l = ALIAS[l.toLowerCase()] || l;
-        if (/^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})?$/.test(l)) {
-          document.documentElement.dataset.lang = l;
-          document.documentElement.lang = l;
-          document.documentElement.dir = RTL.has(l) ? 'rtl' : 'ltr';
-        }
-      } catch (_) {}
-    })();
-  </script>
-  <script src="assets/site.js?v=2" defer></script>
-<link rel="stylesheet" href="../showcase.css">
-<script src="../preview.js" defer></script>
-  <style>
-    #main { overflow-wrap: anywhere; }
-    #main .grid > * { min-width: 0; }
-    @media (max-width: 480px) {
-      .st-glass-nav select[data-lang-select] { max-width: clamp(3rem, 100vw - 286px, 8rem); }
-    }
-    @media (max-width: 359px) {
-      .st-glass-nav a[href="index.html"] > img + span { display: none; }
-    }
-  </style>
-</head>
-<body data-showcase="study" class="min-h-screen selection:bg-forest-800 selection:text-white dark:selection:bg-forest-300 dark:selection:text-forest-950">
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-forest-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">
-    <span data-i18n="s010">本文へ移動</span>
-      </a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StudyTrail｜今日も、一歩ずつ。勉強タイマー・参考書管理・スマホ集中制限</title>
+    <meta name="description" content="StudyTrailは、勉強タイマー・参考書の進捗管理と自動復習・スマホの集中制限・時間割・試験カウントダウン・9種のウィジェットをひとつにまとめた学習記録アプリです。登録不要・広告なしですぐ始められます。">
+    <meta name="apple-itunes-app" content="app-id=6771300607">
+    <meta name="theme-color" content="#F2F3F7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141D1A" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://porarrirr.github.io/app-pages/gaien/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StudyTrail">
+    <meta property="og:url" content="https://porarrirr.github.io/app-pages/gaien/">
+    <meta property="og:title" content="StudyTrail｜今日も、一歩ずつ。学習記録・タイマー・スマホ集中制限">
+    <meta property="og:description" content="勉強タイマー、参考書の問題進捗グリッドと自動復習、スクリーンタイム集中制限、時間割、9種のウィジェットを一つのアプリで使えます。アカウント不要・広告なし。">
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/gaien/assets/app-icon.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="assets/app-icon.webp" type="image/webp">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/remixicon/remixicon.css">
 
+    <script>
+      (() => {
+        try {
+          const t = localStorage.getItem('studytrail-theme');
+          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+          const RTL = new Set(['ar-SA', 'he', 'ur-PK']);
+          const ALIAS = {
+            en: 'en-US',
+            zh: 'zh-Hans',
+            pt: 'pt-BR',
+            ar: 'ar-SA',
+            ur: 'ur-PK',
+            es: 'es-ES',
+            fr: 'fr-FR',
+            de: 'de-DE',
+          };
+          const p = new URLSearchParams(location.search).get('lang');
+          let l = (p || localStorage.getItem('studytrail-lang') || '').trim();
+          l = ALIAS[l.toLowerCase()] || l;
+          if (/^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})?$/.test(l)) {
+            document.documentElement.dataset.lang = l;
+            document.documentElement.lang = l;
+            document.documentElement.dir = RTL.has(l) ? 'rtl' : 'ltr';
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <script src="assets/site.js?v=2" defer></script>
 
-  <header class="st-glass-nav sticky top-0 z-40">
-    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-      <a href="index.html" class="flex items-center gap-2.5 text-[17px] font-bold tracking-tight text-[#111815] dark:text-[#F1F5F3]" aria-current="page">
-        <img src="assets/app-icon.webp" alt="" width="34" height="34" class="h-[34px] w-[34px] rounded-[9px] shadow-sm ring-1 ring-black/5 dark:ring-white/10">
-        <span>StudyTrail</span>
-      </a>
-
-      <nav class="hidden items-center gap-1 rounded-full bg-black/[0.04] p-1 dark:bg-white/[0.06] md:flex" aria-label="Main navigation" data-i18n-aria="aria.mainnav">
-        <a href="#features" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-[#111815] shadow-xs dark:bg-[#2A3733] dark:text-[#F1F5F3]">
-          <span data-i18n="s011">機能</span>
-                  </a>
-        <a href="#all-features" class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white">
-          <span data-i18n="s012">全機能一覧</span>
-                  </a>
-        <a href="support.html" class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white">
-          <span data-i18n="s013">サポート</span>
-                  </a>
-        <a href="privacy.html" class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white">
-          <span data-i18n="s014">プライバシー</span>
-                  </a>
-      </nav>
-
-      <div class="flex items-center gap-2">
-        <label class="relative inline-flex h-9 items-center gap-1.5 rounded-full border border-[#DDE2DF] bg-white/80 pl-3 pr-1.5 text-xs font-semibold text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]">
-          <i class="ri-translate-2 text-sm text-forest-800 dark:text-forest-300" aria-hidden="true"></i>
-          <select data-lang-select data-i18n-aria="aria.lang" aria-label="Language" class="cursor-pointer appearance-none bg-transparent py-1 pl-0.5 pr-5 text-xs font-semibold text-inherit outline-none"></select>
-          <i class="ri-arrow-down-s-line pointer-events-none absolute right-2.5 text-sm" aria-hidden="true"></i>
-        </label>
-        <button type="button" data-theme-toggle aria-label="Toggle color theme" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]" data-i18n-aria="aria.theme">
-          <i class="ri-sun-line hidden text-base" data-icon-sun aria-hidden="true"></i>
-          <i class="ri-moon-clear-line text-base" data-icon-moon aria-hidden="true"></i>
-        </button>
-        <a href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer" class="hidden h-9 items-center gap-1.5 rounded-full bg-forest-800 px-4 text-xs font-semibold text-white transition hover:bg-forest-900 dark:bg-forest-300 dark:text-forest-950 dark:hover:bg-forest-200 sm:inline-flex">
-          <i class="ri-apple-fill text-sm" aria-hidden="true"></i>
-          <span data-i18n="s015">App Store</span>
-                  </a>
-        <button type="button" data-mobile-menu-toggle aria-expanded="false" aria-label="Menu" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#111815] dark:border-[#303E37] dark:bg-[#202A27] dark:text-white md:hidden" data-i18n-aria="aria.menu">
-          <i class="ri-menu-3-line text-lg" data-menu-open aria-hidden="true"></i>
-          <i class="ri-close-line hidden text-lg" data-menu-close aria-hidden="true"></i>
-        </button>
+    <script src="../preview.js" defer></script>
+  <link rel="stylesheet" href="/app-pages/_astro/gaien.Mcd4rW8O.css"></head>
+  <body class="min-h-screen selection:bg-forest-800 selection:text-white dark:selection:bg-forest-300 dark:selection:text-forest-950" data-showcase="study">
+    <a class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-forest-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white" href="#main"> 
+      <span data-i18n="s010">本文へ移動</span> </a>
+    <header class="st-glass-nav sticky top-0 z-40">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <a class="flex items-center gap-2.5 text-[17px] font-bold tracking-tight text-[#111815] dark:text-[#F1F5F3]" href="index.html" aria-current="page"> 
+          <img class="h-[34px] w-[34px] rounded-[9px] shadow-sm ring-1 ring-black/5 dark:ring-white/10" src="assets/app-icon.webp" alt="" width="34" height="34">
+          <span>StudyTrail</span> </a>
+        <nav class="hidden items-center gap-1 rounded-full bg-black/[0.04] p-1 dark:bg-white/[0.06] md:flex" aria-label="Main navigation" data-i18n-aria="aria.mainnav">
+          <a class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-[#111815] shadow-xs dark:bg-[#2A3733] dark:text-[#F1F5F3]" href="#features"> 
+            <span data-i18n="s011">機能</span> </a>
+          <a class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white" href="#all-features"> 
+            <span data-i18n="s012">全機能一覧</span> </a>
+          <a class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white" href="support.html"> 
+            <span data-i18n="s013">サポート</span> </a>
+          <a class="rounded-full px-4 py-1.5 text-sm font-medium text-[#54645E] transition hover:text-[#111815] dark:text-[#A4B7AE] dark:hover:text-white" href="privacy.html"> 
+            <span data-i18n="s014">プライバシー</span> </a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <label class="relative inline-flex h-9 items-center gap-1.5 rounded-full border border-[#DDE2DF] bg-white/80 text-xs font-semibold text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]"> 
+            <i class="ri-translate-2 text-sm text-forest-800 dark:text-forest-300" aria-hidden="true"></i>
+            <select class="bg-transparent py-1 text-xs font-semibold" data-lang-select data-i18n-aria="aria.lang" aria-label="Language"></select>
+            <i class="ri-arrow-down-s-line pointer-events-none absolute right-2.5 text-sm" aria-hidden="true"></i> </label>
+          <button class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#2C3A35] transition hover:bg-white dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#DCE6E1] dark:hover:bg-[#2A3733]" type="button" data-theme-toggle aria-label="Toggle color theme" data-i18n-aria="aria.theme"><i class="ri-sun-line hidden text-base" data-icon-sun aria-hidden="true"></i>
+            <i class="ri-moon-clear-line text-base" data-icon-moon aria-hidden="true"></i></button>
+          <a class="hidden h-9 items-center gap-1.5 rounded-full bg-forest-800 px-4 text-xs font-semibold text-white transition hover:bg-forest-900 dark:bg-forest-300 dark:text-forest-950 dark:hover:bg-forest-200 sm:inline-flex" href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer"> 
+            <i class="ri-apple-fill text-sm" aria-hidden="true"></i>
+            <span data-i18n="s015">App Store</span> </a>
+          <button class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#DDE2DF] bg-white/80 text-[#111815] dark:border-[#303E37] dark:bg-[#202A27] dark:text-white md:hidden" type="button" data-mobile-menu-toggle aria-expanded="false" aria-label="Menu" data-i18n-aria="aria.menu"><i class="ri-menu-3-line text-lg" data-menu-open aria-hidden="true"></i>
+            <i class="ri-close-line hidden text-lg" data-menu-close aria-hidden="true"></i></button>
+        </div>
       </div>
-    </div>
-
-
-    <div data-mobile-menu class="hidden border-t border-[#E8EBE9] bg-white/95 px-4 py-4 backdrop-blur-xl dark:border-[#303E37] dark:bg-[#141D1A]/95 md:hidden">
-      <div class="flex flex-col gap-1.5">
-        <a href="#features" class="rounded-2xl bg-[#F2F3F7] px-4 py-2.5 text-sm font-semibold text-[#111815] dark:bg-[#202A27] dark:text-white">
-          <span data-i18n="s016">機能紹介</span>        </a>
-        <a href="#all-features" class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]">
-          <span data-i18n="s012">全機能一覧</span>        </a>
-        <a href="support.html" class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]">
-          <span data-i18n="s017">サポート・FAQ</span>        </a>
-        <a href="privacy.html" class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]">
-          <span data-i18n="s018">プライバシーポリシー</span>        </a>
-        <a href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center justify-center gap-2 rounded-2xl bg-forest-800 px-4 py-3 text-sm font-semibold text-white dark:bg-forest-300 dark:text-forest-950">
-          <i class="ri-apple-fill text-base" aria-hidden="true"></i>
-          <span data-i18n="s019">App Store で入手</span>
-                  </a>
+      <div class="hidden border-t border-[#E8EBE9] bg-white/95 px-4 py-4 backdrop-blur-xl dark:border-[#303E37] dark:bg-[#141D1A]/95 md:hidden" data-mobile-menu>
+        <div class="flex flex-col gap-1.5">
+          <a class="rounded-2xl bg-[#F2F3F7] px-4 py-2.5 text-sm font-semibold text-[#111815] dark:bg-[#202A27] dark:text-white" href="#features"> 
+            <span data-i18n="s016">機能紹介</span> </a>
+          <a class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]" href="#all-features"> 
+            <span data-i18n="s012">全機能一覧</span> </a>
+          <a class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]" href="support.html"> 
+            <span data-i18n="s017">サポート・FAQ</span> </a>
+          <a class="rounded-2xl px-4 py-2.5 text-sm font-medium text-[#4A5953] dark:text-[#B4C5BC]" href="privacy.html"> 
+            <span data-i18n="s018">プライバシーポリシー</span> </a>
+          <a class="mt-2 inline-flex items-center justify-center gap-2 rounded-2xl bg-forest-800 px-4 py-3 text-sm font-semibold text-white dark:bg-forest-300 dark:text-forest-950" href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer"> 
+            <i class="ri-apple-fill text-base" aria-hidden="true"></i>
+            <span data-i18n="s019">App Store で入手</span> </a>
+        </div>
       </div>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <section class="st-hero-bg relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-24 lg:pt-18 lg:pb-28">
-      <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
-
-        <div class="lg:col-span-6">
-          <div class="inline-flex items-center gap-2 rounded-full border border-[#DDE2DF] bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-forest-800 shadow-2xs dark:border-[#303E37] dark:bg-[#202A27] dark:text-forest-300">
-            <span class="inline-block h-2 w-2 rounded-full bg-forest-600 dark:bg-forest-300"></span>
-            <span data-i18n="s020">登録不要・広告なし・50言語対応</span>
-                      </div>
-
-          <h1 class="mt-5 text-[42px] leading-[1.12] font-extrabold tracking-tight text-[#111815] dark:text-[#F1F5F3] sm:text-[54px] lg:text-[60px]">
-            <span data-i18n="s021">今日も、<br><span class="text-forest-800 dark:text-forest-300">一歩ずつ。</span></span>
-                      </h1>
-
-          <p class="mt-5 max-w-xl text-base leading-relaxed text-[#4C5C56] dark:text-[#A9BCB2] sm:text-[17px]">
-            <span data-i18n="s022">勉強タイマー、参考書の問題進捗と自動復習、スマホの集中制限、時間割、試験までの日数表示を利用できます。「どれだけ勉強したか」だけでなく、「次に何を復習すべきか」まで迷わず続けられる学習空間です。</span>
-                      </p>
-
-
-          <div class="mt-8 flex flex-wrap items-center gap-3">
-            <a href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 rounded-full bg-forest-800 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-forest-800/20 transition hover:-translate-y-0.5 hover:bg-forest-900 dark:bg-forest-100 dark:text-forest-950 dark:shadow-black/30 dark:hover:bg-white">
-              <i class="ri-apple-fill text-lg" aria-hidden="true"></i>
-              <span data-i18n="s023">App Store で無料ダウンロード</span>
-                            <i class="ri-arrow-right-up-line text-base opacity-80" aria-hidden="true"></i>
-            </a>
-            <a href="#features" class="inline-flex items-center gap-2 rounded-full border border-[#D8DFDB] bg-white px-5 py-3.5 text-sm font-semibold text-[#1A2622] transition hover:border-forest-800/40 hover:bg-[#FAFBF9] dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#E8EFEA] dark:hover:border-forest-300/40">
-              <span data-i18n="s024">機能を見る</span>
-                            <i class="ri-arrow-down-line text-base" aria-hidden="true"></i>
-            </a>
-          </div>
-
-
-          <p class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium text-[#5E6E68] dark:text-[#8FA39A]">
-            <span class="inline-flex items-center gap-1.5"><i class="ri-smartphone-line text-sm"></i><span data-i18n="s025">iPhone（iOS 16+）</span></span>
-            <span class="inline-flex items-center gap-1.5"><i class="ri-tablet-line text-sm"></i><span data-i18n="s026">iPad（Split View対応）</span></span>
-            <span class="inline-flex items-center gap-1.5"><i class="ri-android-fill text-sm"></i><span data-i18n="s027">Android（8.0+）</span></span>
-          </p>
-
-
+    </header>
+    <main id="main">
+      <section class="st-hero-bg relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-24 lg:pt-18 lg:pb-28">
+        <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+          <div class="lg:col-span-6">
+            <div class="inline-flex items-center gap-2 rounded-full border border-[#DDE2DF] bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-forest-800 shadow-2xs dark:border-[#303E37] dark:bg-[#202A27] dark:text-forest-300">
+              <span class="inline-block h-2 w-2 rounded-full bg-forest-600 dark:bg-forest-300"></span>
+              <span data-i18n="s020">登録不要・広告なし・50言語対応</span>
+            </div>
+            <h1 class="mt-5 text-[42px] leading-[1.12] font-extrabold tracking-tight text-[#111815] dark:text-[#F1F5F3] sm:text-[54px] lg:text-[60px]">
+              <span data-i18n="s021">今日も、<br><span class="text-forest-800 dark:text-forest-300">一歩ずつ。</span></span>
+            </h1>
+            <p class="mt-5 max-w-xl text-base leading-relaxed text-[#4C5C56] dark:text-[#A9BCB2] sm:text-[17px]">
+              <span data-i18n="s022">勉強タイマー、参考書の問題進捗と自動復習、スマホの集中制限、時間割、試験までの日数表示を利用できます。「どれだけ勉強したか」だけでなく、「次に何を復習すべきか」まで迷わず続けられる学習空間です。</span>
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a class="inline-flex items-center gap-2.5 rounded-full bg-forest-800 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-forest-800/20 transition hover:-translate-y-0.5 hover:bg-forest-900 dark:bg-forest-100 dark:text-forest-950 dark:shadow-black/30 dark:hover:bg-white" href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer"> 
+                <i class="ri-apple-fill text-lg" aria-hidden="true"></i>
+                <span data-i18n="s023">App Store で無料ダウンロード</span>
+                <i class="ri-arrow-right-up-line text-base opacity-80" aria-hidden="true"></i> </a>
+              <a class="inline-flex items-center gap-2 rounded-full border border-[#D8DFDB] bg-white px-5 py-3.5 text-sm font-semibold text-[#1A2622] transition hover:border-forest-800/40 hover:bg-[#FAFBF9] dark:border-[#303E37] dark:bg-[#202A27] dark:text-[#E8EFEA] dark:hover:border-forest-300/40" href="#features"> 
+                <span data-i18n="s024">機能を見る</span>
+                <i class="ri-arrow-down-line text-base" aria-hidden="true"></i> </a>
+            </div>
+            <p class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium text-[#5E6E68] dark:text-[#8FA39A]">
+              <span class="inline-flex items-center gap-1.5"><i class="ri-smartphone-line text-sm"></i>
+                <span data-i18n="s025">iPhone（iOS 16+）</span></span>
+              <span class="inline-flex items-center gap-1.5"><i class="ri-tablet-line text-sm"></i>
+                <span data-i18n="s026">iPad（Split View対応）</span></span>
+              <span class="inline-flex items-center gap-1.5"><i class="ri-android-fill text-sm"></i>
+                <span data-i18n="s027">Android（8.0+）</span></span>
+            </p>
             <div class="study-tools">
               <div class="study-steps" role="tablist" aria-label="App screen preview" data-i18n-aria="aria.tabs">
-                <button type="button" role="tab" aria-controls="study-screen" aria-selected="true"
-                  data-hero-tab="home"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-forest-800 px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm transition">
-                  <i class="ri-home-5-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s034">ホーム</span>                </button>
-                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
-                  data-hero-tab="timer"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-timer-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s035">タイマー</span>                </button>
-                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
-                  data-hero-tab="problem-grid"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-grid-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s036">問題集</span>                </button>
-                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
-                  data-hero-tab="calendar"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-calendar-check-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s037">カレンダー</span>                </button>
-                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
-                  data-hero-tab="reports"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-bar-chart-grouped-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s038">レポート</span>                </button>
-                <button type="button" role="tab" aria-controls="study-screen" aria-selected="false"
-                  data-hero-tab="timetable"
-                  class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]">
-                  <i class="ri-table-line text-sm" aria-hidden="true"></i>
-                  <span data-i18n="s039">時間割</span>                </button>
+                <button class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-forest-800 px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm transition" type="button" role="tab" aria-controls="study-screen" aria-selected="true" data-hero-tab="home"><i class="ri-home-5-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s034">ホーム</span></button>
+                <button class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]" type="button" role="tab" aria-controls="study-screen" aria-selected="false" data-hero-tab="timer"><i class="ri-timer-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s035">タイマー</span></button>
+                <button class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]" type="button" role="tab" aria-controls="study-screen" aria-selected="false" data-hero-tab="problem-grid"><i class="ri-grid-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s036">問題集</span></button>
+                <button class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]" type="button" role="tab" aria-controls="study-screen" aria-selected="false" data-hero-tab="calendar"><i class="ri-calendar-check-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s037">カレンダー</span></button>
+                <button class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]" type="button" role="tab" aria-controls="study-screen" aria-selected="false" data-hero-tab="reports"><i class="ri-bar-chart-grouped-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s038">レポート</span></button>
+                <button class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#3B4B45] transition hover:text-[#111815] dark:bg-[#202A27] dark:text-[#B4C5BC]" type="button" role="tab" aria-controls="study-screen" aria-selected="false" data-hero-tab="timetable"><i class="ri-table-line text-sm" aria-hidden="true"></i>
+                  <span data-i18n="s039">時間割</span></button>
               </div>
               <p class="mt-2.5 text-center text-xs font-medium text-[#5C6B65] dark:text-[#9CB0A6]">
                 <span data-hero-caption aria-live="polite">ホーム：今日の学習進捗と「次の一歩」の自動復習を一目で把握</span>
-                              </p>
+              </p>
             </div>
-        </div>
-
-
-        <div class="lg:col-span-6">
-          <div class="relative mx-auto flex max-w-[440px] flex-col items-center">
-
-            <div id="study-screen" role="tabpanel" class="device-iphone w-[278px] sm:w-[308px]">
-              <div class="device-iphone-screen">
-                <img
-                  data-hero-screen
-                  data-screen="home"
-                  src="assets/screens/home.webp"
-                  alt="今日の学習時間155分と今日の復習を確認できるStudyTrailのホーム画面"
-                  width="720"
-                  height="1559"
-                  fetchpriority="high"
-                >
+          </div>
+          <div class="lg:col-span-6">
+            <div class="relative mx-auto flex max-w-[440px] flex-col items-center">
+              <div class="device-iphone w-[278px] sm:w-[308px]" id="study-screen" role="tabpanel">
+                <div class="device-iphone-screen">
+                  <img data-hero-screen data-screen="home" src="assets/screens/home.webp" alt="今日の学習時間155分と今日の復習を確認できるStudyTrailのホーム画面" width="720" height="1559" fetchpriority="high">
+                </div>
               </div>
             </div>
-
-
           </div>
         </div>
-      </div>
-    </section>
-
-
-    <section id="features" class="py-16 sm:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-
-        <div class="reveal max-w-2xl">
-          <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
-            <i class="ri-compass-3-line text-sm" aria-hidden="true"></i>
-            <span data-i18n="s041">StudyTrail の6つの柱</span>
-                      </p>
-          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-[#111815] dark:text-[#F1F5F3] sm:text-4xl">
-            <span data-i18n="s042">記録して終わらない。<br>次の集中と復習までつながる設計。</span>
-                      </h2>
-          <p class="mt-3 text-base text-[#54645E] dark:text-[#9CB0A6]">
-            <span data-i18n="s043">計測・教材管理・復習提案・スマホ制限・時間割・振り返りをひとつの落ち着いたインターフェースに統合しました。</span>
-                      </p>
-        </div>
-
-
-        <div class="reveal mt-12 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
-          <div class="grid items-center gap-10 lg:grid-cols-12">
-            <div class="lg:col-span-7">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-forest-800/10 px-3 py-1 text-xs font-bold text-forest-800 dark:bg-forest-300/15 dark:text-forest-300">
-                <i class="ri-timer-line text-sm"></i>
-                <span data-i18n="s044">01 · 勉強タイマー＆集中環境</span>
-                              </span>
-              <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
-                <span data-i18n="s045">勉強時間を測り、問題を解き、<br>結果を振り返れます。</span>
-                              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
-                <span data-i18n="s046">ストップウォッチ・カウントダウン（25分ポモドーロ等）・手動入力に対応。計測しながら解いた問題の正誤や小問の進捗までその場で記録できます。</span>
-                              </p>
-
-              <div class="mt-6 grid gap-3 sm:grid-cols-2">
-                <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
-                  <div class="flex items-center gap-2 text-sm font-bold text-[#111815] dark:text-white">
-                    <i class="ri-fullscreen-line text-forest-800 dark:text-forest-300"></i>
-                    <span data-i18n="s047">横画面集中＆置き時計モード</span>
-                                      </div>
-                  <p class="mt-1.5 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]">
-                    <span data-i18n="s048">机に置いて集中できるダーク全画面表示と、余計な情報を省いたシンプルな置き時計表示。</span>
-                                      </p>
-                </div>
-                <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
-                  <div class="flex items-center gap-2 text-sm font-bold text-[#111815] dark:text-white">
-                    <i class="ri-notification-badge-line text-forest-800 dark:text-forest-300"></i>
-                    <span data-i18n="s049">ライブアクティビティ対応</span>
-                                      </div>
-                  <p class="mt-1.5 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]">
-                    <span data-i18n="s050">ロック画面や Dynamic Island から残り時間を常時確認。アプリを閉じても計測が継続します。</span>
-                                      </p>
-                </div>
-                <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E] sm:col-span-2">
-                  <div class="flex flex-wrap items-center justify-between gap-2">
+      </section>
+      <section class="py-16 sm:py-24" id="features">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal max-w-2xl">
+            <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
+              <i class="ri-compass-3-line text-sm" aria-hidden="true"></i>
+              <span data-i18n="s041">StudyTrail の6つの柱</span>
+            </p>
+            <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-[#111815] dark:text-[#F1F5F3] sm:text-4xl">
+              <span data-i18n="s042">記録して終わらない。<br>次の集中と復習までつながる設計。</span>
+            </h2>
+            <p class="mt-3 text-base text-[#54645E] dark:text-[#9CB0A6]">
+              <span data-i18n="s043">計測・教材管理・復習提案・スマホ制限・時間割・振り返りをひとつの落ち着いたインターフェースに統合しました。</span>
+            </p>
+          </div>
+          <div class="reveal mt-12 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
+            <div class="grid items-center gap-10 lg:grid-cols-12">
+              <div class="lg:col-span-7">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-forest-800/10 px-3 py-1 text-xs font-bold text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"> 
+                  <i class="ri-timer-line text-sm"></i>
+                  <span data-i18n="s044">01 · 勉強タイマー＆集中環境</span> </span>
+                <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
+                  <span data-i18n="s045">勉強時間を測り、問題を解き、<br>結果を振り返れます。</span>
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
+                  <span data-i18n="s046">ストップウォッチ・カウントダウン（25分ポモドーロ等）・手動入力に対応。計測しながら解いた問題の正誤や小問の進捗までその場で記録できます。</span>
+                </p>
+                <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                  <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
                     <div class="flex items-center gap-2 text-sm font-bold text-[#111815] dark:text-white">
-                      <i class="ri-bear-smile-line text-forest-800 dark:text-forest-300"></i>
-                      <span data-i18n="s051">見守りペット（オンデバイス人物検出）</span>
-                                          </div>
-                    <span class="inline-flex items-center gap-1 rounded-full bg-forest-800/10 px-2.5 py-0.5 text-[11px] font-semibold text-forest-800 dark:bg-forest-300/15 dark:text-forest-300">
-                      <i class="ri-camera-off-line text-xs"></i>
-                      <span data-i18n="s052">映像の表示・保存・送信なし</span>
-                                          </span>
+                      <i class="ri-fullscreen-line text-forest-800 dark:text-forest-300"></i>
+                      <span data-i18n="s047">横画面集中＆置き時計モード</span>
+                    </div>
+                    <p class="mt-1.5 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]">
+                      <span data-i18n="s048">机に置いて集中できるダーク全画面表示と、余計な情報を省いたシンプルな置き時計表示。</span>
+                    </p>
                   </div>
-                  <p class="mt-1.5 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]">
-                    <span data-i18n="s053">カメラの端末内人物検出だけで勉強中の在席をやさしく見守り。カメラ映像は一切表示・録画・外部送信されない安心設計です。</span>
-                                      </p>
+                  <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
+                    <div class="flex items-center gap-2 text-sm font-bold text-[#111815] dark:text-white">
+                      <i class="ri-notification-badge-line text-forest-800 dark:text-forest-300"></i>
+                      <span data-i18n="s049">ライブアクティビティ対応</span>
+                    </div>
+                    <p class="mt-1.5 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]">
+                      <span data-i18n="s050">ロック画面や Dynamic Island から残り時間を常時確認。アプリを閉じても計測が継続します。</span>
+                    </p>
+                  </div>
+                  <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E] sm:col-span-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <div class="flex items-center gap-2 text-sm font-bold text-[#111815] dark:text-white">
+                        <i class="ri-bear-smile-line text-forest-800 dark:text-forest-300"></i>
+                        <span data-i18n="s051">見守りペット（オンデバイス人物検出）</span>
+                      </div>
+                      <span class="inline-flex items-center gap-1 rounded-full bg-forest-800/10 px-2.5 py-0.5 text-[11px] font-semibold text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"> 
+                        <i class="ri-camera-off-line text-xs"></i>
+                        <span data-i18n="s052">映像の表示・保存・送信なし</span> </span>
+                    </div>
+                    <p class="mt-1.5 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]">
+                      <span data-i18n="s053">カメラの端末内人物検出だけで勉強中の在席をやさしく見守り。カメラ映像は一切表示・録画・外部送信されない安心設計です。</span>
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-
-            <div class="flex justify-center lg:col-span-5">
-              <div class="device-iphone w-[256px] sm:w-[276px]">
-                <div class="device-iphone-screen">
-                  <img data-screen="timer" src="assets/screens/timer.webp" alt="数学問題集を計測中のStudyTrailタイマー画面" width="720" height="1559" loading="lazy">
+              <div class="flex justify-center lg:col-span-5">
+                <div class="device-iphone w-[256px] sm:w-[276px]">
+                  <div class="device-iphone-screen">
+                    <img data-screen="timer" src="assets/screens/timer.webp" alt="数学問題集を計測中のStudyTrailタイマー画面" width="720" height="1559" loading="lazy">
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-
-
-        <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
-          <div class="grid items-center gap-10 lg:grid-cols-12">
-            <div class="order-2 flex items-center justify-center gap-3 sm:gap-5 lg:order-1 lg:col-span-6">
-              <div class="device-iphone w-[48%] max-w-[235px] -rotate-1 transition duration-500 hover:rotate-0">
-                <div class="device-iphone-screen">
-                  <img data-screen="materials" src="assets/screens/materials.webp" alt="参考書ごとの問題進捗が並ぶ教材一覧画面" width="720" height="1559" loading="lazy">
+          <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
+            <div class="grid items-center gap-10 lg:grid-cols-12">
+              <div class="order-2 flex items-center justify-center gap-3 sm:gap-5 lg:order-1 lg:col-span-6">
+                <div class="device-iphone w-[48%] max-w-[235px] -rotate-1 transition duration-500 hover:rotate-0">
+                  <div class="device-iphone-screen">
+                    <img data-screen="materials" src="assets/screens/materials.webp" alt="参考書ごとの問題進捗が並ぶ教材一覧画面" width="720" height="1559" loading="lazy">
+                  </div>
+                </div>
+                <div class="device-iphone mt-8 w-[50%] max-w-[245px] rotate-1 transition duration-500 hover:rotate-0">
+                  <div class="device-iphone-screen">
+                    <img data-screen="problem-grid" src="assets/screens/problem-grid.webp" alt="問題ごとの正誤と復習回復度を5段階カラーで見える化する問題集グリッド" width="720" height="1559" loading="lazy">
+                  </div>
                 </div>
               </div>
-              <div class="device-iphone mt-8 w-[50%] max-w-[245px] rotate-1 transition duration-500 hover:rotate-0">
-                <div class="device-iphone-screen">
-                  <img data-screen="problem-grid" src="assets/screens/problem-grid.webp" alt="問題ごとの正誤と復習回復度を5段階カラーで見える化する問題集グリッド" width="720" height="1559" loading="lazy">
+              <div class="order-1 lg:order-2 lg:col-span-6">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-study-amber-soft px-3 py-1 text-xs font-bold text-[#9A5B00] dark:bg-[#3E2B12] dark:text-[#FFB340]"> 
+                  <i class="ri-book-open-line text-sm"></i>
+                  <span data-i18n="s054">02 · 参考書・問題集グリッド＆自動復習</span> </span>
+                <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
+                  <span data-i18n="s055">参考書の「何周目」も、<br>弱点も、ひと目でわかる。</span>
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
+                  <span data-i18n="s056">ISBN
+                    バーコードスキャンで参考書をかんたん登録。ページ単位・問題番号・小問単位まで細かく記録でき、間違えた問題の回復度を赤から黄緑の5段階カラーで可視化します。</span>
+                </p>
+                <div class="mt-6 rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs font-bold text-[#111815] dark:text-white"> 
+                      <i class="ri-repeat-2-line mr-1 text-forest-800 dark:text-forest-300"></i>
+                      <span data-i18n="s057">自動復習サイクル（間隔反復）</span> </span>
+                    <span class="text-[11px] font-semibold text-[#5C6B65] dark:text-[#9CB0A6]"> 
+                      <span data-i18n="s058">「次の一歩」へ自動表示</span> </span>
+                  </div>
+                  <div class="mt-3 grid grid-cols-4 gap-2 text-center">
+                    <div class="rounded-xl border border-study-red/25 bg-study-red-soft px-2 py-2.5 dark:border-[#FF6B64]/25 dark:bg-[#3D1F20]">
+                      <div class="tabular-nums-clean text-base font-extrabold text-study-red dark:text-[#FF6B64]">
+                        1<span class="text-[11px] font-semibold" data-i18n="s059">日後</span>
+                      </div>
+                      <div class="mt-0.5 text-[10px] font-medium text-[#7C3A3A] dark:text-[#E5A7A4]" data-i18n="s060">
+                        初回復習
+                      </div>
+                    </div>
+                    <div class="rounded-xl border border-study-amber/30 bg-study-amber-soft px-2 py-2.5 dark:border-[#FFB340]/25 dark:bg-[#3E2B12]">
+                      <div class="tabular-nums-clean text-base font-extrabold text-[#B46900] dark:text-[#FFB340]">
+                        3<span class="text-[11px] font-semibold" data-i18n="s059">日後</span>
+                      </div>
+                      <div class="mt-0.5 text-[10px] font-medium text-[#7F4D0A] dark:text-[#E9C483]" data-i18n="s061">
+                        定着確認
+                      </div>
+                    </div>
+                    <div class="rounded-xl border border-forest-800/20 bg-forest-50 px-2 py-2.5 dark:border-forest-300/20 dark:bg-[#1E332B]">
+                      <div class="tabular-nums-clean text-base font-extrabold text-forest-800 dark:text-forest-300">
+                        7<span class="text-[11px] font-semibold" data-i18n="s059">日後</span>
+                      </div>
+                      <div class="mt-0.5 text-[10px] font-medium text-[#3D5A4F] dark:text-[#A9CBB8]" data-i18n="s062">
+                        記憶強化
+                      </div>
+                    </div>
+                    <div class="rounded-xl border border-forest-800/25 bg-forest-800 px-2 py-2.5 text-white dark:border-forest-300/30 dark:bg-forest-300 dark:text-forest-950">
+                      <div class="tabular-nums-clean text-base font-extrabold">14<span class="text-[11px] font-semibold" data-i18n="s059">日後</span></div>
+                      <div class="mt-0.5 text-[10px] font-medium opacity-85" data-i18n="s063">
+                        長期定着
+                      </div>
+                    </div>
+                  </div>
                 </div>
+                <ul class="mt-5 space-y-2.5 text-sm text-[#394842] dark:text-[#C5D5CD]">
+                  <li class="flex items-start gap-2.5">
+                    <i class="ri-barcode-box-line mt-0.5 text-base text-forest-800 dark:text-forest-300"></i>
+                    <span data-i18n="s064">ISBN バーコードスキャン＆Google Books 検索で書誌情報を自動入力</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i class="ri-checkbox-multiple-line mt-0.5 text-base text-forest-800 dark:text-forest-300"></i>
+                    <span data-i18n="s065">章ごとの問題構成、正答率、5段階評価、メモ付き履歴をすべて整理</span>
+                  </li>
+                </ul>
               </div>
-            </div>
-
-            <div class="order-1 lg:order-2 lg:col-span-6">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-study-amber-soft px-3 py-1 text-xs font-bold text-[#9A5B00] dark:bg-[#3E2B12] dark:text-[#FFB340]">
-                <i class="ri-book-open-line text-sm"></i>
-                <span data-i18n="s054">02 · 参考書・問題集グリッド＆自動復習</span>
-                              </span>
-              <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
-                <span data-i18n="s055">参考書の「何周目」も、<br>弱点も、ひと目でわかる。</span>
-                              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
-                <span data-i18n="s056">ISBN バーコードスキャンで参考書をかんたん登録。ページ単位・問題番号・小問単位まで細かく記録でき、間違えた問題の回復度を赤から黄緑の5段階カラーで可視化します。</span>
-                              </p>
-
-
-              <div class="mt-6 rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span class="text-xs font-bold text-[#111815] dark:text-white">
-                    <i class="ri-repeat-2-line mr-1 text-forest-800 dark:text-forest-300"></i>
-                    <span data-i18n="s057">自動復習サイクル（間隔反復）</span>
-                                      </span>
-                  <span class="text-[11px] font-semibold text-[#5C6B65] dark:text-[#9CB0A6]">
-                    <span data-i18n="s058">「次の一歩」へ自動表示</span>
-                                      </span>
-                </div>
-                <div class="mt-3 grid grid-cols-4 gap-2 text-center">
-                  <div class="rounded-xl border border-study-red/25 bg-study-red-soft px-2 py-2.5 dark:border-[#FF6B64]/25 dark:bg-[#3D1F20]">
-                    <div class="tabular-nums-clean text-base font-extrabold text-study-red dark:text-[#FF6B64]">1<span class="text-[11px] font-semibold" data-i18n="s059">日後</span></div>
-                    <div class="mt-0.5 text-[10px] font-medium text-[#7C3A3A] dark:text-[#E5A7A4]" data-i18n="s060">初回復習</div>
-                                      </div>
-                  <div class="rounded-xl border border-study-amber/30 bg-study-amber-soft px-2 py-2.5 dark:border-[#FFB340]/25 dark:bg-[#3E2B12]">
-                    <div class="tabular-nums-clean text-base font-extrabold text-[#B46900] dark:text-[#FFB340]">3<span class="text-[11px] font-semibold" data-i18n="s059">日後</span></div>
-                    <div class="mt-0.5 text-[10px] font-medium text-[#7F4D0A] dark:text-[#E9C483]" data-i18n="s061">定着確認</div>
-                                      </div>
-                  <div class="rounded-xl border border-forest-800/20 bg-forest-50 px-2 py-2.5 dark:border-forest-300/20 dark:bg-[#1E332B]">
-                    <div class="tabular-nums-clean text-base font-extrabold text-forest-800 dark:text-forest-300">7<span class="text-[11px] font-semibold" data-i18n="s059">日後</span></div>
-                    <div class="mt-0.5 text-[10px] font-medium text-[#3D5A4F] dark:text-[#A9CBB8]" data-i18n="s062">記憶強化</div>
-                                      </div>
-                  <div class="rounded-xl border border-forest-800/25 bg-forest-800 px-2 py-2.5 text-white dark:border-forest-300/30 dark:bg-forest-300 dark:text-forest-950">
-                    <div class="tabular-nums-clean text-base font-extrabold">14<span class="text-[11px] font-semibold" data-i18n="s059">日後</span></div>
-                    <div class="mt-0.5 text-[10px] font-medium opacity-85" data-i18n="s063">長期定着</div>
-                                      </div>
-                </div>
-              </div>
-
-              <ul class="mt-5 space-y-2.5 text-sm text-[#394842] dark:text-[#C5D5CD]">
-                <li class="flex items-start gap-2.5"><i class="ri-barcode-box-line mt-0.5 text-base text-forest-800 dark:text-forest-300"></i><span data-i18n="s064">ISBN バーコードスキャン＆Google Books 検索で書誌情報を自動入力</span></li>
-                <li class="flex items-start gap-2.5"><i class="ri-checkbox-multiple-line mt-0.5 text-base text-forest-800 dark:text-forest-300"></i><span data-i18n="s065">章ごとの問題構成、正答率、5段階評価、メモ付き履歴をすべて整理</span></li>
-              </ul>
             </div>
           </div>
-        </div>
-
-
-        <div class="reveal mt-8 st-forest-card overflow-hidden p-6 sm:p-10 lg:p-12">
-          <div class="grid items-center gap-10 lg:grid-cols-12">
-            <div class="lg:col-span-6">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-forest-100">
-                <i class="ri-shield-keyhole-line text-sm"></i>
-                <span data-i18n="s066">03 · スマホの集中制限（iOS スクリーンタイム連携）</span>
-                              </span>
-              <h3 class="mt-4 text-2xl font-extrabold text-white sm:text-3xl">
-                <span data-i18n="s067">勉強した分だけスマホが使える。<br>意志力に頼らない集中設計。</span>
-                              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-[#CFE0D7] sm:text-base">
-                <span data-i18n="s068">Apple Family Controls と連携し、勉強タイマー・時間帯・1日の目標・場所の4つのルールで誘惑アプリをブロック。さらにチケット制や設定の期間固定ロックで、つい解除してしまう抜け道まで防ぎます。</span>
-                              </p>
-
-              <div class="mt-6 flex flex-wrap gap-2">
-                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100">
-                  <i class="ri-exchange-line"></i>
-                  <span data-i18n="s069">勉強→持ち時間の交換レート</span>                </span>
-                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100">
-                  <i class="ri-gift-line"></i>
-                  <span data-i18n="s070">目標達成ボーナス</span>                </span>
-                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100">
-                  <i class="ri-ticket-2-line"></i>
-                  <span data-i18n="s071">時間制解除チケット</span>                </span>
-                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100">
-                  <i class="ri-lock-2-line"></i>
-                  <span data-i18n="s072">設定の期間固定ロック</span>                </span>
+          <div class="reveal mt-8 st-forest-card overflow-hidden p-6 sm:p-10 lg:p-12">
+            <div class="grid items-center gap-10 lg:grid-cols-12">
+              <div class="lg:col-span-6">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-forest-100"> 
+                  <i class="ri-shield-keyhole-line text-sm"></i>
+                  <span data-i18n="s066">03 · スマホの集中制限（iOS スクリーンタイム連携）</span> </span>
+                <h3 class="mt-4 text-2xl font-extrabold text-white sm:text-3xl">
+                  <span data-i18n="s067">勉強した分だけスマホが使える。<br>意志力に頼らない集中設計。</span>
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-[#CFE0D7] sm:text-base">
+                  <span data-i18n="s068">Apple Family Controls
+                    と連携し、勉強タイマー・時間帯・1日の目標・場所の4つのルールで誘惑アプリをブロック。さらにチケット制や設定の期間固定ロックで、つい解除してしまう抜け道まで防ぎます。</span>
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100"> 
+                    <i class="ri-exchange-line"></i>
+                    <span data-i18n="s069">勉強→持ち時間の交換レート</span> </span>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100"> 
+                    <i class="ri-gift-line"></i>
+                    <span data-i18n="s070">目標達成ボーナス</span> </span>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100"> 
+                    <i class="ri-ticket-2-line"></i>
+                    <span data-i18n="s071">時間制解除チケット</span> </span>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-forest-100"> 
+                    <i class="ri-lock-2-line"></i>
+                    <span data-i18n="s072">設定の期間固定ロック</span> </span>
+                </div>
+                <p class="mt-4 text-xs text-[#9BB5A8]">
+                  <span data-i18n="s073">※
+                    場所ルール（ジオフェンス判定）の位置情報は端末内のみで処理され、サーバーや外部へ送信されません。</span>
+                </p>
               </div>
-              <p class="mt-4 text-xs text-[#9BB5A8]">
-                <span data-i18n="s073">※ 場所ルール（ジオフェンス判定）の位置情報は端末内のみで処理され、サーバーや外部へ送信されません。</span>
-                              </p>
+              <div class="lg:col-span-6">
+                <div class="rounded-[24px] border border-white/12 bg-white/[0.06] p-5 backdrop-blur-md sm:p-6">
+                  <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                    <div class="flex items-center gap-3">
+                      <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-forest-100 text-forest-950"> 
+                        <i class="ri-shield-check-fill text-xl"></i> </span>
+                      <div>
+                        <div class="text-sm font-bold text-white" data-i18n="s074">
+                          4つの独立した「壁のルール」
+                        </div>
+                        <div class="text-[11px] text-[#A9CBB8]" data-i18n="s075">
+                          許可した学習アプリ以外は自動で制限
+                        </div>
+                      </div>
+                    </div>
+                    <span class="rounded-full bg-study-lime/20 px-2.5 py-1 text-[11px] font-bold text-study-lime">ACTIVE</span>
+                  </div>
+                  <div class="mt-4 grid gap-3 sm:grid-cols-2">
+                    <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
+                      <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
+                        <i class="ri-timer-flash-line text-base text-study-lime"></i>
+                        <span data-i18n="s076">タイマー連動ブロック</span>
+                      </div>
+                      <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
+                        <span data-i18n="s077">タイマー計測中は自動でSNSや動画を遮断。集中が途切れません。</span>
+                      </p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
+                      <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
+                        <i class="ri-time-line text-base text-study-lime"></i>
+                        <span data-i18n="s078">時間帯スケジュール</span>
+                      </div>
+                      <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
+                        <span data-i18n="s079">夜の勉強時間や就寝前の「使用禁止」と、休憩の「無料開放」を設定。</span>
+                      </p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
+                      <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
+                        <i class="ri-flag-2-line text-base text-study-lime"></i>
+                        <span data-i18n="s080">1日の目標達成まで制限</span>
+                      </div>
+                      <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
+                        <span data-i18n="s081">今日の目標時間をクリアするまでロック。達成でボーナス持ち時間を付与。</span>
+                      </p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
+                      <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
+                        <i class="ri-map-pin-2-line text-base text-study-lime"></i>
+                        <span data-i18n="s082">場所ルール（学校・図書館）</span>
+                      </div>
+                      <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
+                        <span data-i18n="s083">地図で指定した場所に入ると自動制限。端末内処理でプライバシーも安心。</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-
-
-            <div class="lg:col-span-6">
-              <div class="rounded-[24px] border border-white/12 bg-white/[0.06] p-5 backdrop-blur-md sm:p-6">
-                <div class="flex items-center justify-between border-b border-white/10 pb-4">
-                  <div class="flex items-center gap-3">
-                    <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-forest-100 text-forest-950">
-                      <i class="ri-shield-check-fill text-xl"></i>
-                    </span>
+          </div>
+          <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
+            <div class="grid items-center gap-10 lg:grid-cols-12">
+              <div class="lg:col-span-6">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-study-blue-soft px-3 py-1 text-xs font-bold text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]"> 
+                  <i class="ri-bar-chart-grouped-line text-sm"></i>
+                  <span data-i18n="s084">04 · カレンダー＆振り返りレポート</span> </span>
+                <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
+                  <span data-i18n="s085">日々の学習の積み重ねを<br>色とグラフで確認できます。</span>
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
+                  <span data-i18n="s086">学習量の濃淡がひと目でわかるカレンダーヒートマップと、空き時間まで可視化する日別タイムライン。さらに日・週・月の科目別レポートと連続学習日数でペースを掴めます。</span>
+                </p>
+                <div class="mt-6 space-y-3">
+                  <div class="flex items-start gap-3 rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-forest-800 text-white dark:bg-forest-300 dark:text-forest-950"> 
+                      <i class="ri-calendar-2-line text-base"></i> </span>
                     <div>
-                      <div class="text-sm font-bold text-white" data-i18n="s074">4つの独立した「壁のルール」</div>
-                                            <div class="text-[11px] text-[#A9CBB8]" data-i18n="s075">許可した学習アプリ以外は自動で制限</div>
-                                          </div>
-                  </div>
-                  <span class="rounded-full bg-study-lime/20 px-2.5 py-1 text-[11px] font-bold text-study-lime">ACTIVE</span>
-                </div>
-
-                <div class="mt-4 grid gap-3 sm:grid-cols-2">
-                  <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
-                    <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
-                      <i class="ri-timer-flash-line text-base text-study-lime"></i>
-                      <span data-i18n="s076">タイマー連動ブロック</span>
-                                          </div>
-                    <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
-                      <span data-i18n="s077">タイマー計測中は自動でSNSや動画を遮断。集中が途切れません。</span>
-                                          </p>
-                  </div>
-
-                  <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
-                    <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
-                      <i class="ri-time-line text-base text-study-lime"></i>
-                      <span data-i18n="s078">時間帯スケジュール</span>
-                                          </div>
-                    <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
-                      <span data-i18n="s079">夜の勉強時間や就寝前の「使用禁止」と、休憩の「無料開放」を設定。</span>
-                                          </p>
-                  </div>
-
-                  <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
-                    <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
-                      <i class="ri-flag-2-line text-base text-study-lime"></i>
-                      <span data-i18n="s080">1日の目標達成まで制限</span>
-                                          </div>
-                    <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
-                      <span data-i18n="s081">今日の目標時間をクリアするまでロック。達成でボーナス持ち時間を付与。</span>
-                                          </p>
-                  </div>
-
-                  <div class="rounded-2xl border border-white/10 bg-black/20 p-3.5">
-                    <div class="flex items-center gap-2 text-xs font-bold text-forest-100">
-                      <i class="ri-map-pin-2-line text-base text-study-lime"></i>
-                      <span data-i18n="s082">場所ルール（学校・図書館）</span>
-                                          </div>
-                    <p class="mt-1.5 text-[11px] leading-relaxed text-[#C2D6CB]">
-                      <span data-i18n="s083">地図で指定した場所に入ると自動制限。端末内処理でプライバシーも安心。</span>
-                                          </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-        <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
-          <div class="grid items-center gap-10 lg:grid-cols-12">
-            <div class="lg:col-span-6">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-study-blue-soft px-3 py-1 text-xs font-bold text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]">
-                <i class="ri-bar-chart-grouped-line text-sm"></i>
-                <span data-i18n="s084">04 · カレンダー＆振り返りレポート</span>
-                              </span>
-              <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
-                <span data-i18n="s085">日々の学習の積み重ねを<br>色とグラフで確認できます。</span>
-                              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
-                <span data-i18n="s086">学習量の濃淡がひと目でわかるカレンダーヒートマップと、空き時間まで可視化する日別タイムライン。さらに日・週・月の科目別レポートと連続学習日数でペースを掴めます。</span>
-                              </p>
-
-              <div class="mt-6 space-y-3">
-                <div class="flex items-start gap-3 rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
-                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-forest-800 text-white dark:bg-forest-300 dark:text-forest-950">
-                    <i class="ri-calendar-2-line text-base"></i>
-                  </span>
-                  <div>
-                    <div class="text-sm font-bold text-[#111815] dark:text-white" data-i18n="s087">空き時間も見える時系列タイムライン</div>
-                                        <p class="mt-0.5 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s088">「集計」と「時系列」をワンタップで切替。解いた問題番号・正誤バッジ・評価まで1日の流れで振り返れます。</p>
-                                      </div>
-                </div>
-                <div class="flex items-start gap-3 rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
-                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-forest-800 text-white dark:bg-forest-300 dark:text-forest-950">
-                    <i class="ri-share-box-line text-base"></i>
-                  </span>
-                  <div>
-                    <div class="text-sm font-bold text-[#111815] dark:text-white" data-i18n="s089">プライバシー配慮の週間シェアカード</div>
-                                        <p class="mt-0.5 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s090">1週間の記録を美しい画像にしてSNS共有。個人的なメモや教材名は自動で除かれるため安心です。</p>
-                                      </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center justify-center gap-3 sm:gap-5 lg:col-span-6">
-              <div class="device-iphone w-[48%] max-w-[235px]">
-                <div class="device-iphone-screen">
-                  <img data-screen="calendar" src="assets/screens/calendar.webp" alt="緑色の濃淡ヒートマップと時系列タイムラインを表示するカレンダー画面" width="720" height="1559" loading="lazy">
-                </div>
-              </div>
-              <div class="device-iphone mt-8 w-[48%] max-w-[235px]">
-                <div class="device-iphone-screen">
-                  <img data-screen="reports" src="assets/screens/reports.webp" alt="連続学習日数と科目別学習時間グラフのレポート画面" width="720" height="1559" loading="lazy">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-        <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
-          <div class="grid items-center gap-10 lg:grid-cols-12">
-            <div class="order-2 flex justify-center lg:order-1 lg:col-span-5">
-              <div class="device-iphone w-[256px] sm:w-[276px]">
-                <div class="device-iphone-screen">
-                  <img data-screen="timetable" src="assets/screens/timetable.webp" alt="月曜から土曜の時限別時間割と授業復習タブを表示する時間割画面" width="720" height="1559" loading="lazy">
-                </div>
-              </div>
-            </div>
-
-            <div class="order-1 lg:order-2 lg:col-span-7">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-[#EFEAFE] px-3 py-1 text-xs font-bold text-[#5B3CC4] dark:bg-[#2C2446] dark:text-[#C5B3FF]">
-                <i class="ri-table-line text-sm"></i>
-                <span data-i18n="s091">05 · 時間割・試験カウントダウン・目標管理</span>
-                              </span>
-              <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
-                <span data-i18n="s092">学校の授業も、本番の試験も。<br>計画通りに走り切る。</span>
-                              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
-                <span data-i18n="s093">学期ごとの時間割と授業復習リマインド、受験や定期テストのカウントダウン、曜日別の1日目標・週間学習計画まで、学生と資格受験者に必要な予定管理を網羅しています。</span>
-                              </p>
-
-              <div class="mt-6 grid gap-3 sm:grid-cols-3">
-                <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
-                  <i class="ri-calendar-todo-line text-xl text-forest-800 dark:text-forest-300"></i>
-                  <h4 class="mt-2 text-sm font-bold text-[#111815] dark:text-white" data-i18n="s094">学期別時間割＆復習</h4>
-                                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s095">月〜土・時限カスタム対応。未復習の授業をリマインド通知。</p>
-                                  </div>
-                <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
-                  <i class="ri-alarm-warning-line text-xl text-study-red dark:text-[#FF6B64]"></i>
-                  <h4 class="mt-2 text-sm font-bold text-[#111815] dark:text-white" data-i18n="s096">試験カウントダウン</h4>
-                                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s097">共テ・入試・定期テスト・資格試験の残り日数を一覧＆ウィジェット表示。</p>
-                                  </div>
-                <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
-                  <i class="ri-route-line text-xl text-study-blue dark:text-[#5EADF2]"></i>
-                  <h4 class="mt-2 text-sm font-bold text-[#111815] dark:text-white" data-i18n="s098">曜日別目標＆週間計画</h4>
-                                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s099">平日・休日ごとの目標時間や科目別の週間計画を無理なく運用。</p>
-                                  </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-        <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
-          <div class="grid items-center gap-10 lg:grid-cols-12">
-            <div class="lg:col-span-6">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-forest-800/10 px-3 py-1 text-xs font-bold text-forest-800 dark:bg-forest-300/15 dark:text-forest-300">
-                <i class="ri-layout-masonry-line text-sm"></i>
-                <span data-i18n="s100">06 · 9種のウィジェット・iPad大画面・安心設計</span>
-                              </span>
-              <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
-                <span data-i18n="s101">iPad やホーム画面からも学習状況を確認できます。<br>学習データはいつでも確認できます。</span>
-                              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
-                <span data-i18n="s102">iPad の大画面・Split View・サイドバー操作に最適化。さらに9種類のホーム画面・ロック画面ウィジェットで、アプリを開かずに今日の学習や試験までの残り日数を確認できます。</span>
-                              </p>
-
-
-              <div class="mt-5">
-                <div class="text-xs font-bold text-[#5C6B65] dark:text-[#9CB0A6]">
-                  <span data-i18n="s103">搭載ウィジェット（全9種）</span>
-                                  </div>
-                <div class="mt-2.5 flex flex-wrap gap-1.5 text-xs font-medium">
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s104">今日の学習</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s105">1日の目標</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s106">週間目標</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s107">連続学習</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s108">試験カウントダウン</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s109">今後の試験一覧</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s110">週間アクティビティ</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s111">学習サマリー</span></span>
-                  <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s112">週間ペース</span></span>
-                </div>
-              </div>
-
-
-              <div class="mt-6 grid gap-3 sm:grid-cols-2">
-                <div class="rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
-                  <div class="flex items-center gap-2 text-xs font-bold text-[#111815] dark:text-white">
-                    <i class="ri-cloud-line text-base text-forest-800 dark:text-forest-300"></i>
-                    <span data-i18n="s113">任意の Firebase 差分同期</span>
-                                      </div>
-                  <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s114">複数端末で必要なときに同期。競合の解決やアカウント削除もアプリ内で行えます。</p>
-                                  </div>
-                <div class="rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
-                  <div class="flex items-center gap-2 text-xs font-bold text-[#111815] dark:text-white">
-                    <i class="ri-download-cloud-2-line text-base text-forest-800 dark:text-forest-300"></i>
-                    <span data-i18n="s115">JSON / CSV 書き出し＆復元</span>
-                                      </div>
-                  <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s116">全データをJSONバックアップ・CSV出力可能。復元前には自動セーフティバックアップを作成。</p>
-                                  </div>
-              </div>
-            </div>
-
-            <div class="flex justify-center lg:col-span-6">
-              <div class="device-ipad w-full max-w-[440px]">
-                <div class="device-ipad-screen">
-                  <img data-screen="ipad-home" src="assets/screens/ipad-home.webp" alt="iPadの大画面に最適化されたStudyTrailのホーム画面" width="1080" height="1439" loading="lazy">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="all-features" class="border-y border-[#E4E8E5] bg-white/60 py-16 dark:border-[#26322D] dark:bg-[#18231F]/70 sm:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="reveal flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div>
-            <p class="text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
-              <span data-i18n="s117">機能一覧</span>
-                          </p>
-            <h2 class="mt-2 text-3xl font-extrabold text-[#111815] dark:text-white sm:text-4xl">
-              <span data-i18n="s118">StudyTrail の全機能</span>
-                          </h2>
-          </div>
-          <p class="max-w-md text-sm text-[#54645E] dark:text-[#9CB0A6]">
-            <span data-i18n="s119">毎日の学習時間の計測、参考書の繰り返し学習、スマホの利用制限、データのバックアップができます。</span>
+                      <div class="text-sm font-bold text-[#111815] dark:text-white" data-i18n="s087">
+                        空き時間も見える時系列タイムライン
+                      </div>
+                      <p class="mt-0.5 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s088">
+                        「集計」と「時系列」をワンタップで切替。解いた問題番号・正誤バッジ・評価まで1日の流れで振り返れます。
                       </p>
-        </div>
-
-        <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-
-          <article class="reveal st-card st-card-hover p-6">
-            <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300">
-              <i class="ri-timer-line text-xl"></i>
-            </div>
-            <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
-              <span data-i18n="s120">タイマー＆集中モード</span>
-                          </h3>
-            <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s121">ストップウォッチ（カウントアップ）</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s122">カウントダウン（ポモドーロ法対応）</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s123">過去の学習時間を手動入力・編集</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s124">計測中の問題正誤・小問進捗記録</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s125">横画面集中表示＆置き時計モード</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s126">ロック画面＆Dynamic Island ライブアクティビティ</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s127">見守りペット（オンデバイス人物検出・映像保存なし）</span></li>
-            </ul>
-          </article>
-
-
-          <article class="reveal reveal-delay-1 st-card st-card-hover p-6">
-            <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-study-amber-soft text-[#B46900] dark:bg-[#3E2B12] dark:text-[#FFB340]">
-              <i class="ri-book-2-line text-xl"></i>
-            </div>
-            <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
-              <span data-i18n="s128">教材・問題集＆自動復習</span>
-                          </h3>
-            <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s129">ISBN バーコードスキャン＆書籍検索登録</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s130">科目別のアイコン・カラーカスタマイズ</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s131">ページ数・章・問題数・小問単位の進捗管理</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s132">5段階カラーで復習回復度が見える問題集グリッド</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s133">1日・3日・7日・14日後の間隔反復自動復習</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s134">ホーム「次の一歩」へ今日の復習を自動集約</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s135">正答率・5段階評価・メモ付き学習履歴</span></li>
-            </ul>
-          </article>
-
-
-          <article class="reveal reveal-delay-2 st-card st-card-hover p-6">
-            <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-forest-800 text-forest-100 dark:bg-forest-300/20 dark:text-forest-300">
-              <i class="ri-shield-keyhole-line text-xl"></i>
-            </div>
-            <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
-              <span data-i18n="s136">スマホの集中制限（iOS）</span>
-                          </h3>
-            <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s137">勉強時間連動の持ち時間チャージ＆目標達成ボーナス</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s138">タイマー計測中の自動アプリ・Web制限</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s139">時間帯スケジュール（使用禁止／無料開放）</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s140">1日の学習目標未達成の間の自動ロック</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s141">場所ルール（学校・図書館のオンデバイス判定）</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s142">時間制解除チケット＆解除不可ルール</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s143">設定変更を一定期間防ぐ期間固定ロック</span></li>
-            </ul>
-          </article>
-
-
-          <article class="reveal st-card st-card-hover p-6">
-            <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#EFEAFE] text-[#5B3CC4] dark:bg-[#2C2446] dark:text-[#C5B3FF]">
-              <i class="ri-table-line text-xl"></i>
-            </div>
-            <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
-              <span data-i18n="s144">時間割・試験・目標計画</span>
-                          </h3>
-            <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s145">学期別の時間割（月〜土、時限時間カスタム）</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s146">授業ごとの復習管理＆未復習リマインド通知</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s147">受験・定期テスト・資格試験カウントダウン</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s148">曜日別の1日目標＆週間学習目標</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s149">科目別の週間学習計画と実績比較</span></li>
-            </ul>
-          </article>
-
-
-          <article class="reveal reveal-delay-1 st-card st-card-hover p-6">
-            <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-study-blue-soft text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]">
-              <i class="ri-pie-chart-2-line text-xl"></i>
-            </div>
-            <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
-              <span data-i18n="s150">カレンダー・レポート・共有</span>
-                          </h3>
-            <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s151">学習量の濃淡が見えるカレンダーヒートマップ</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s152">空き時間まで可視化する日別時系列タイムライン</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s153">連続学習日数（ストリーク）＆最長記録</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s154">日・週・月の科目別積み上げ棒グラフ＆評価分析</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s155">9種のホーム画面・ロック画面ウィジェット</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s156">メモ・教材名を伏せた週間記録SNSシェア画像</span></li>
-            </ul>
-          </article>
-
-
-          <article class="reveal reveal-delay-2 st-card st-card-hover p-6">
-            <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-forest-50 text-forest-600 dark:bg-[#1B312A] dark:text-forest-300">
-              <i class="ri-database-2-line text-xl"></i>
-            </div>
-            <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
-              <span data-i18n="s157">データ管理・対応環境</span>
-                          </h3>
-            <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s158">完全ローカルファースト（ログイン不要・広告なし）</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s159">任意の Firebase 差分同期＆競合解決UI</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s160">アプリ内からのアカウント・同期データ削除</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s161">JSON バックアップ復元＆CSV 書き出し</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s162">iPad 大画面・Split View・サイドバー対応</span></li>
-              <li class="flex gap-2"><i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i><span data-i18n="s163">ライト／ダーク／システムテーマ＆50言語対応</span></li>
-            </ul>
-          </article>
-        </div>
-
-
-        <div class="reveal mt-8 st-card p-5 sm:p-6">
-          <div class="flex flex-wrap items-center justify-between gap-4">
-            <div class="flex items-center gap-3">
-              <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300">
-                <i class="ri-global-line text-xl"></i>
-              </span>
-              <div>
-                <h3 class="text-sm font-bold text-[#111815] dark:text-white" data-i18n="s164">世界中の学習者のために、アプリは 50 言語にネイティブ対応</h3>
-                                <p class="text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s165">日本語・英語・韓国語・中国語（簡体字/繁体字）・欧州言語・インド諸語・アラビア語・ヘブライ語（RTL）まで対応</p>
-                              </div>
-            </div>
-            <button type="button" data-toggle-langs aria-expanded="false" class="inline-flex items-center gap-1.5 rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-4 py-2 text-xs font-semibold text-[#1E2D28] transition hover:bg-white dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#DCE6E1]">
-              <span data-i18n="s166">50言語の一覧を見る</span>
-                            <i class="ri-arrow-down-s-line text-sm"></i>
-            </button>
-          </div>
-          <div data-langs-panel class="mt-4 hidden border-t border-[#E8EBE9] pt-4 dark:border-[#303E37]">
-            <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-[#4A5A54] dark:text-[#A9BCB2]">
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">日本語</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">English (US / UK / AU / CA)</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">한국어</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">简体中文</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">繁體中文</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Deutsch</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Français (FR / CA)</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Español (ES / MX)</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Italiano</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Português (BR / PT)</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Nederlands</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Svenska</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Norsk</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Dansk</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Suomi</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Polski</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Čeština</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Slovenčina</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Slovenščina</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Hrvatski</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Magyar</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Română</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Ελληνικά</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Català</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Türkçe</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Русский</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Українська</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">العربية</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">עברית</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">اردو</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">हिन्दी</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">বাংলা</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">தமிழ்</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">తెలుగు</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">मराठी</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ગુજરાતી</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ಕನ್ನಡ</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">മലയാളം</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ਪੰਜਾਬੀ</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ଓଡ଼ିଆ</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Bahasa Indonesia</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Bahasa Melayu</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Tiếng Việt</span>
-              <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ไทย</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="py-16 sm:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="reveal text-center">
-          <p class="text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
-            <span data-i18n="s167">こんな方におすすめ</span>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-forest-800 text-white dark:bg-forest-300 dark:text-forest-950"> 
+                      <i class="ri-share-box-line text-base"></i> </span>
+                    <div>
+                      <div class="text-sm font-bold text-[#111815] dark:text-white" data-i18n="s089">
+                        プライバシー配慮の週間シェアカード
+                      </div>
+                      <p class="mt-0.5 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s090">
+                        1週間の記録を美しい画像にしてSNS共有。個人的なメモや教材名は自動で除かれるため安心です。
                       </p>
-          <h2 class="mt-2 text-3xl font-extrabold text-[#111815] dark:text-white sm:text-4xl">
-            <span data-i18n="s168">受験から資格まで、毎日の学習に寄り添う</span>
-                      </h2>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center justify-center gap-3 sm:gap-5 lg:col-span-6">
+                <div class="device-iphone w-[48%] max-w-[235px]">
+                  <div class="device-iphone-screen">
+                    <img data-screen="calendar" src="assets/screens/calendar.webp" alt="緑色の濃淡ヒートマップと時系列タイムラインを表示するカレンダー画面" width="720" height="1559" loading="lazy">
+                  </div>
+                </div>
+                <div class="device-iphone mt-8 w-[48%] max-w-[235px]">
+                  <div class="device-iphone-screen">
+                    <img data-screen="reports" src="assets/screens/reports.webp" alt="連続学習日数と科目別学習時間グラフのレポート画面" width="720" height="1559" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
+            <div class="grid items-center gap-10 lg:grid-cols-12">
+              <div class="order-2 flex justify-center lg:order-1 lg:col-span-5">
+                <div class="device-iphone w-[256px] sm:w-[276px]">
+                  <div class="device-iphone-screen">
+                    <img data-screen="timetable" src="assets/screens/timetable.webp" alt="月曜から土曜の時限別時間割と授業復習タブを表示する時間割画面" width="720" height="1559" loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <div class="order-1 lg:order-2 lg:col-span-7">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-[#EFEAFE] px-3 py-1 text-xs font-bold text-[#5B3CC4] dark:bg-[#2C2446] dark:text-[#C5B3FF]"> 
+                  <i class="ri-table-line text-sm"></i>
+                  <span data-i18n="s091">05 · 時間割・試験カウントダウン・目標管理</span> </span>
+                <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
+                  <span data-i18n="s092">学校の授業も、本番の試験も。<br>計画通りに走り切る。</span>
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
+                  <span data-i18n="s093">学期ごとの時間割と授業復習リマインド、受験や定期テストのカウントダウン、曜日別の1日目標・週間学習計画まで、学生と資格受験者に必要な予定管理を網羅しています。</span>
+                </p>
+                <div class="mt-6 grid gap-3 sm:grid-cols-3">
+                  <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
+                    <i class="ri-calendar-todo-line text-xl text-forest-800 dark:text-forest-300"></i>
+                    <h4 class="mt-2 text-sm font-bold text-[#111815] dark:text-white" data-i18n="s094">
+                      学期別時間割＆復習
+                    </h4>
+                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s095">
+                      月〜土・時限カスタム対応。未復習の授業をリマインド通知。
+                    </p>
+                  </div>
+                  <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
+                    <i class="ri-alarm-warning-line text-xl text-study-red dark:text-[#FF6B64]"></i>
+                    <h4 class="mt-2 text-sm font-bold text-[#111815] dark:text-white" data-i18n="s096">
+                      試験カウントダウン
+                    </h4>
+                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s097">
+                      共テ・入試・定期テスト・資格試験の残り日数を一覧＆ウィジェット表示。
+                    </p>
+                  </div>
+                  <div class="rounded-2xl bg-[#F2F3F7] p-4 dark:bg-[#17211E]">
+                    <i class="ri-route-line text-xl text-study-blue dark:text-[#5EADF2]"></i>
+                    <h4 class="mt-2 text-sm font-bold text-[#111815] dark:text-white" data-i18n="s098">
+                      曜日別目標＆週間計画
+                    </h4>
+                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s099">
+                      平日・休日ごとの目標時間や科目別の週間計画を無理なく運用。
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal mt-8 st-card overflow-hidden p-6 sm:p-10 lg:p-12">
+            <div class="grid items-center gap-10 lg:grid-cols-12">
+              <div class="lg:col-span-6">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-forest-800/10 px-3 py-1 text-xs font-bold text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"> 
+                  <i class="ri-layout-masonry-line text-sm"></i>
+                  <span data-i18n="s100">06 · 9種のウィジェット・iPad大画面・安心設計</span> </span>
+                <h3 class="mt-4 text-2xl font-extrabold text-[#111815] dark:text-white sm:text-3xl">
+                  <span data-i18n="s101">iPad やホーム画面からも学習状況を確認できます。<br>学習データはいつでも確認できます。</span>
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-[#54645E] dark:text-[#A4B7AE] sm:text-base">
+                  <span data-i18n="s102">iPad の大画面・Split
+                    View・サイドバー操作に最適化。さらに9種類のホーム画面・ロック画面ウィジェットで、アプリを開かずに今日の学習や試験までの残り日数を確認できます。</span>
+                </p>
+                <div class="mt-5">
+                  <div class="text-xs font-bold text-[#5C6B65] dark:text-[#9CB0A6]">
+                    <span data-i18n="s103">搭載ウィジェット（全9種）</span>
+                  </div>
+                  <div class="mt-2.5 flex flex-wrap gap-1.5 text-xs font-medium">
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s104">今日の学習</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s105">1日の目標</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s106">週間目標</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s107">連続学習</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s108">試験カウントダウン</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s109">今後の試験一覧</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s110">週間アクティビティ</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s111">学習サマリー</span></span>
+                    <span class="rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-3 py-1 text-[#263530] dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#CFE0D7]"><span data-i18n="s112">週間ペース</span></span>
+                  </div>
+                </div>
+                <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                  <div class="rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
+                    <div class="flex items-center gap-2 text-xs font-bold text-[#111815] dark:text-white">
+                      <i class="ri-cloud-line text-base text-forest-800 dark:text-forest-300"></i>
+                      <span data-i18n="s113">任意の Firebase 差分同期</span>
+                    </div>
+                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s114">
+                      複数端末で必要なときに同期。競合の解決やアカウント削除もアプリ内で行えます。
+                    </p>
+                  </div>
+                  <div class="rounded-2xl bg-[#F2F3F7] p-3.5 dark:bg-[#17211E]">
+                    <div class="flex items-center gap-2 text-xs font-bold text-[#111815] dark:text-white">
+                      <i class="ri-download-cloud-2-line text-base text-forest-800 dark:text-forest-300"></i>
+                      <span data-i18n="s115">JSON / CSV 書き出し＆復元</span>
+                    </div>
+                    <p class="mt-1 text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s116">
+                      全データをJSONバックアップ・CSV出力可能。復元前には自動セーフティバックアップを作成。
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-center lg:col-span-6">
+                <div class="device-ipad w-full max-w-[440px]">
+                  <div class="device-ipad-screen">
+                    <img data-screen="ipad-home" src="assets/screens/ipad-home.webp" alt="iPadの大画面に最適化されたStudyTrailのホーム画面" width="1080" height="1439" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-
-        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="reveal st-card p-6">
-            <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300">
-              <i class="ri-graduation-cap-line text-xl"></i>
-            </span>
-            <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s169">大学受験・共通テスト・高校受験</h3>
-                        <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s170">科目別の勉強時間と参考書の周回状況を一元管理。試験カウントダウンで本番までのペースを崩しません。</p>
-                      </div>
-
-          <div class="reveal reveal-delay-1 st-card p-6">
-            <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-study-blue-soft text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]">
-              <i class="ri-calendar-check-line text-xl"></i>
-            </span>
-            <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s171">中高生の定期テスト＆授業復習</h3>
-                        <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s172">時間割と授業復習リマインドで日々の抜け漏れを防止。テスト前だけ慌てない習慣が身につきます。</p>
-                      </div>
-
-          <div class="reveal reveal-delay-2 st-card p-6">
-            <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-study-amber-soft text-[#B46900] dark:bg-[#3E2B12] dark:text-[#FFB340]">
-              <i class="ri-award-line text-xl"></i>
-            </span>
-            <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s173">TOEIC・英検・簿記・国家資格</h3>
-                        <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s174">問題集の間違えた問題だけを 1・3・7・14日後に自動提案。限られた社会人の勉強時間でも効率よく定着します。</p>
-                      </div>
-
-          <div class="reveal reveal-delay-3 st-card p-6">
-            <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-study-red-soft text-study-red dark:bg-[#3D1F20] dark:text-[#FF6B64]">
-              <i class="ri-focus-3-line text-xl"></i>
-            </span>
-            <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s175">スマホ依存対策・集中習慣化</h3>
-                        <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s176">勉強中や学校・図書館でのSNSブロックと持ち時間ルールで、自然と机に向かえる環境を作れます。</p>
-                      </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="download" class="pb-20 sm:pb-28">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="reveal st-forest-card relative overflow-hidden p-8 sm:p-12 lg:p-14">
-          <div class="grid items-center gap-8 lg:grid-cols-12">
-            <div class="lg:col-span-8">
-              <div class="flex items-center gap-4">
-                <img src="assets/app-icon.webp" alt="StudyTrail" data-i18n-alt="alt.icon" width="68" height="68" class="h-16 w-16 rounded-[18px] shadow-lg ring-1 ring-white/20">
+      </section>
+      <section class="border-y border-[#E4E8E5] bg-white/60 py-16 dark:border-[#26322D] dark:bg-[#18231F]/70 sm:py-24" id="all-features">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <p class="text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
+                <span data-i18n="s117">機能一覧</span>
+              </p>
+              <h2 class="mt-2 text-3xl font-extrabold text-[#111815] dark:text-white sm:text-4xl">
+                <span data-i18n="s118">StudyTrail の全機能</span>
+              </h2>
+            </div>
+            <p class="max-w-md text-sm text-[#54645E] dark:text-[#9CB0A6]">
+              <span data-i18n="s119">毎日の学習時間の計測、参考書の繰り返し学習、スマホの利用制限、データのバックアップができます。</span>
+            </p>
+          </div>
+          <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <article class="reveal st-card st-card-hover p-6">
+              <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300">
+                <i class="ri-timer-line text-xl"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
+                <span data-i18n="s120">タイマー＆集中モード</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s121">ストップウォッチ（カウントアップ）</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s122">カウントダウン（ポモドーロ法対応）</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s123">過去の学習時間を手動入力・編集</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s124">計測中の問題正誤・小問進捗記録</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s125">横画面集中表示＆置き時計モード</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s126">ロック画面＆Dynamic Island ライブアクティビティ</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s127">見守りペット（オンデバイス人物検出・映像保存なし）</span>
+                </li>
+              </ul>
+            </article>
+            <article class="reveal reveal-delay-1 st-card st-card-hover p-6">
+              <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-study-amber-soft text-[#B46900] dark:bg-[#3E2B12] dark:text-[#FFB340]">
+                <i class="ri-book-2-line text-xl"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
+                <span data-i18n="s128">教材・問題集＆自動復習</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s129">ISBN バーコードスキャン＆書籍検索登録</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s130">科目別のアイコン・カラーカスタマイズ</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s131">ページ数・章・問題数・小問単位の進捗管理</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s132">5段階カラーで復習回復度が見える問題集グリッド</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s133">1日・3日・7日・14日後の間隔反復自動復習</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s134">ホーム「次の一歩」へ今日の復習を自動集約</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s135">正答率・5段階評価・メモ付き学習履歴</span>
+                </li>
+              </ul>
+            </article>
+            <article class="reveal reveal-delay-2 st-card st-card-hover p-6">
+              <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-forest-800 text-forest-100 dark:bg-forest-300/20 dark:text-forest-300">
+                <i class="ri-shield-keyhole-line text-xl"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
+                <span data-i18n="s136">スマホの集中制限（iOS）</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s137">勉強時間連動の持ち時間チャージ＆目標達成ボーナス</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s138">タイマー計測中の自動アプリ・Web制限</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s139">時間帯スケジュール（使用禁止／無料開放）</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s140">1日の学習目標未達成の間の自動ロック</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s141">場所ルール（学校・図書館のオンデバイス判定）</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s142">時間制解除チケット＆解除不可ルール</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s143">設定変更を一定期間防ぐ期間固定ロック</span>
+                </li>
+              </ul>
+            </article>
+            <article class="reveal st-card st-card-hover p-6">
+              <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#EFEAFE] text-[#5B3CC4] dark:bg-[#2C2446] dark:text-[#C5B3FF]">
+                <i class="ri-table-line text-xl"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
+                <span data-i18n="s144">時間割・試験・目標計画</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s145">学期別の時間割（月〜土、時限時間カスタム）</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s146">授業ごとの復習管理＆未復習リマインド通知</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s147">受験・定期テスト・資格試験カウントダウン</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s148">曜日別の1日目標＆週間学習目標</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s149">科目別の週間学習計画と実績比較</span>
+                </li>
+              </ul>
+            </article>
+            <article class="reveal reveal-delay-1 st-card st-card-hover p-6">
+              <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-study-blue-soft text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]">
+                <i class="ri-pie-chart-2-line text-xl"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
+                <span data-i18n="s150">カレンダー・レポート・共有</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s151">学習量の濃淡が見えるカレンダーヒートマップ</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s152">空き時間まで可視化する日別時系列タイムライン</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s153">連続学習日数（ストリーク）＆最長記録</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s154">日・週・月の科目別積み上げ棒グラフ＆評価分析</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s155">9種のホーム画面・ロック画面ウィジェット</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s156">メモ・教材名を伏せた週間記録SNSシェア画像</span>
+                </li>
+              </ul>
+            </article>
+            <article class="reveal reveal-delay-2 st-card st-card-hover p-6">
+              <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-forest-50 text-forest-600 dark:bg-[#1B312A] dark:text-forest-300">
+                <i class="ri-database-2-line text-xl"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-bold text-[#111815] dark:text-white">
+                <span data-i18n="s157">データ管理・対応環境</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-sm text-[#4D5D57] dark:text-[#A9BCB2]">
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s158">完全ローカルファースト（ログイン不要・広告なし）</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s159">任意の Firebase 差分同期＆競合解決UI</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s160">アプリ内からのアカウント・同期データ削除</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s161">JSON バックアップ復元＆CSV 書き出し</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s162">iPad 大画面・Split View・サイドバー対応</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="ri-check-line mt-0.5 text-forest-800 dark:text-forest-300"></i>
+                  <span data-i18n="s163">ライト／ダーク／システムテーマ＆50言語対応</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+          <div class="reveal mt-8 st-card p-5 sm:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"> 
+                  <i class="ri-global-line text-xl"></i> </span>
                 <div>
-                  <p class="text-xs font-bold tracking-widest text-forest-300 uppercase">StudyTrail</p>
-                  <h2 class="mt-1 text-2xl font-extrabold text-white sm:text-4xl">
-                    <span data-i18n="s177">今日の学習から、始めよう。</span>
-                                      </h2>
+                  <h3 class="text-sm font-bold text-[#111815] dark:text-white" data-i18n="s164">
+                    世界中の学習者のために、アプリは 50 言語にネイティブ対応
+                  </h3>
+                  <p class="text-xs text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s165">
+                    日本語・英語・韓国語・中国語（簡体字/繁体字）・欧州言語・インド諸語・アラビア語・ヘブライ語（RTL）まで対応
+                  </p>
                 </div>
               </div>
-              <p class="mt-5 max-w-xl text-sm leading-relaxed text-[#CFE0D7] sm:text-base">
-                <span data-i18n="s178">アカウント作成なし・広告なし。インストールしてすぐ、最初の1分から記録できます。日々の勉強を記録すると、積み重ねを振り返れます。</span>
-                              </p>
+              <button class="inline-flex items-center gap-1.5 rounded-full border border-[#DDE2DF] bg-[#F8F9FA] px-4 py-2 text-xs font-semibold text-[#1E2D28] transition hover:bg-white dark:border-[#303E37] dark:bg-[#17211E] dark:text-[#DCE6E1]" type="button" data-toggle-langs aria-expanded="false"><span data-i18n="s166">50言語の一覧を見る</span>
+                <i class="ri-arrow-down-s-line text-sm"></i></button>
             </div>
-
-            <div class="flex flex-col gap-3 lg:col-span-4 lg:items-end">
-              <a href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer" class="inline-flex w-full items-center justify-center gap-2.5 rounded-2xl bg-forest-100 px-6 py-4 text-sm font-extrabold text-forest-950 shadow-lg transition hover:-translate-y-0.5 hover:bg-white lg:w-auto">
-                <i class="ri-apple-fill text-xl" aria-hidden="true"></i>
-                <span data-i18n="s179">App Store で入手する</span>
-                                <i class="ri-arrow-right-line text-base" aria-hidden="true"></i>
-              </a>
-              <div class="flex items-center justify-center gap-4 text-xs font-medium text-[#B8D0C3] lg:justify-end">
-                <a href="support.html" class="underline-offset-4 hover:text-white hover:underline">
-                  <span data-i18n="s180">使い方・FAQを見る</span>                </a>
-                <span aria-hidden="true">·</span>
-                <a href="privacy.html" class="underline-offset-4 hover:text-white hover:underline">
-                  <span data-i18n="s018">プライバシーポリシー</span>                </a>
+            <div class="mt-4 hidden border-t border-[#E8EBE9] pt-4 dark:border-[#303E37]" data-langs-panel>
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-[#4A5A54] dark:text-[#A9BCB2]">
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">日本語</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">English (US / UK / AU / CA)</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">한국어</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">简体中文</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">繁體中文</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Deutsch</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Français (FR / CA)</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Español (ES / MX)</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Italiano</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Português (BR / PT)</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Nederlands</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Svenska</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Norsk</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Dansk</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Suomi</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Polski</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Čeština</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Slovenčina</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Slovenščina</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Hrvatski</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Magyar</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Română</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Ελληνικά</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Català</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Türkçe</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Русский</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Українська</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">العربية</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">עברית</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">اردو</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">हिन्दी</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">বাংলা</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">தமிழ்</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">తెలుగు</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">मराठी</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ગુજરાતી</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ಕನ್ನಡ</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">മലയാളം</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ਪੰਜਾਬੀ</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ଓଡ଼ିଆ</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Bahasa Indonesia</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Bahasa Melayu</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">Tiếng Việt</span>
+                <span class="rounded-lg bg-[#F2F3F7] px-2.5 py-1 dark:bg-[#17211E]">ไทย</span>
               </div>
             </div>
           </div>
         </div>
+      </section>
+      <section class="py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal text-center">
+            <p class="text-xs font-bold tracking-widest text-forest-800 uppercase dark:text-forest-300">
+              <span data-i18n="s167">こんな方におすすめ</span>
+            </p>
+            <h2 class="mt-2 text-3xl font-extrabold text-[#111815] dark:text-white sm:text-4xl">
+              <span data-i18n="s168">受験から資格まで、毎日の学習に寄り添う</span>
+            </h2>
+          </div>
+          <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="reveal st-card p-6">
+              <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-forest-800/10 text-forest-800 dark:bg-forest-300/15 dark:text-forest-300"> 
+                <i class="ri-graduation-cap-line text-xl"></i> </span>
+              <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s169">
+                大学受験・共通テスト・高校受験
+              </h3>
+              <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s170">
+                科目別の勉強時間と参考書の周回状況を一元管理。試験カウントダウンで本番までのペースを崩しません。
+              </p>
+            </div>
+            <div class="reveal reveal-delay-1 st-card p-6">
+              <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-study-blue-soft text-study-blue dark:bg-[#15324E] dark:text-[#5EADF2]"> 
+                <i class="ri-calendar-check-line text-xl"></i> </span>
+              <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s171">
+                中高生の定期テスト＆授業復習
+              </h3>
+              <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s172">
+                時間割と授業復習リマインドで日々の抜け漏れを防止。テスト前だけ慌てない習慣が身につきます。
+              </p>
+            </div>
+            <div class="reveal reveal-delay-2 st-card p-6">
+              <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-study-amber-soft text-[#B46900] dark:bg-[#3E2B12] dark:text-[#FFB340]"> 
+                <i class="ri-award-line text-xl"></i> </span>
+              <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s173">
+                TOEIC・英検・簿記・国家資格
+              </h3>
+              <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s174">
+                問題集の間違えた問題だけを
+                1・3・7・14日後に自動提案。限られた社会人の勉強時間でも効率よく定着します。
+              </p>
+            </div>
+            <div class="reveal reveal-delay-3 st-card p-6">
+              <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-study-red-soft text-study-red dark:bg-[#3D1F20] dark:text-[#FF6B64]"> 
+                <i class="ri-focus-3-line text-xl"></i> </span>
+              <h3 class="mt-4 text-base font-bold text-[#111815] dark:text-white" data-i18n="s175">
+                スマホ依存対策・集中習慣化
+              </h3>
+              <p class="mt-2 text-xs leading-relaxed text-[#5C6B65] dark:text-[#9CB0A6]" data-i18n="s176">
+                勉強中や学校・図書館でのSNSブロックと持ち時間ルールで、自然と机に向かえる環境を作れます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pb-20 sm:pb-28" id="download">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal st-forest-card relative overflow-hidden p-8 sm:p-12 lg:p-14">
+            <div class="grid items-center gap-8 lg:grid-cols-12">
+              <div class="lg:col-span-8">
+                <div class="flex items-center gap-4">
+                  <img class="h-16 w-16 rounded-[18px] shadow-lg ring-1 ring-white/20" src="assets/app-icon.webp" alt="StudyTrail" data-i18n-alt="alt.icon" width="68" height="68">
+                  <div>
+                    <p class="text-xs font-bold tracking-widest text-forest-300 uppercase">StudyTrail</p>
+                    <h2 class="mt-1 text-2xl font-extrabold text-white sm:text-4xl">
+                      <span data-i18n="s177">今日の学習から、始めよう。</span>
+                    </h2>
+                  </div>
+                </div>
+                <p class="mt-5 max-w-xl text-sm leading-relaxed text-[#CFE0D7] sm:text-base">
+                  <span data-i18n="s178">アカウント作成なし・広告なし。インストールしてすぐ、最初の1分から記録できます。日々の勉強を記録すると、積み重ねを振り返れます。</span>
+                </p>
+              </div>
+              <div class="flex flex-col gap-3 lg:col-span-4 lg:items-end">
+                <a class="inline-flex w-full items-center justify-center gap-2.5 rounded-2xl bg-forest-100 px-6 py-4 text-sm font-extrabold text-forest-950 shadow-lg transition hover:-translate-y-0.5 hover:bg-white lg:w-auto" href="https://apps.apple.com/jp/app/id6771300607" target="_blank" rel="noopener noreferrer"> 
+                  <i class="ri-apple-fill text-xl" aria-hidden="true"></i>
+                  <span data-i18n="s179">App Store で入手する</span>
+                  <i class="ri-arrow-right-line text-base" aria-hidden="true"></i> </a>
+                <div class="flex items-center justify-center gap-4 text-xs font-medium text-[#B8D0C3] lg:justify-end">
+                  <a class="underline-offset-4 hover:text-white hover:underline" href="support.html"> 
+                    <span data-i18n="s180">使い方・FAQを見る</span> </a>
+                  <span aria-hidden="true">·</span>
+                  <a class="underline-offset-4 hover:text-white hover:underline" href="privacy.html"> 
+                    <span data-i18n="s018">プライバシーポリシー</span> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-[#E4E8E5] bg-white/70 py-10 dark:border-[#26322D] dark:bg-[#141D1A]">
+      <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+        <div>
+          <a class="flex items-center gap-2.5 text-base font-bold text-[#111815] dark:text-white" href="index.html"> 
+            <img class="h-7 w-7 rounded-lg" src="assets/app-icon.webp" alt="" width="28" height="28">
+            <span>StudyTrail</span> </a>
+          <p class="mt-2 text-xs text-[#64756F] dark:text-[#8CA096]">
+            <span data-i18n="s181">© 2025–2026 StudyTrail 開発者. All rights reserved.</span>
+          </p>
+        </div>
+        <nav class="flex flex-wrap items-center gap-5 text-sm font-medium text-[#4D5D57] dark:text-[#A9BCB2]" aria-label="Footer navigation" data-i18n-aria="aria.footnav">
+          <a class="hover:text-forest-800 dark:hover:text-forest-300" href="index.html"><span data-i18n="s034">ホーム</span></a>
+          <a class="hover:text-forest-800 dark:hover:text-forest-300" href="support.html"><span data-i18n="s013">サポート</span></a>
+          <a class="hover:text-forest-800 dark:hover:text-forest-300" href="privacy.html"><span data-i18n="s018">プライバシーポリシー</span></a>
+          <a class="hover:text-forest-800 dark:hover:text-forest-300" href="mailto:toiawasestudyapp@rarari.org"><span data-i18n="s182">お問い合わせ</span></a>
+        </nav>
       </div>
-    </section>
-  </main>
-
-
-  <footer class="border-t border-[#E4E8E5] bg-white/70 py-10 dark:border-[#26322D] dark:bg-[#141D1A]">
-    <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
-      <div>
-        <a href="index.html" class="flex items-center gap-2.5 text-base font-bold text-[#111815] dark:text-white">
-          <img src="assets/app-icon.webp" alt="" width="28" height="28" class="h-7 w-7 rounded-lg">
-          <span>StudyTrail</span>
-        </a>
-        <p class="mt-2 text-xs text-[#64756F] dark:text-[#8CA096]">
-          <span data-i18n="s181">© 2025–2026 StudyTrail 開発者. All rights reserved.</span>
-                  </p>
-      </div>
-      <nav class="flex flex-wrap items-center gap-5 text-sm font-medium text-[#4D5D57] dark:text-[#A9BCB2]" aria-label="Footer navigation" data-i18n-aria="aria.footnav">
-        <a href="index.html" class="hover:text-forest-800 dark:hover:text-forest-300"><span data-i18n="s034">ホーム</span></a>
-        <a href="support.html" class="hover:text-forest-800 dark:hover:text-forest-300"><span data-i18n="s013">サポート</span></a>
-        <a href="privacy.html" class="hover:text-forest-800 dark:hover:text-forest-300"><span data-i18n="s018">プライバシーポリシー</span></a>
-        <a href="mailto:toiawasestudyapp@rarari.org" class="hover:text-forest-800 dark:hover:text-forest-300"><span data-i18n="s182">お問い合わせ</span></a>
-      </nav>
-    </div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>

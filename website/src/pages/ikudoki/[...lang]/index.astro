@@ -1,0 +1,214 @@
+---
+import { localizedPaths, pathOf } from '../../../lib/i18n';
+import '../../../styles/ikudoki.css';
+
+export const getStaticPaths = () => localizedPaths('ikudoki', 'index');
+
+const { lang, languages, root, url, t } = Astro.props;
+---
+
+<!doctype html>
+<html data-product="ikudoki" dir={lang.dir} lang={lang.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>{t.title}</title>
+    <meta content={t.description} name="description" />
+    <link href={url} rel="canonical" />
+    <meta content={t.ogTitle} property="og:title" />
+    <meta content="website" property="og:type" />
+    <meta content={url} property="og:url" />
+    <meta content="https://porarrirr.github.io/app-pages/ikudoki/garden.webp" property="og:image" />
+    <meta content="#80d4ff" name="theme-color" />
+    <link href={`${root}icon.webp`} rel="icon" />
+
+    {languages.map((l) => (
+      <link rel="alternate" hreflang={l.lang} title={l.label} href={root + pathOf(l) || './'} />
+    ))}
+
+    <link rel="alternate" hreflang="x-default" href={root || './'} />
+
+    <script is:inline defer src={`${root}../languages.js`}></script>
+  </head>
+  <body class="m-0 bg-[#f4f6f5] [font-family:'Hiragino_Maru_Gothic_ProN','Hiragino_Sans',sans-serif] font-semibold wrap-anywhere">
+    <main id="top">
+      <div class="sky [background:linear-gradient(#80d4ff,#bdeaff_55%,#f7f1e1_98%)]">
+        <header class="flex items-center justify-between py-[2.3%] px-[5.5%] text-[14px] relative z-2 max-w-[1240px] mx-auto [container-type:normal] flex-wrap gap-3 @max-[561px]:p-4">
+          <div class="flex items-center font-black text-[length:clamp(19px,3cqw,30px)] tracking-[0.04em] gap-[9px]">
+            <img class="w-[1.8em] rounded-[24%] shadow-[0_2px_0_#203b6025]" alt="" src={`${root}icon.webp`} />{t.headerBrand}
+          </div>
+          <a
+            class="py-2 px-[15px] border border-[#203b6033] rounded-[30px] bg-[#ffffff70] max-[641px]:order-1 max-[641px]:m-auto max-[641px]:text-center @max-[561px]:text-[11px]"
+            href="#garden"
+          >{t.headerA}</a>
+          <select
+            class="box-border flex-none [max-inline-size:min(36vw,10.75rem)] [min-block-size:38px] m-0 border border-[#203b6033] text-[14px] leading-[1.45] [font-family:system-ui,sans-serif] text-inherit [text-overflow:ellipsis] cursor-pointer bg-[#ffffff75] rounded-[24px] px-3.5 font-[650] focus-visible:[outline:2px_solid_currentColor] focus-visible:[outline-offset:3px]"
+            data-languages
+            hidden
+            aria-label={t.headerLabel}
+          ></select>
+        </header>
+        <div class="flex items-center min-h-[clamp(355px,49cqw,570px)] py-[1%] px-[5.5%] relative max-w-[1240px] mx-auto [container-type:normal] @max-[561px]:flex-col @max-[561px]:text-center @max-[561px]:pt-[3%] @max-[561px]:px-[4%] @max-[561px]:pb-0">
+          <div class="relative z-1 w-[52%] @max-[561px]:w-full">
+            <span class="flex items-center gap-2 font-bold text-[length:clamp(11px,1.55cqw,16px)] leading-[normal] [font-family:system-ui] tracking-[0.04em] before:content-[''] before:w-[9px] before:h-[9px] before:bg-[#ffd83d] before:shadow-[2px_2px_#d9a81a] @max-[561px]:justify-center">{t.tag}</span>
+            <h1
+              class="text-[length:clamp(34px,5.9cqw,78px)] not-lang-ja:text-[length:clamp(30px,4.25vw,59px)] @max-[561px]:text-[length:min(10cqw,48px)]"
+              set:html={t.h1}
+            />
+            <p set:html={t.p} />
+            <a
+              class="flex items-center mt-[1.7em] bg-[#ffd83d] text-[#152842] shadow-[0_4px_#d9a81a] rounded-[15px] gap-6 w-fit py-[0.9em] px-[1.4em] text-[length:clamp(14px,1.95cqw,21px)] font-extrabold after:content-['↓'] after:[font-family:system-ui] active:[transform:translateY(3px)] active:shadow-none motion-safe:[transition:transform_0.2s] @max-[561px]:mt-4.5 @max-[561px]:mx-auto @max-[561px]:mb-0 motion-safe:hover:[transform:translateY(-2px)]"
+              href="#more"
+            >{t.cta}</a>
+          </div>
+          <div class="relative w-[54%] my-0 mr-[-5%] ml-[-1%] @max-[561px]:w-[min(87%,360px)] @max-[561px]:my-0 @max-[561px]:mx-auto">
+            <i class="absolute w-[18%] h-[5%] bg-[#fffc] shadow-[0_4px_#e2f5ff] top-[16%] right-0 after:content-[''] after:absolute after:bg-white after:left-[34%] after:bottom-[180%] after:w-[28%] after:h-[60%] before:content-[''] before:absolute before:bg-white before:bottom-full before:left-[18%] before:w-[61%] before:h-[80%] motion-safe:[animation:drift_7s_ease-in-out_infinite_alternate]"></i>
+            <i class="absolute w-[18%] h-[5%] bg-[#fffc] shadow-[0_4px_#e2f5ff] right-0 left-[3%] top-[29%] [transform:scale(0.65)] after:content-[''] after:absolute after:bg-white after:left-[34%] after:bottom-[180%] after:w-[28%] after:h-[60%] before:content-[''] before:absolute before:bg-white before:bottom-full before:left-[18%] before:w-[61%] before:h-[80%] motion-safe:[animation:drift_7s_ease-in-out_infinite_alternate] motion-safe:[animation-delay:-4s]"></i>
+            <img
+              class="block w-full relative h-auto [filter:drop-shadow(0_15px_12px_#43371318)]"
+              alt={t.alt}
+              fetchpriority="high"
+              height="1024"
+              src={`${root}garden.webp`}
+              width="1024"
+            />
+          </div>
+        </div>
+      </div>
+      <section
+        class="pt-[2%] px-[5.5%] pb-[5%] max-w-[1240px] mx-auto [container-type:normal] @max-[561px]:pt-0 @max-[561px]:px-[4%] @max-[561px]:pb-6"
+        id="more"
+      >
+        <div class="text-center mt-0 mx-0 mb-[3%] @max-[561px]:mt-0 @max-[561px]:mx-0 @max-[561px]:mb-4.5">
+          <h2 class="mt-0 mx-0 mb-[0.3em] text-[length:clamp(21px,3.4cqw,40px)] text-center">{t.moreH2}</h2>
+          <p class="@max-[561px]:text-[13px]">{t.moreP}</p>
+        </div>
+        <div class="bg-white rounded-[24px] shadow-[0_5px_#203b6010] overflow-hidden">
+          <div class="weather flex items-center [background:linear-gradient(105deg,#c9f1ff,#8ad5fa)] py-[2%] px-[5%] relative overflow-hidden gap-[3%] text-[length:clamp(12px,1.8cqw,20px)] @max-[561px]:p-[5%]">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path
+                d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z"
+                fill="#f5a524"
+              />
+              <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d" />
+            </svg>
+            <strong class="font-extrabold text-[5cqw] leading-[normal] [font-family:system-ui] @max-[561px]:text-[7cqw]">18°</strong>
+            <div class="max-[641px]:min-w-0">
+              <small class="block text-[0.82em] mb-[0.4em]">{t.moreSmall}</small>
+              <span>{t.moreSpan}</span>
+            </div>
+            <img
+              class="h-[143%] w-auto absolute right-[7%] top-0 @max-[561px]:right-[1%] @max-[561px]:h-[137%]"
+              alt={t.moreAlt}
+              src={`${root}bunny.webp`}
+            />
+          </div>
+          <div
+            class="hours flex justify-around py-[2%] px-[3%] text-[length:clamp(11px,1.65cqw,20px)] [direction:ltr]"
+            aria-label={t.moreLabel}
+            role="group"
+          >
+            <button class="hour" aria-pressed="true">{t.moreHour}<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524" /> <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d" /></svg>18°</button>
+            <button class="hour" aria-pressed="false">{t.moreHour2}<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524" /> <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d" /></svg>19°</button>
+            <button class="hour" aria-pressed="false">{t.moreHour3}<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M8 1h4v2H8z M8 17h4v2H8z M1 8h2v4H1z M17 8h2v4h-2z M3 3h2v2H3z M15 3h2v2h-2z M3 15h2v2H3z M15 15h2v2h-2z" fill="#f5a524" /> <path d="M7 4h6v2h2v2h1v5h-2v2h-2v1H7v-2H5v-2H4V7h3z" fill="#ffd83d" /></svg>20°</button>
+            <button class="hour" aria-pressed="false">{t.moreHour4}<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M1 10h3V7h3V5h6v2h2v3h3v5H1z" fill="#3a98ce" /> <path d="M2 9h3V6h3V4h5v2h2v3h4v4H2z" fill="#8ad5fa" /></svg>21°</button>
+            <button class="hour" aria-pressed="false">{t.moreHour5}<svg aria-hidden="true" viewBox="0 0 20 20"> <path d="M1 10h3V7h3V5h6v2h2v3h3v5H1z" fill="#3a98ce" /> <path d="M2 9h3V6h3V4h5v2h2v3h4v4H2z" fill="#8ad5fa" /></svg>21°</button>
+          </div>
+          <div class="start flex items-center justify-between py-[4%] px-[5%] border-t border-t-[#e6ecea] gap-3 flex-wrap @max-[561px]:flex-col @max-[561px]:text-center @max-[561px]:pt-4.5 @max-[561px]:px-[5%] @max-[561px]:pb-6">
+            <div>
+              <h2 class="mt-0 mx-0 mb-[5px] text-[length:clamp(18px,2.9cqw,36px)]">{t.moreH22}</h2>
+              <p class="text-[length:clamp(12px,1.6cqw,18px)]">{t.moreP2}</p>
+            </div>
+            <button
+              class="flex items-center bg-[#ffd83d] text-[#152842] shadow-[0_4px_#d9a81a] rounded-[15px] w-fit py-[0.9em] px-[1.4em] text-[length:clamp(14px,1.95cqw,21px)] font-extrabold m-0 gap-2.5 whitespace-normal after:[font-family:system-ui] after:content-['›'] after:font-black active:[transform:translateY(3px)] active:shadow-none motion-safe:[transition:transform_0.2s] motion-safe:hover:[transform:translateY(-2px)]"
+              aria-controls="demo"
+            >{t.moreCta}</button>
+          </div>
+          <div
+            class="py-[3%] px-[5%] text-[#176b60] bg-[#effaf5] text-[length:clamp(12px,1.8cqw,20px)]"
+            data-cloudy={t.demoCloudy}
+            data-duration={t.demoDuration}
+            data-forecast={t.demoForecast}
+            data-rain={t.demoRain}
+            data-reset={t.demoReset}
+            data-save={t.demoSave}
+            data-sunny={t.demoSunny}
+            data-walk={t.demoWalk}
+            data-welcome={t.demoWelcome}
+            id="demo"
+            role="status"
+          ></div>
+          <small class="block pt-0 px-[5%] pb-[2em] text-[#536579] text-[length:clamp(11px,1.3vw,14px)] @max-[561px]:text-center @max-[561px]:px-[7%]">{t.moreHint}</small>
+        </div>
+      </section>
+      <section
+        class="pt-[1%] px-[5.5%] pb-[6%] max-w-[1240px] mx-auto [container-type:normal] @max-[561px]:pt-0 @max-[561px]:px-[4%] @max-[561px]:pb-[8%]"
+        id="garden"
+      >
+        <h2 class="text-[length:clamp(21px,3.4cqw,40px)] text-center mt-[3%] mx-0 mb-[4%] @max-[561px]:text-[5.8cqw]">
+          {t.gardenH2}
+        </h2>
+        <div class="grid grid-cols-[repeat(3,1fr)] gap-[1.8cqw] @max-[561px]:grid-cols-[1fr] @max-[561px]:gap-3.5">
+          <article class="p-[2.4cqw] rounded-[18px] bg-paper shadow-[0_4px_var(--line)] border-2 border-[#eadfca] @max-[561px]:py-4 @max-[561px]:pr-3.5 @max-[561px]:pl-17 @max-[561px]:relative">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M9 9h2v6h2v-2h4v3h-3v2H6v-2H4v-4h3v2h2z" fill="#48ae68" />
+              <path d="M8 2h4v3h4v4h-4v3H8V9H4V5h4z" fill="#ff8278" />
+              <path d="M8 5h4v4H8z" fill="#ffd83d" />
+            </svg>
+            <h3 class="text-[length:clamp(15px,2.2cqw,26px)] mt-3 mx-0 mb-1.5 @max-[561px]:mt-0">
+              {t.gardenH3}
+            </h3>
+            <p class="text-[length:clamp(14px,1.65cqw,18px)] leading-[1.8]">{t.gardenP}</p>
+          </article>
+          <article class="p-[2.4cqw] rounded-[18px] shadow-[0_4px_var(--line)] border-2 border-[#eadfca] bg-none bg-[#eef9f1] @max-[561px]:py-4 @max-[561px]:pr-3.5 @max-[561px]:pl-17 @max-[561px]:relative">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M9 7h2v8H9z M7 5h2v2H7z M11 5h2v2h-2z" fill="#203b60" />
+              <path d="M1 4h4v2h2v2h2v8H4v-2H3v-3H1z M19 4h-4v2h-2v2h-2v8h5v-2h1v-3h2z" fill="#58bef5" />
+            </svg>
+            <h3 class="text-[length:clamp(15px,2.2cqw,26px)] mt-3 mx-0 mb-1.5 @max-[561px]:mt-0">
+              {t.gardenH32}
+            </h3>
+            <p class="text-[length:clamp(14px,1.65cqw,18px)] leading-[1.8]">{t.gardenP2}</p>
+          </article>
+          <article class="p-[2.4cqw] rounded-[18px] shadow-[0_4px_var(--line)] border-2 border-[#eadfca] bg-none bg-[#fff2e6] @max-[561px]:py-4 @max-[561px]:pr-3.5 @max-[561px]:pl-17 @max-[561px]:relative">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M3 4h6v1h2V4h6v13h-6v1H9v-1H3z" fill="#203b60" />
+              <path d="M2 2h6v1h1v12H2z M11 3h1V2h6v13h-7z" fill="#58bef5" />
+              <path d="M13 2h3v7l-1.5-1.5L13 9z" fill="#ffd83d" />
+            </svg>
+            <h3 class="text-[length:clamp(15px,2.2cqw,26px)] mt-3 mx-0 mb-1.5 @max-[561px]:mt-0">
+              {t.gardenH33}
+            </h3>
+            <p class="text-[length:clamp(14px,1.65cqw,18px)] leading-[1.8]">{t.gardenP3}</p>
+          </article>
+        </div>
+      </section>
+      <section class="max-w-[1240px] mx-auto [container-type:normal] pt-0 px-[5.5%] pb-[6%] @max-[561px]:pb-[10%]">
+        <h2 class="mt-0 mx-0 mb-[1em] text-[length:clamp(21px,3.4cqw,40px)] text-center">{t.faqH2}</h2>
+        <details class="mt-0 mx-auto mb-2.5 bg-white max-w-[850px] rounded-[16px] shadow-[0_3px_0_var(--line)]">
+          <summary class="cursor-pointer py-[1.3em] px-[1.5em] text-[length:clamp(14px,1.7cqw,19px)]">
+            {t.faqSummary}
+          </summary>
+          <p class="pt-0 px-[1.5em] pb-[1.5em] text-[length:clamp(14px,1.6cqw,18px)]">{t.faqP}</p>
+        </details>
+        <details class="mt-0 mx-auto mb-2.5 bg-white max-w-[850px] rounded-[16px] shadow-[0_3px_0_var(--line)]">
+          <summary class="cursor-pointer py-[1.3em] px-[1.5em] text-[length:clamp(14px,1.7cqw,19px)]">
+            {t.faqSummary2}
+          </summary>
+          <p class="pt-0 px-[1.5em] pb-[1.5em] text-[length:clamp(14px,1.6cqw,18px)]">{t.faqP2}</p>
+        </details>
+        <details class="mt-0 mx-auto mb-2.5 bg-white max-w-[850px] rounded-[16px] shadow-[0_3px_0_var(--line)]">
+          <summary class="cursor-pointer py-[1.3em] px-[1.5em] text-[length:clamp(14px,1.7cqw,19px)]">
+            {t.faqSummary3}
+          </summary>
+          <p class="pt-0 px-[1.5em] pb-[1.5em] text-[length:clamp(14px,1.6cqw,18px)]">{t.faqP3}</p>
+        </details>
+      </section>
+      <footer
+        class="flex items-center justify-between py-[2.3%] px-[5.5%] relative z-2 border-t border-t-line text-[11px] max-w-[1240px] mx-auto [container-type:normal] max-[641px]:flex-wrap max-[641px]:gap-3.5"
+        set:html={t.footer}
+      />
+    </main>
+    <script is:inline src={`${root}walk.js`}></script>
+  </body>
+</html>

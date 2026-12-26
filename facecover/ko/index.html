@@ -1,143 +1,111 @@
 <!DOCTYPE html>
-
 <html data-product="facecover" dir="ltr" lang="ko">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>추적 모자이크 — iPhone의 비디오 및 사진에서 얼굴을 흐리게 처리</title>
-<meta content="iPhone의 비디오와 사진에서 얼굴을 선택하세요. 모자이크 또는 흐림 효과를 적용하고, 움직이는 얼굴을 자동으로 따라가고, 마스크를 수동으로 조정하세요." name="description"/>
-<link href="https://porarrirr.github.io/app-pages/facecover/ko/" rel="canonical"/>
-<link href="../icon.png" rel="icon"/>
-<meta content="website" property="og:type"/>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>추적 모자이크 — iPhone의 비디오 및 사진에서 얼굴을 흐리게 처리</title>
+    <meta name="description" content="iPhone의 비디오와 사진에서 얼굴을 선택하세요. 모자이크 또는 흐림 효과를 적용하고, 움직이는 얼굴을 자동으로 따라가고, 마스크를 수동으로 조정하세요.">
+    <link rel="canonical" href="https://porarrirr.github.io/app-pages/facecover/ko/">
+    <link rel="icon" href="../icon.png">
+    <meta property="og:type" content="website">
+    
+    <meta property="og:url" content="https://porarrirr.github.io/app-pages/facecover/ko/">
+    <meta property="og:title" content="추적 모자이크 — iPhone의 비디오 및 사진에서 얼굴을 흐리게 처리">
+    <meta property="og:description" content="iPhone의 비디오와 사진에서 얼굴을 선택하세요. 모자이크 또는 흐림 효과를 적용하고, 움직이는 얼굴을 자동으로 따라가고, 마스크를 수동으로 조정하세요.">
+    <meta property="og:image" content="https://porarrirr.github.io/app-pages/facecover/icon.png">
 
-<meta content="https://porarrirr.github.io/app-pages/facecover/ko/" property="og:url"/>
-<meta content="추적 모자이크 — iPhone의 비디오 및 사진에서 얼굴을 흐리게 처리" property="og:title"/>
-<meta content="iPhone의 비디오와 사진에서 얼굴을 선택하세요. 모자이크 또는 흐림 효과를 적용하고, 움직이는 얼굴을 자동으로 따라가고, 마스크를 수동으로 조정하세요." property="og:description"/>
-<meta content="https://porarrirr.github.io/app-pages/facecover/icon.png" property="og:image"/>
-<link href="../product.css" rel="stylesheet"/>
-<link href="../footer.css" rel="stylesheet"/>
-<link rel="alternate" hreflang="ja" title="日本語" href="../">
-<link rel="alternate" hreflang="en" title="English (US)" href="../en/">
-<link rel="alternate" hreflang="en-GB" title="English (UK)" href="../en-gb/">
-<link rel="alternate" hreflang="en-AU" title="English (Australia)" href="../en-au/">
-<link rel="alternate" hreflang="en-CA" title="English (Canada)" href="../en-ca/">
-<link rel="alternate" hreflang="ar" title="العربية" href="../ar/">
-<link rel="alternate" hreflang="bn" title="বাংলা" href="../bn/">
-<link rel="alternate" hreflang="ca" title="Català" href="../ca/">
-<link rel="alternate" hreflang="cs" title="Čeština" href="../cs/">
-<link rel="alternate" hreflang="da" title="Dansk" href="../da/">
-<link rel="alternate" hreflang="de" title="Deutsch" href="../de/">
-<link rel="alternate" hreflang="el" title="Ελληνικά" href="../el/">
-<link rel="alternate" hreflang="es" title="Español (España)" href="../es/">
-<link rel="alternate" hreflang="es-MX" title="Español (México)" href="../es-mx/">
-<link rel="alternate" hreflang="fi" title="Suomi" href="../fi/">
-<link rel="alternate" hreflang="fr" title="Français" href="../fr/">
-<link rel="alternate" hreflang="fr-CA" title="Français (Canada)" href="../fr-ca/">
-<link rel="alternate" hreflang="gu" title="ગુજરાતી" href="../gu/">
-<link rel="alternate" hreflang="he" title="עברית" href="../he/">
-<link rel="alternate" hreflang="hi" title="हिन्दी" href="../hi/">
-<link rel="alternate" hreflang="hr" title="Hrvatski" href="../hr/">
-<link rel="alternate" hreflang="hu" title="Magyar" href="../hu/">
-<link rel="alternate" hreflang="id" title="Bahasa Indonesia" href="../id/">
-<link rel="alternate" hreflang="it" title="Italiano" href="../it/">
-<link rel="alternate" hreflang="kn" title="ಕನ್ನಡ" href="../kn/">
-<link rel="alternate" hreflang="ko" title="한국어" href="../ko/">
-<link rel="alternate" hreflang="ml" title="മലയാളം" href="../ml/">
-<link rel="alternate" hreflang="mr" title="मराठी" href="../mr/">
-<link rel="alternate" hreflang="ms" title="Bahasa Melayu" href="../ms/">
-<link rel="alternate" hreflang="nl" title="Nederlands" href="../nl/">
-<link rel="alternate" hreflang="nb" title="Norsk" href="../nb/">
-<link rel="alternate" hreflang="or" title="ଓଡ଼ିଆ" href="../or/">
-<link rel="alternate" hreflang="pa" title="ਪੰਜਾਬੀ" href="../pa/">
-<link rel="alternate" hreflang="pl" title="Polski" href="../pl/">
-<link rel="alternate" hreflang="pt-BR" title="Português (Brasil)" href="../pt-br/">
-<link rel="alternate" hreflang="pt-PT" title="Português (Portugal)" href="../pt-pt/">
-<link rel="alternate" hreflang="ro" title="Română" href="../ro/">
-<link rel="alternate" hreflang="ru" title="Русский" href="../ru/">
-<link rel="alternate" hreflang="sk" title="Slovenčina" href="../sk/">
-<link rel="alternate" hreflang="sl" title="Slovenščina" href="../sl/">
-<link rel="alternate" hreflang="sv" title="Svenska" href="../sv/">
-<link rel="alternate" hreflang="ta" title="தமிழ்" href="../ta/">
-<link rel="alternate" hreflang="te" title="తెలుగు" href="../te/">
-<link rel="alternate" hreflang="th" title="ไทย" href="../th/">
-<link rel="alternate" hreflang="tr" title="Türkçe" href="../tr/">
-<link rel="alternate" hreflang="uk" title="Українська" href="../uk/">
-<link rel="alternate" hreflang="ur" title="اردو" href="../ur/">
-<link rel="alternate" hreflang="vi" title="Tiếng Việt" href="../vi/">
-<link rel="alternate" hreflang="zh-Hans" title="简体中文" href="../zh-hans/">
-<link rel="alternate" hreflang="zh-Hant" title="繁體中文" href="../zh-hant/">
-<link rel="alternate" hreflang="x-default" href="../">
-<link rel="stylesheet" href="../../languages.css">
-<script defer src="../../languages.js"></script>
-</head>
-<body>
-<main>
-<div class="hero">
-<div class="intro"><select data-languages hidden aria-label="언어"></select>
-<div class="copy">
-<img alt="" class="icon" height="92" src="../icon.png" width="92"/>
-<h1>추적 모자이크</h1>
-<p>학교 행사나 가족 여행 영상에서 주변 사람들의 얼굴을 숨길 수 있습니다.</p>
-<p>흐림 효과는 선택한 사람이 움직일 때 따라갑니다. 사진을 편집할 수도 있습니다.</p>
-<nav aria-label="제품정보">
-<a class="button" href="#how">작동 원리</a><a href="#faq">자주 묻는 질문</a>
-</nav>
-<small>iPhone · iOS 17 이상에서는 무료</small>
-</div>
-<img alt="비디오 또는 사진을 선택할 수 있는 옵션이 있는 홈 화면" class="home" height="1748" src="../home.png" width="804"/>
-</div>
-</div>
-<section id="how">
-<h2>시작하기</h2>
-<ol>
-<li>
-<span aria-hidden="true">1</span>
-<div>
-<h3>비디오 또는 사진을 선택하세요</h3>
-<p>홈 화면에서 편집할 동영상이나 사진을 선택하세요. 한 번에 여러 개의 비디오를 선택할 수 있습니다.</p>
-</div>
-</li>
-<li>
-<span aria-hidden="true">2</span>
-<div>
-<h3>숨길 얼굴을 선택하세요</h3>
-<p>처음에는 감지된 모든 얼굴이 선택됩니다. 계속 표시하려는 사람을 선택 취소한 다음 모자이크, 흐림 또는 다른 효과를 선택하세요.</p>
-</div>
-</li>
-<li>
-<span aria-hidden="true">3</span>
-<div>
-<h3>결과 확인</h3>
-<p>비디오를 재생하고 마스크가 올바른 얼굴을 따르는지 확인하세요. 마스크가 드리프트하면 해당 프레임에 다시 그립니다. 오른쪽 상단에 있는 저장을 탭하면 사본을 사진에 저장하고 원본은 보관할 수 있습니다.</p>
-</div>
-</li>
-</ol>
-</section>
-<section id="faq">
-<h2>자주 묻는 질문</h2>
-<details>
-<summary>내 사진과 비디오는 어디에서 처리되나요?</summary>
-<p>얼굴 감지, 추적 및 내보내기는 iPhone에서 실행됩니다. 앱은 원본과 편집 내용의 사본을 보관하므로 나중에 다시 시작할 수 있습니다. 프로젝트를 삭제하려면 최근 수정사항에서 프로젝트를 왼쪽으로 스와이프하세요.</p>
-</details>
-<details>
-<summary>멀리 있는 얼굴을 숨길 수 있나요?</summary>
-<p>오른쪽 상단에서 감지 설정을 열고 작고 멀리 있는 얼굴 감지를 활성화하세요. 감지는 얼굴 크기, 각도, 조명에 따라 달라집니다. 마스크를 수동으로 추가할 수도 있습니다.</p>
-</details>
-<details>
-<summary>얼굴보다 더 많은 것을 숨길 수 있나요?</summary>
-<p>미디어를 선택하기 전에 설정에서 텍스트 또는 번호판 감지를 활성화하세요. 저장하기 전에 표지판과 번호판 위의 마스크를 확인하세요.</p>
-</details>
-<details>
-<summary>영상의 소리가 그대로 유지되나요?</summary>
-<p>예. 저장된 비디오에는 원본 오디오가 유지됩니다. 공유하기 전에 대화 내용과 호칭을 확인하세요.</p>
-</details>
-</section>
-</main>
-<footer>
-<strong>추적 모자이크</strong>
-<nav aria-label="관련 페이지">
-<a href="../support/">지원</a><a href="../privacy/">개인 정보 보호 정책</a><a href="mailto:support@rarari.org">문의하기</a>
-</nav>
-</footer>
-</body>
+    <link rel="alternate" hreflang="ja" title="日本語" href="../"><link rel="alternate" hreflang="en" title="English (US)" href="../en/"><link rel="alternate" hreflang="en-GB" title="English (UK)" href="../en-gb/"><link rel="alternate" hreflang="en-AU" title="English (Australia)" href="../en-au/"><link rel="alternate" hreflang="en-CA" title="English (Canada)" href="../en-ca/"><link rel="alternate" hreflang="ar" title="العربية" href="../ar/"><link rel="alternate" hreflang="bn" title="বাংলা" href="../bn/"><link rel="alternate" hreflang="ca" title="Català" href="../ca/"><link rel="alternate" hreflang="cs" title="Čeština" href="../cs/"><link rel="alternate" hreflang="da" title="Dansk" href="../da/"><link rel="alternate" hreflang="de" title="Deutsch" href="../de/"><link rel="alternate" hreflang="el" title="Ελληνικά" href="../el/"><link rel="alternate" hreflang="es" title="Español (España)" href="../es/"><link rel="alternate" hreflang="es-MX" title="Español (México)" href="../es-mx/"><link rel="alternate" hreflang="fi" title="Suomi" href="../fi/"><link rel="alternate" hreflang="fr" title="Français" href="../fr/"><link rel="alternate" hreflang="fr-CA" title="Français (Canada)" href="../fr-ca/"><link rel="alternate" hreflang="gu" title="ગુજરાતી" href="../gu/"><link rel="alternate" hreflang="he" title="עברית" href="../he/"><link rel="alternate" hreflang="hi" title="हिन्दी" href="../hi/"><link rel="alternate" hreflang="hr" title="Hrvatski" href="../hr/"><link rel="alternate" hreflang="hu" title="Magyar" href="../hu/"><link rel="alternate" hreflang="id" title="Bahasa Indonesia" href="../id/"><link rel="alternate" hreflang="it" title="Italiano" href="../it/"><link rel="alternate" hreflang="kn" title="ಕನ್ನಡ" href="../kn/"><link rel="alternate" hreflang="ko" title="한국어" href="../ko/"><link rel="alternate" hreflang="ml" title="മലയാളം" href="../ml/"><link rel="alternate" hreflang="mr" title="मराठी" href="../mr/"><link rel="alternate" hreflang="ms" title="Bahasa Melayu" href="../ms/"><link rel="alternate" hreflang="nl" title="Nederlands" href="../nl/"><link rel="alternate" hreflang="nb" title="Norsk" href="../nb/"><link rel="alternate" hreflang="or" title="ଓଡ଼ିଆ" href="../or/"><link rel="alternate" hreflang="pa" title="ਪੰਜਾਬੀ" href="../pa/"><link rel="alternate" hreflang="pl" title="Polski" href="../pl/"><link rel="alternate" hreflang="pt-BR" title="Português (Brasil)" href="../pt-br/"><link rel="alternate" hreflang="pt-PT" title="Português (Portugal)" href="../pt-pt/"><link rel="alternate" hreflang="ro" title="Română" href="../ro/"><link rel="alternate" hreflang="ru" title="Русский" href="../ru/"><link rel="alternate" hreflang="sk" title="Slovenčina" href="../sk/"><link rel="alternate" hreflang="sl" title="Slovenščina" href="../sl/"><link rel="alternate" hreflang="sv" title="Svenska" href="../sv/"><link rel="alternate" hreflang="ta" title="தமிழ்" href="../ta/"><link rel="alternate" hreflang="te" title="తెలుగు" href="../te/"><link rel="alternate" hreflang="th" title="ไทย" href="../th/"><link rel="alternate" hreflang="tr" title="Türkçe" href="../tr/"><link rel="alternate" hreflang="uk" title="Українська" href="../uk/"><link rel="alternate" hreflang="ur" title="اردو" href="../ur/"><link rel="alternate" hreflang="vi" title="Tiếng Việt" href="../vi/"><link rel="alternate" hreflang="zh-Hans" title="简体中文" href="../zh-hans/"><link rel="alternate" hreflang="zh-Hant" title="繁體中文" href="../zh-hant/">
+
+    <link rel="alternate" hreflang="x-default" href="../">
+
+    <script defer src="../../languages.js"></script>
+  <link rel="stylesheet" href="/app-pages/_astro/index.DKsRGr0k.css"></head>
+  <body class="wrap-anywhere">
+    <main>
+      <div class="[background:linear-gradient(120deg,#fff_15%,#e3f0ff)] border-b border-b-[#e7edf6]">
+        <div class="intro relative max-[781px]:before:[inset:auto_-5%_1%] max-[781px]:before:h-[59%] max-[781px]:before:w-[110%] max-[781px]:before:[background-size:62px_62px]">
+          <select class="box-border flex-none [max-inline-size:min(36vw,10.75rem)] [min-block-size:38px] m-0 border border-[color-mix(in_srgb,currentColor_26%,transparent)] rounded-[9px] px-2 font-medium text-[14px] leading-[1.45] [font-family:system-ui,sans-serif] text-inherit bg-transparent [text-overflow:ellipsis] cursor-pointer absolute top-4 end-0 focus-visible:[outline:2px_solid_currentColor] focus-visible:[outline-offset:3px]" data-languages hidden aria-label="언어"></select>
+          <div class="max-w-[33em] min-w-0 max-[781px]:text-center">
+            <img class="rounded-[23%] block shadow-[0_5px_14px_#2354a21a] max-[781px]:w-17.5 max-[781px]:h-17.5 max-[781px]:m-auto" alt="" height="92" src="../icon.png" width="92">
+            <h1 class="max-[781px]:mt-3.5 max-[781px]:mx-0 max-[781px]:mb-4.5 max-[781px]:text-[length:clamp(30px,8vw,40px)]">
+              추적 모자이크
+            </h1>
+            <p class="mt-3 text-[17px] max-[781px]:text-start max-[781px]:text-[16px] max-[781px]:leading-[1.85]">
+              학교 행사나 가족 여행 영상에서 주변 사람들의 얼굴을 숨길 수 있습니다.
+            </p>
+            <p class="mt-3 text-[17px] max-[781px]:text-start max-[781px]:text-[16px] max-[781px]:leading-[1.85]">
+              흐림 효과는 선택한 사람이 움직일 때 따라갑니다. 사진을 편집할 수도 있습니다.
+            </p>
+            <nav class="flex-wrap items-center gap-6 mt-8 mx-0 mb-3.5 flex max-[781px]:justify-center max-[781px]:gap-4.5 max-[781px]:mt-6" aria-label="제품정보">
+              <a class="text-[15px] font-semibold no-underline text-white bg-[#0864da] rounded-[28px] py-[13px] px-6.5 shadow-[0_7px_16px_#0864da2b] hover:bg-[#004eb8] hover:no-underline max-[781px]:py-3 max-[781px]:px-5" href="#how">작동 원리</a>
+              <a class="text-[#0861cf] text-[15px] font-semibold no-underline hover:underline" href="#faq">자주 묻는 질문</a>
+            </nav>
+            <small class="text-[#5e6d85] text-[13px]">iPhone · iOS 17 이상에서는 무료</small>
+          </div>
+          <img class="border-7 border-[#20232b] rounded-[clamp(39px,3.7vw,48px)] w-[clamp(245px,23vw,294px)] h-auto me-[7%] shadow-[0_3px_0_2px_#6985ab,0_30px_50px_#24477533] max-[781px]:rounded-[40px] max-[781px]:w-[min(68vw,270px)] max-[781px]:m-0" alt="비디오 또는 사진을 선택할 수 있는 옵션이 있는 홈 화면" height="1748" src="../home.png" width="804">
+        </div>
+      </div>
+      <section class="w-[min(760px,88%)] m-auto pt-19 max-[781px]:pt-13" id="how">
+        <h2 class="max-[781px]:text-[24px]">시작하기</h2>
+        <ol class="m-0 p-0 list-none">
+          <li class="gap-5 mt-8 flex max-[781px]:gap-3.5">
+            <span class="text-[#075dc9] bg-[#eaf3ff] rounded-[50%] flex-none place-items-center w-9 h-9 font-bold grid" aria-hidden="true">1</span>
+            <div>
+              <h3 class="mt-px mx-0 mb-2 text-[19px] max-[781px]:text-[17px]">비디오 또는 사진을 선택하세요</h3>
+              <p>홈 화면에서 편집할 동영상이나 사진을 선택하세요. 한 번에 여러 개의 비디오를 선택할 수 있습니다.</p>
+            </div>
+          </li>
+          <li class="gap-5 mt-8 flex max-[781px]:gap-3.5">
+            <span class="text-[#075dc9] bg-[#eaf3ff] rounded-[50%] flex-none place-items-center w-9 h-9 font-bold grid" aria-hidden="true">2</span>
+            <div>
+              <h3 class="mt-px mx-0 mb-2 text-[19px] max-[781px]:text-[17px]">숨길 얼굴을 선택하세요</h3>
+              <p>처음에는 감지된 모든 얼굴이 선택됩니다. 계속 표시하려는 사람을 선택 취소한 다음 모자이크, 흐림 또는 다른 효과를 선택하세요.</p>
+            </div>
+          </li>
+          <li class="gap-5 mt-8 flex max-[781px]:gap-3.5">
+            <span class="text-[#075dc9] bg-[#eaf3ff] rounded-[50%] flex-none place-items-center w-9 h-9 font-bold grid" aria-hidden="true">3</span>
+            <div>
+              <h3 class="mt-px mx-0 mb-2 text-[19px] max-[781px]:text-[17px]">결과 확인</h3>
+              <p>비디오를 재생하고 마스크가 올바른 얼굴을 따르는지 확인하세요. 마스크가 드리프트하면 해당 프레임에 다시 그립니다. 오른쪽 상단에 있는 저장을 탭하면 사본을 사진에 저장하고 원본은 보관할 수 있습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section class="w-[min(760px,88%)] m-auto pt-19 max-[781px]:pt-13" id="faq">
+        <h2 class="max-[781px]:text-[24px]">자주 묻는 질문</h2>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            내 사진과 비디오는 어디에서 처리되나요?
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">얼굴 감지, 추적 및 내보내기는 iPhone에서 실행됩니다. 앱은 원본과 편집 내용의 사본을 보관하므로 나중에 다시 시작할 수 있습니다. 프로젝트를 삭제하려면 최근 수정사항에서 프로젝트를 왼쪽으로 스와이프하세요.</p>
+        </details>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            멀리 있는 얼굴을 숨길 수 있나요?
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">오른쪽 상단에서 감지 설정을 열고 작고 멀리 있는 얼굴 감지를 활성화하세요. 감지는 얼굴 크기, 각도, 조명에 따라 달라집니다. 마스크를 수동으로 추가할 수도 있습니다.</p>
+        </details>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            얼굴보다 더 많은 것을 숨길 수 있나요?
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">미디어를 선택하기 전에 설정에서 텍스트 또는 번호판 감지를 활성화하세요. 저장하기 전에 표지판과 번호판 위의 마스크를 확인하세요.</p>
+        </details>
+        <details class="border-b border-b-[#dfe5ed]">
+          <summary class="cursor-pointer justify-between items-center gap-4 py-[19px] px-0 font-semibold list-none flex">
+            영상의 소리가 그대로 유지되나요?
+          </summary>
+          <p class="pt-0 pr-5 pb-5.5 pl-0">예. 저장된 비디오에는 원본 오디오가 유지됩니다. 공유하기 전에 대화 내용과 호칭을 확인하세요.</p>
+        </details>
+      </section>
+    </main>
+    <footer class="flex-wrap items-center gap-x-5.5 gap-y-3 flex justify-between w-[min(760px,88%)] mt-16 mx-auto mb-9 text-[14px]">
+      <strong>추적 모자이크</strong>
+      <nav class="flex-wrap items-center gap-x-5.5 gap-y-3 flex" aria-label="관련 페이지">
+        <a class="text-[#0861cf] font-semibold no-underline hover:underline" href="../support/">지원</a>
+        <a class="text-[#0861cf] font-semibold no-underline hover:underline" href="../privacy/">개인 정보 보호 정책</a>
+        <a class="text-[#0861cf] font-semibold no-underline hover:underline" href="mailto:support@rarari.org">문의하기</a>
+      </nav>
+    </footer>
+  </body>
 </html>
